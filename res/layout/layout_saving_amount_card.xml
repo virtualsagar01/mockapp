@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/_16sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/withdrawCard" android:background="@drawable/uikit_vd_rectangle_medium_rounded_corner_with_balance_bg_light_grey_tint" android:paddingLeft="@dimen/_8sdp" android:paddingTop="@dimen/_12sdp" android:paddingRight="@dimen/_8sdp" android:paddingBottom="@dimen/_12sdp" android:paddingHorizontal="@dimen/_8sdp" android:paddingVertical="@dimen/_12sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/withdrawAmountTV" android:text="@string/app_saving_title_saving_withdrawable_amount" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Caption" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/withdrawAmountValue" android:text="@string/npr_value" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.google.android.material.divider.MaterialDivider android:id="@id/divider" android:layout_marginTop="@dimen/_12sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/withdrawCard" style="@style/Widget.Uikit.Divider" />
+</androidx.constraintlayout.widget.ConstraintLayout>

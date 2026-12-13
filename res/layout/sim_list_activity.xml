@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <LinearLayout android:id="@id/parentLL" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <LinearLayout android:id="@id/emptyStateLL" style="@style/Widget.App.EmptyState.Container">
+            <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/noSimTV" android:text="@string/sim_unavailable_msg" style="@style/Widget.App.EmptyState.Title" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/simRecyclerView" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:id="@id/fab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_16sdp" android:text="@string/filter_text" app:icon="@drawable/uikit_28dp_ic_filter" app:layout_anchor="@id/parentLL" app:layout_anchorGravity="end|bottom|center" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

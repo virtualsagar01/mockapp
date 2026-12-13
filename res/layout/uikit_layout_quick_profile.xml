@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/profileImageFrame" android:background="@drawable/uikit_vd_rectangle_shape_medium_large" android:layout_width="@dimen/_40sdp" android:layout_height="@dimen/_40sdp" android:backgroundTint="@color/uikit_ec_color_secondary_bg_light" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.imageview.ShapeableImageView android:id="@id/profileImage" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/_4sdp" style="@style/Widget.Uikit.ShapeableImageView.CornerMedium" />
+    </FrameLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/userNameText" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/profileImageFrame" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline5" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/userMerchantNameAddressText" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/profileImageFrame" app:layout_constraintTop_toBottomOf="@id/userNameText" style="@style/TextAppearance.Uikit.Caption" />
+</androidx.constraintlayout.widget.ConstraintLayout>

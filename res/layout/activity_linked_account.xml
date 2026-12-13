@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollView" style="@style/Widget.Uikit.ScrollView">
+        <FrameLayout android:id="@id/parentLL" android:layout_height="fill_parent" style="@style/Widget.Uikit.NoClip">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/linkedBankRecyclerView" android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.RecyclerView.MatchParent" />
+            <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" android:visibility="gone" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <include layout="@layout/shimmer_row_linked_bank_account" />
+                    <include layout="@layout/shimmer_row_linked_bank_account" />
+                    <include layout="@layout/shimmer_row_linked_bank_account" />
+                    <include layout="@layout/shimmer_row_linked_bank_account" />
+                    <include layout="@layout/shimmer_row_linked_bank_account" />
+                    <include layout="@layout/shimmer_row_linked_bank_account" />
+                    <include layout="@layout/shimmer_row_linked_bank_account" />
+                    <include layout="@layout/shimmer_row_linked_bank_account" />
+                    <include layout="@layout/shimmer_row_linked_bank_account" />
+                </LinearLayout>
+            </com.facebook.shimmer.ShimmerFrameLayout>
+            <com.google.android.material.card.MaterialCardView android:id="@id/emptyAccountPlaceholder" android:visibility="gone" android:layout_margin="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_marginTop="@dimen/_50sdp" android:layout_marginBottom="@dimen/_20sdp" app:srcCompat="@drawable/ic_es_no_linked_bank_account" style="@style/Widget.App.EmptyState.Image" />
+                    <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_bank_account_link_title" style="@style/Widget.App.EmptyState.Title" />
+                    <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_bank_account_link_body" style="@style/Widget.App.EmptyState.Body" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_primary" android:gravity="center" android:layout_gravity="center" android:id="@id/clickButton" android:background="@color/uikit_ec_color_primary_bg_light" android:padding="@dimen/_2sdp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_4sdp" android:layout_marginRight="@dimen/_8sdp" android:text="For more details click here" />
+                    <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/linkBankAccountButton" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_20sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/label_link_bank_account" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/notPrimaryPlaceholder" android:visibility="gone" android:layout_margin="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_marginTop="@dimen/_50sdp" android:layout_marginBottom="@dimen/_20sdp" app:srcCompat="@drawable/ic_es_not_primary_account" style="@style/Widget.App.EmptyState.Image" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/secondaryMessageTitle" android:visibility="gone" android:text="@string/not_primary_account_title" style="@style/Widget.App.EmptyState.Title" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/secondaryMessageBody" android:visibility="gone" android:layout_marginBottom="@dimen/_20sdp" android:text="@string/not_primary_account_body" style="@style/Widget.App.EmptyState.Body" />
+                    <com.google.android.material.button.MaterialButton android:layout_gravity="center" android:id="@id/secondaryMessageButton" android:visibility="gone" android:text="@string/click_here" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/notVerifiedPlaceholder" android:visibility="gone" android:layout_margin="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_marginTop="@dimen/_50sdp" android:layout_marginBottom="@dimen/_20sdp" app:srcCompat="@drawable/ic_kyc_not_verified" style="@style/Widget.App.EmptyState.Image" />
+                    <androidx.appcompat.widget.AppCompatTextView android:text="@string/kyc_not_verified_title" style="@style/Widget.App.EmptyState.Title" />
+                    <androidx.appcompat.widget.AppCompatTextView android:text="@string/kyc_not_verified_body" style="@style/Widget.App.EmptyState.Body" />
+                    <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/verifyKycButton" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_20sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/label_verifiy_kyc" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/noNumberPlaceholder" android:visibility="gone" android:layout_margin="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_marginTop="@dimen/_50sdp" android:layout_marginBottom="@dimen/_20sdp" app:srcCompat="@drawable/ic_es_no_mobile_number" style="@style/Widget.App.EmptyState.Image" />
+                    <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_mobile_number_title" style="@style/Widget.App.EmptyState.Title" />
+                    <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_mobile_number_body" style="@style/Widget.App.EmptyState.Body" />
+                    <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/addMobileNumberButton" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_20sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/label_add_mobile_number" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:id="@id/linkBankAccountFab" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_16sdp" android:text="@string/label_link_bank_account" app:icon="@drawable/uikit_16dp_ic_plus" app:layout_anchor="@id/scrollView" app:layout_anchorGravity="end|bottom|center" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

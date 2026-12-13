@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/customToolBar" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/loadMoneyLayout" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium.NoClip">
+            <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/banksAC" android:visibility="gone" app:mat_floatingLabelText="@string/select_banks_label" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+                        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountEditText" style="@style/Widget.Uikit.MaterialEditText.Amount.Clear" />
+                        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/amountRV" android:clipToPadding="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+                        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/purposeSpinner" android:layout_marginTop="@dimen/_16sdp" app:ms_floatingLabelText="@string/purpose_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+                        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/remarksET" android:visibility="gone" app:mat_floatingLabelText="@string/purpose_remarks_text" style="@style/Widget.Uikit.MaterialEditText.Purpose" />
+                    </LinearLayout>
+                    <include android:id="@id/commissionView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layout_default_padding" layout="@layout/layout_commission_view" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_success_text" android:id="@id/noticeTV" android:background="@drawable/uikit_vd_shimmer_rectangle_medium_rounded_corner" android:padding="@dimen/_8sdp" android:visibility="gone" android:layout_marginTop="@dimen/_12sdp" android:layout_marginBottom="@dimen/_12sdp" android:text="@string/card_load_charge_notice_msg" android:backgroundTint="@color/uikit_ec_color_success_bg_light" android:layout_marginVertical="@dimen/_12sdp" style="@style/TextAppearance.Uikit.Caption" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <include android:id="@id/submitClearButton" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

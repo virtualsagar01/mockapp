@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/searchConstraint" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_input_bg_tint" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginHorizontal="@dimen/_16sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.SearchView android:id="@id/searchViewTopbar" android:layout_width="0.0dip" android:layout_height="@dimen/_48sdp" android:layout_marginEnd="@dimen/_12sdp" app:closeIcon="@null" app:iconifiedByDefault="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/btnClose" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:queryBackground="@android:color/transparent" app:queryHint="@string/search_anything" app:searchHintIcon="@null" app:searchIcon="@null" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/btnClose" android:background="?selectableItemBackgroundBorderless" android:visibility="gone" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_12sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/searchButton" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_multi_ic_cancel_filled" app:tint="@color/uikit_ec_color_icon_gray" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/searchButton" android:background="?selectableItemBackgroundBorderless" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_12sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_search" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.google.android.material.card.MaterialCardView android:id="@id/cvEmptyState" style="@style/Widget.Uikit.EmptyState.Card.Sharp">
+                <LinearLayout style="@style/Widget.Uikit.EmptyState.Container">
+                    <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/uikit_ic_es_empty_box" style="@style/Widget.Uikit.EmptyState.Image" />
+                    <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_result_found" style="@style/Widget.Uikit.EmptyState.Title" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvEmptyBody" android:text="@string/value_empty_state_body" style="@style/Widget.Uikit.EmptyState.Body" />
+                    <com.google.android.material.button.MaterialButton android:id="@id/buttonClearSearch" android:text="@string/clear_search" style="@style/Widget.Uikit.EmptyState.Button" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <LinearLayout android:id="@id/searchContentView" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.google.android.material.card.MaterialCardView android:id="@id/cvRecentSearch" android:layout_marginBottom="@dimen/_10sdp" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+                    <LinearLayout android:id="@id/recentSearchContentView" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.constraintlayout.widget.ConstraintLayout android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/match_parent_wrap_content">
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:text="@string/recent_search" app:layout_constraintBaseline_toBaselineOf="@id/tvClearAll" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Caption.Medium" />
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvClearAll" android:padding="@dimen/_4sdp" android:text="@string/clear_all" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Overline.Medium" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_recent_searches" style="@style/Widget.Uikit.RecyclerView" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/recentSearchNoContentView" android:visibility="gone" android:layout_margin="@dimen/_16sdp" style="@style/Widget.Uikit.EmptyState.Container">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:layout_gravity="start" android:text="@string/recent_search" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6" />
+                        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/uikit_ic_es_no_search" style="@style/Widget.Uikit.EmptyState.Image" />
+                        <androidx.appcompat.widget.AppCompatTextView android:text="No recent search" style="@style/Widget.Uikit.EmptyState.Title" />
+                        <androidx.appcompat.widget.AppCompatTextView android:text="You haven't searched yet right now" style="@style/Widget.Uikit.EmptyState.Body" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/cvRecommendedServices" android:visibility="gone" android:layout_marginBottom="@dimen/_10sdp" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <com.google.android.flexbox.FlexboxLayout android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_10sdp" android:layout_marginHorizontal="@dimen/_16sdp" app:flexWrap="wrap" style="@style/match_parent_wrap_content">
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvSearchRecentTxnTitle" android:text="@string/title_recommended_services" style="@style/TextAppearance.Uikit.Caption.Medium" />
+                        </com.google.android.flexbox.FlexboxLayout>
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvRecommendedServices" android:layout_marginBottom="@dimen/_10sdp" android:nestedScrollingEnabled="false" style="@style/Widget.Uikit.RecyclerView" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/cvSearchStatement" android:visibility="gone" android:layout_marginBottom="@dimen/_10sdp" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <com.google.android.flexbox.FlexboxLayout android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_10sdp" android:layout_marginHorizontal="@dimen/_16sdp" app:flexWrap="wrap" style="@style/match_parent_wrap_content">
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvSearchStatementTitle" style="@style/TextAppearance.Uikit.Caption.Medium" />
+                        </com.google.android.flexbox.FlexboxLayout>
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvSearchStatementList" android:nestedScrollingEnabled="false" style="@style/Widget.Uikit.RecyclerView" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/cvProductList" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <com.google.android.flexbox.FlexboxLayout android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_10sdp" android:layout_marginHorizontal="@dimen/_16sdp" app:flexWrap="wrap" style="@style/match_parent_wrap_content">
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvProductListTitle" android:text="@string/products" style="@style/TextAppearance.Uikit.Caption.Medium" />
+                        </com.google.android.flexbox.FlexboxLayout>
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvProducts" style="@style/Widget.Uikit.RecyclerView" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmerLayout" android:visibility="gone" style="@style/Widget.Uikit.Shimmer">
+                <LinearLayout android:background="@drawable/uikit_vd_shimmer_rectangle_surface_color" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <View android:id="@id/tvTitle" android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_100sdp" android:layout_height="@dimen/_16sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_10sdp" android:layout_marginStart="@dimen/_16sdp" />
+                    <include layout="@layout/shimmer_row_recycler_view_product_list_item" />
+                    <include layout="@layout/shimmer_row_recycler_view_product_list_item" />
+                    <include layout="@layout/shimmer_row_recycler_view_product_list_item" />
+                    <include layout="@layout/shimmer_row_recycler_view_product_list_item" />
+                    <include layout="@layout/shimmer_row_recycler_view_product_list_item" />
+                    <include layout="@layout/shimmer_row_recycler_view_product_list_item" />
+                    <include layout="@layout/shimmer_row_recycler_view_product_list_item" />
+                </LinearLayout>
+            </com.facebook.shimmer.ShimmerFrameLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

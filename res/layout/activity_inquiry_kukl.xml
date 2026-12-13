@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/branchCodeSpinner" app:cs_floatingLabelText="@string/branch_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/customerUniqueIdSpinner" app:cs_floatingLabelText="@string/customer_connection_no_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/customerIdentificationET" android:visibility="visible" app:cet_digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789" app:cet_floatingLabelText="@string/customer_no_label_text" app:cet_maxLength="30" style="@style/Widget.Uikit.CustomEditText" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

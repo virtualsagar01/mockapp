@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/uikit_ec_color_card_bg" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_16sdp" android:paddingRight="@dimen/_16sdp" android:paddingHorizontal="@dimen/_16sdp" style="@style/wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvSavingTitle" android:text="@string/app_saving_title_select_saving_method" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvSavingMethods" android:layout_marginTop="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvSavingTitle" style="@style/Widget.Uikit.RecyclerView.Horizontal" />
+</androidx.constraintlayout.widget.ConstraintLayout>

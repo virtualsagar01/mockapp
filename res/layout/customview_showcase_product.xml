@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_marginLeft="@dimen/_10sdp" android:layout_marginTop="@dimen/_10sdp" android:layout_marginRight="@dimen/_10sdp" app:contentPadding="0.0dip" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/showcaseName" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:layout_marginStart="@dimen/_10sdp" android:layout_marginEnd="@dimen/_10sdp" style="@style/TextAppearance.Uikit.Headline5" />
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/childShowcaseRV" android:padding="@dimen/_10sdp" android:clipChildren="false" android:clipToPadding="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/viewAllBtn" android:layout_marginBottom="@dimen/_10sdp" android:text="@string/view_more_text" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

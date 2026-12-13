@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:padding="@dimen/layout_default_padding" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:layout_above="@id/dialogButtons" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <RelativeLayout android:id="@id/codeLayout" style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:text="Patient Address" android:layout_centerVertical="true" android:layout_toStartOf="@id/iconClose" android:layout_alignParentStart="true" style="@style/TextAppearance.Uikit.Headline4" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconClose" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+            </RelativeLayout>
+            <include android:id="@id/layoutAddress" layout="@layout/layout_address" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include android:id="@id/dialogButtons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/proceed_clear_button_layout" />
+</RelativeLayout>

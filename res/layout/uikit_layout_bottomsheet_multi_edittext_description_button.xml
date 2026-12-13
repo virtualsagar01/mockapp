@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:padding="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/constraint" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/tvTitle" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="2" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/uikit_appcompatimageview" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/uikit_appcompatimageview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_cancel" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.esewa.uikit.textfield.custom.CustomEditText android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" app:cet_floatingLabelText="Label" app:cet_hint="Label Placeholder" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText" />
+    <com.google.android.material.button.MaterialButton android:id="@id/button_positive" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:text="button" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+</LinearLayout>

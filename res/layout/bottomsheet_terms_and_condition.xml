@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/titleTv" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Headline4" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/bodyTV" android:layout_marginTop="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Body2" />
+    <com.google.android.material.button.MaterialButton android:id="@id/redirectButton" android:visibility="gone" android:text="@string/terms_and_conditions_label" android:textAllCaps="false" android:layout_marginStart="@dimen/_minus12sdp" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+    <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+</LinearLayout>

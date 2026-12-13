@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent.NoClip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollViewBodyLayout" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium.NoClip">
+            <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <com.google.android.material.card.MaterialCardView android:id="@id/validityLayout" android:layout_marginBottom="@dimen/_12sdp" android:backgroundTint="@color/uikit_ec_color_info_bg_light" style="@style/Widget.Uikit.CardView.Outlined">
+                        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/validityInfo" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2" />
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/ticketTermsRV" android:layout_marginTop="@dimen/_4sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/validityInfo" style="@style/match_parent_wrap_content" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="horizontal" android:id="@id/cableCarLabel" app:lv_label="@string/cable_car" app:lv_label_text_size="@dimen/_12ssp" app:lv_value_style="bold" app:lv_value_text_color="@color/uikit_ec_color_text_dark" app:lv_value_text_size="@dimen/_13ssp" style="@style/match_parent_wrap_content" />
+                    <LinearLayout android:layout_marginTop="@dimen/_12sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/tripType" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:lv_label="@string/trip_type" app:lv_label_text_size="@dimen/_12ssp" app:lv_value_style="bold" app:lv_value_text_color="@color/uikit_ec_color_text_dark" app:lv_value_text_size="@dimen/_13ssp" />
+                        <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/dateAndTime" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:lv_label="@string/date_time" app:lv_label_text_size="@dimen/_12ssp" app:lv_value_style="bold" app:lv_value_text_color="@color/uikit_ec_color_text_dark" app:lv_value_text_size="@dimen/_13ssp" />
+                    </LinearLayout>
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/wishlistTV" android:visibility="gone" android:layout_marginTop="@dimen/_12sdp" app:lv_label="@string/label_wishlist" app:lv_label_text_size="@dimen/_10ssp" app:lv_value_style="bold" app:lv_value_text_size="@dimen/_12ssp" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_12sdp" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/fare_summary" style="@style/TextAppearance.Uikit.Body.SemiBold" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/passengerRv" style="@style/match_parent_wrap_content" />
+                    <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/subTotal" android:visibility="gone" android:layout_marginBottom="@dimen/_8sdp" app:lv_label="@string/sub_total" app:lv_value_style="bold" app:lv_value_text_color="@color/uikit_ec_color_text_dark" style="@style/match_parent_wrap_content" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/commissionRecylerview" android:layout_marginBottom="@dimen/_8sdp" style="@style/match_parent_wrap_content" />
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/rewardPointTV" android:visibility="gone" android:layout_marginBottom="@dimen/_8sdp" app:lv_label="@string/reward_point_label" app:lv_label_text_color="@color/uikit_ec_color_info" app:lv_value_text_color="@color/uikit_ec_color_info" style="@style/match_parent_wrap_content" />
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTv" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/total_fare_amount" app:lv_label_style="bold" app:lv_label_text_color="@color/uikit_ec_color_text_dark" app:lv_value_style="bold" app:lv_value_text_color="@color/uikit_ec_color_text_dark" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/contactPersonDetailCV" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon" android:background="@drawable/background_grey_round_corner" android:padding="@dimen/_8sdp" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:srcCompat="@drawable/ic_phone" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/contactPersonLabel" android:text="@string/contacts_text" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/icon" style="@style/TextAppearance.Uikit.Body" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14sdp" android:textStyle="bold" android:id="@id/contactPersonNameTV" android:layout_below="@id/contactPersonLabel" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/icon" style="@style/TextAppearance.Uikit.Body.SemiBold" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/contactPersonDetailTV" android:layout_marginTop="@dimen/_4sdp" android:layout_below="@id/contactPersonNameTV" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/icon" style="@style/TextAppearance.Uikit.Body" />
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <LinearLayout android:layout_gravity="end" android:id="@id/timerCard" android:visibility="gone" android:layout_width="wrap_content" android:layout_marginTop="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/offerExpiredLabel" android:text="@string/promo_code_offer_expires_in" android:layout_marginEnd="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary_text" android:gravity="center_vertical" android:id="@id/timerTV" android:drawablePadding="@dimen/_4sdp" app:drawableStartCompat="@drawable/uikit_16dp_ic_timer" app:drawableTint="@color/uikit_ec_color_icon_green" style="@style/TextAppearance.Uikit.Caption.SemiBold" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_warning_text" android:id="@id/timerCardExpired" android:background="@drawable/uikit_vd_rectangle_shape_medium" android:padding="@dimen/uikit_margin_medium" android:visibility="gone" android:layout_marginTop="@dimen/uikit_margin_medium" android:text="@string/promo_code_expired_msg_confirmation" android:backgroundTint="@color/uikit_ec_color_warning_bg_light" style="@style/TextAppearance.Uikit.Body2" />
+            <include android:id="@id/promoCodeCommission" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/custom_view_promo_code_commission" />
+            <com.google.android.material.button.MaterialButton android:id="@id/confirmButton" android:layout_marginLeft="@dimen/_2sdp" android:layout_marginTop="@dimen/_20sdp" android:layout_marginRight="@dimen/_2sdp" android:text="@string/confirm_label" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include layout="@layout/custom_toolbar_new" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

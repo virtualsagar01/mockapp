@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView.Sharp.NoPadding"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+        <include android:id="@id/include" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/layout_default_half_padding" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/appCompatImageView6" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/uikit_layout_list_single_line" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/appCompatImageView6" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:contentDescription="@string/app_content_description_selected_bank" android:layout_marginEnd="@dimen/layout_default_padding" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_multi_ic_tick_filled" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

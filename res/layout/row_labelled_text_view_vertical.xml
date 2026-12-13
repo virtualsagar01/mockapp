@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/labelledVerticalTv" android:paddingLeft="@dimen/_2sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_2sdp" android:paddingBottom="@dimen/_8sdp" app:lv_label_maxLines="2" app:lv_label_text_color="@color/uikit_ec_color_text_dark" app:lv_value_maxLines="4" app:lv_value_style="bold" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

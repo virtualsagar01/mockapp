@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+        <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+        <com.google.android.material.card.MaterialCardView app:cardBackgroundColor="@color/uikit_ec_color_surface_bg" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                    <include android:id="@id/dateChipGroup" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/quickTrxnDivider" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/layout_fm_date_filter_fixed" />
+                    <View android:id="@id/quickTrxnDivider" android:layout_width="@dimen/_1sdp" android:layout_height="@dimen/_16sdp" android:layout_marginEnd="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/filterIcon" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.View.Divider.Solid.Vertical" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/filterIcon" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_calendar" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <FrameLayout style="@style/Widget.Uikit.NoClip">
+            <include android:id="@id/loadingState" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/_600sdp" android:layout_marginTop="@dimen/_12sdp" layout="@layout/layout_fm_loading_state" />
+            <include android:id="@id/emptyState" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/_600sdp" android:layout_marginTop="@dimen/_12sdp" layout="@layout/layout_fm_empty_state" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/statementRecyclerView" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/_12sdp" android:layout_marginRight="@dimen/layout_default_padding" android:nestedScrollingEnabled="false" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/Widget.Uikit.RecyclerView" />
+        </FrameLayout>
+    </LinearLayout>
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:layout_gravity="end|bottom|center" android:id="@id/buttonAdd" android:layout_margin="@dimen/_16sdp" android:text="@string/add_income" app:icon="@drawable/uikit_28dp_ic_plus" style="@style/Widget.Uikit.ExtendedFloatingActionButton" />
+</FrameLayout>

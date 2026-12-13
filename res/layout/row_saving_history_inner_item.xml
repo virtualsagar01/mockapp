@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.CardView.MediumLarge.Outlined"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/title" android:layout_width="0.0dip" android:layout_marginEnd="@dimen/_4sdp" app:layout_constraintBottom_toTopOf="@id/tvDate" app:layout_constraintEnd_toStartOf="@id/barrier" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" style="@style/TextAppearance.Uikit.Headline6" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvDate" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/barrier" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/title" style="@style/TextAppearance.Uikit.Overline2" />
+        <androidx.constraintlayout.widget.Barrier android:id="@id/barrier" android:layout_width="wrap_content" android:layout_height="fill_parent" app:barrierDirection="start" app:constraint_referenced_ids="amountLayout,statusTv" />
+        <LinearLayout android:gravity="center_vertical" android:id="@id/amountLayout" android:layout_width="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/statusTv" app:layout_constraintVertical_bias="0.0" app:layout_constraintVertical_chainStyle="packed" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/transactionAmountIV" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/transactionAmountTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Headline5.SemiBold" />
+        </LinearLayout>
+        <com.esewa.uikit.tag.TagView android:id="@id/statusTv" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:tag_backgroundColor="@color/uikit_ec_color_secondary_bg_light" app:tag_foregroundColor="@color/uikit_ec_color_text_tertiary" app:tag_text="Save As You Pay" style="@style/wrap_content" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

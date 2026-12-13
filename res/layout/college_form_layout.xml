@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/yearSpinner" android:layout_weight="0.5" android:layout_marginEnd="@dimen/_4sdp" app:cs_floatingLabelText="@string/year_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/monthSpinner" android:layout_weight="0.5" android:layout_marginStart="@dimen/_4sdp" app:cs_floatingLabelText="@string/month_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/studentNameEditText" app:cet_floatingLabelText="@string/student_name_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/sectionEditText" app:cet_floatingLabelText="@string/section_placeholder" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/rollNumberEditText" app:cet_floatingLabelText="@string/roll_no_placeholder" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEditText" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEditText" style="@style/Widget.Uikit.CustomEditText.Amount" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/depositorEditText" app:cet_floatingLabelText="@string/depositor_name_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/descriptionEditText" app:cet_floatingLabelText="@string/description_text" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/levelSpinner" android:layout_marginBottom="@dimen/_7sdp" app:cs_floatingLabelText="@string/level_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

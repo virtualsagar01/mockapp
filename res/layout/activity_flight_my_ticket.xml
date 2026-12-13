@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_manage_booking" />
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView.Sharp">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.google.android.material.chip.ChipGroup android:id="@id/flightClassCG" style="@style/Widget.Uikit.ChipGroup.SingleRequired">
+                    <com.google.android.material.chip.Chip android:id="@id/upcomingFlightChip" android:checked="true" android:text="@string/upcoming_flights_label" style="@style/Widget.Uikit.ChipChoice" />
+                    <com.google.android.material.chip.Chip android:id="@id/pastFlightChip" android:checked="false" android:text="@string/past_flights_label" style="@style/Widget.Uikit.ChipChoice" />
+                </com.google.android.material.chip.ChipGroup>
+                <LinearLayout android:id="@id/searchLayout" android:background="@drawable/uikit_vd_rectangle_medium_rounded_corner_with_input_bg" android:paddingLeft="@dimen/layout_default_padding" android:paddingRight="@dimen/layout_default_padding" android:paddingHorizontal="@dimen/layout_default_padding" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:layout_width="@dimen/icon_size" android:layout_height="@dimen/icon_size" app:srcCompat="@drawable/uikit_24dp_ic_search" app:tint="@color/uikit_ec_color_icon_muted" />
+                    <androidx.appcompat.widget.SearchView android:id="@id/searchCustomEditText" android:layout_width="fill_parent" android:layout_height="@dimen/_44sdp" app:iconifiedByDefault="false" app:queryBackground="@android:color/transparent" app:queryHint="Search your PNR" app:searchHintIcon="@null" app:searchIcon="@null" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:id="@id/emptyPlacheholderCard" android:visibility="gone" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" android:layout_marginVertical="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:paddingTop="@dimen/_30sdp" android:paddingBottom="@dimen/_30sdp" android:paddingVertical="@dimen/_30sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_200sdp" android:layout_height="@dimen/_200sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/ic_es_airlines" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyTicketTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:text="@string/empty_my_flight_ticket_title" android:textAlignment="center" android:layout_marginStart="@dimen/_30sdp" android:layout_marginEnd="@dimen/_30sdp" style="@style/TextAppearance.Uikit.Caption" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" android:visibility="gone" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <include layout="@layout/shimmer_row_flight_status" />
+                <include layout="@layout/shimmer_row_flight_status" />
+                <include layout="@layout/shimmer_row_flight_status" />
+                <include layout="@layout/shimmer_row_flight_status" />
+                <include layout="@layout/shimmer_row_flight_status" />
+                <include layout="@layout/shimmer_row_flight_status" />
+            </LinearLayout>
+        </com.facebook.shimmer.ShimmerFrameLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/myticketRv" android:visibility="gone" android:nestedScrollingEnabled="false" style="@style/Widget.Uikit.RecyclerView" />
+    </LinearLayout>
+</LinearLayout>

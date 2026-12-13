@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" style="@style/match_parent">
+        <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+            <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/customerIdEdittext" android:inputType="number" app:cet_floatingLabelText="@string/customer_Id_label_text" app:cet_hint="@string/sim_tv_hint" app:cet_maxLength="10" app:cet_regex="@string/regex_sim_tv" style="@style/Widget.Uikit.CustomEditText" />
+                <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/simTVRechargeSpinner" app:cs_floatingLabelText="@string/topup_amount_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:clipToPadding="false" app:contentPaddingBottom="@dimen/uikit_margin_medium" app:contentPaddingTop="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.CardView.NoPadding"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="@dimen/_16sdp" android:paddingRight="@dimen/_16sdp" android:paddingHorizontal="@dimen/_16sdp" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/nestedTitleTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" app:layout_constraintBottom_toTopOf="@id/gridRV" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" app:layout_constraintVertical_chainStyle="packed" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/gridRV" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/nestedTitleTv" app:spanCount="4" style="@style/Widget.Uikit.RecyclerView.Grid" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

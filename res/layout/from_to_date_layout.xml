@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/fromDateTv" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" app:catv_floatingLabelText="@string/from_label_text" app:catv_hint="@string/select_date" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Calendar" />
+    <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/toDateTv" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" app:catv_floatingLabelText="@string/to_label_text" app:catv_hint="@string/select_date" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Calendar" />
+</LinearLayout>

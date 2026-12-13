@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="@dimen/_2sdp" android:paddingBottom="@dimen/_2sdp" android:paddingVertical="@dimen/_2sdp" style="@style/wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/tabIcon" android:visibility="gone" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_marginEnd="@dimen/_4sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/tabText" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/tabText" app:autoSizeMaxTextSize="@dimen/_16sdp" app:autoSizeMinTextSize="@dimen/_2sdp" app:autoSizeStepGranularity="@dimen/_1sdp" app:autoSizeTextType="uniform" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/tabIcon" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2" />
+</androidx.constraintlayout.widget.ConstraintLayout>

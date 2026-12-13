@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.tag.TagView android:id="@id/tag" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:tag_text="@string/cal_tag_alert" style="@style/Widget.Uikit.TagView.Danger" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_danger_text" android:ellipsize="end" android:id="@id/tvTitle" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_8sdp" android:maxLines="1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tag" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:ellipsize="end" android:id="@id/tvSubTitle" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_4sdp" android:layout_marginBottom="@dimen/_12sdp" android:maxLines="4" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvTitle" style="@style/TextAppearance.Uikit.Caption" />
+</androidx.constraintlayout.widget.ConstraintLayout>

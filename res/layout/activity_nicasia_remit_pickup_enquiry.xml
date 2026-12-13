@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mtcnET" android:layout_marginTop="0.0dip" app:cet_digits="@string/digits_alphanumeric" app:cet_floatingLabelText="@string/mctn_no" app:cet_maxLength="20" style="@style/Widget.Uikit.CustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/purposeSpinner" app:cs_floatingLabelText="@string/purpose_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <include android:id="@id/buttons" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

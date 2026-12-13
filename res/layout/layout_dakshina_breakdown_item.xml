@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:weightSum="2.0">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="start" android:id="@id/tvLabel" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Caption" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:gravity="end" android:id="@id/tvValue" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Body2" />
+    </LinearLayout>
+    <View android:background="@color/uikit_ec_color_border" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+</LinearLayout>

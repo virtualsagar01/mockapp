@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/labelledHorizontalTv" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_success_text" android:id="@id/headerTv" android:layout_marginBottom="@dimen/_2sdp" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:nestedScrollingEnabled="false" style="@style/Widget.Uikit.RecyclerView" />
+    <com.google.android.material.divider.MaterialDivider android:id="@id/line" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+</LinearLayout>

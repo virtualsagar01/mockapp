@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ntcTollFreeItem" style="@style/Widget.App.List.Clickable.Background"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivIcon" android:layout_width="@dimen/icon_size_medium" android:layout_height="@dimen/icon_size_medium" android:layout_marginEnd="@dimen/_16sdp" app:srcCompat="@drawable/img_logo_ntc" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/tvDisplayTitle" android:layout_toEndOf="@id/ivIcon" style="@style/match_parent_wrap_content" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvDisplaySubTitle" android:text="@string/toll_free_number" android:layout_below="@id/tvDisplayTitle" android:layout_toEndOf="@id/ivIcon" style="@style/match_parent_wrap_content" />
+</RelativeLayout>

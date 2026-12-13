@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolBar" layout="@layout/custom_toolbar_new" />
+    <include android:id="@id/layoutSelectedBank" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolBar" layout="@layout/layout_saving_selected_bank" />
+    <ScrollView android:paddingBottom="@dimen/_16sdp" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="@dimen/_12sdp" app:layout_constraintBottom_toTopOf="@id/btnProceed" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layoutSelectedBank" style="@style/Widget.Uikit.ScrollView">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent">
+            <include android:id="@id/layoutSaypMethodSelection" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/layout_saving_method_selection" />
+            <include android:id="@id/layoutSavingForm" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layoutSaypMethodSelection" layout="@layout/layout_saving_amount_to_save" />
+            <androidx.constraintlayout.widget.ConstraintLayout android:background="@color/uikit_ec_color_card_bg" android:padding="@dimen/_16sdp" android:visibility="gone" android:layout_marginTop="@dimen/_12sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layoutSavingForm" style="@style/match_parent_wrap_content">
+                <include layout="@layout/layout_saving_analysis_breakdown" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+    <com.google.android.material.button.MaterialButton android:id="@id/btnProceed" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" android:text="@string/proceed_button_text" android:layout_marginHorizontal="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+</androidx.constraintlayout.widget.ConstraintLayout>

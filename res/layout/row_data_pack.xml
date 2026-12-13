@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.image.ProductImageView android:id="@id/icon" android:layout_width="@dimen/icon_size_x_large" android:layout_height="@dimen/icon_size_x_large" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.ProductImageView.RoundedSquare" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/titleTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintLeft_toRightOf="@id/icon" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline4" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/descriptionTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/icon" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/titleTv" app:layout_constraintVertical_bias="0.0" app:layout_constraintVertical_chainStyle="packed" style="@style/TextAppearance.Uikit.Body2" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/priceTv" android:layout_width="fill_parent" android:layout_marginStart="@dimen/_52sdp" app:lv_label="@string/price_text" app:lv_label_text_size="@dimen/_12ssp" app:lv_value_style="bold" app:lv_value_text_size="@dimen/_14ssp" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_marginStart="@dimen/_52sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.google.android.material.button.MaterialButton android:id="@id/viewMoreButton" android:text="@string/view_more_text" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintHorizontal_chainStyle="spread_inside" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/buyButton" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+            <com.google.android.material.button.MaterialButton android:id="@id/buyButton" android:text="@string/buy_label" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/viewMoreButton" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

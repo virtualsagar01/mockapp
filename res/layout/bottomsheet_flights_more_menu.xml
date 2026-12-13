@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingTop="@dimen/layout_default_half_padding" android:paddingBottom="@dimen/layout_default_half_padding" android:paddingVertical="@dimen/layout_default_half_padding" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end|center|top" android:id="@id/iconClose" android:layout_marginEnd="@dimen/_16sdp" style="@style/Widget.App.ImageView.Icon.Cancel" />
+    <FrameLayout style="@style/match_parent_wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/optionsRv" android:nestedScrollingEnabled="false" style="@style/Widget.Uikit.RecyclerView" />
+    </FrameLayout>
+    <include android:id="@id/contactMenuItem" layout="@layout/more_menu_list_item" />
+    <LinearLayout android:orientation="vertical" android:id="@id/contactUsLL" android:visibility="gone" style="@style/match_parent_wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvContactInfo" android:background="?selectableItemBackground" android:paddingTop="@dimen/layout_default_half_padding" android:paddingBottom="@dimen/layout_default_half_padding" android:layout_marginStart="@dimen/_44sdp" android:paddingVertical="@dimen/layout_default_half_padding" style="@style/Widget.Uikit.RecyclerView" />
+    </LinearLayout>
+</LinearLayout>

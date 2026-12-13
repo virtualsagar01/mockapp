@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+        <com.google.android.material.tabs.TabLayout android:id="@id/navigationTabBar" style="@style/Widget.App.Tab.Solid" />
+    </com.google.android.material.card.MaterialCardView>
+    <androidx.viewpager.widget.ViewPager android:id="@id/pager" style="@style/Widget.Uikit.ScrollView" />
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolBar" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:paddingBottom="@dimen/_16sdp" android:layout_width="@dimen/_0sdp" android:layout_height="@dimen/_0sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolBar" style="@style/Widget.Uikit.ScrollView">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+            <LinearLayout android:id="@id/llPackage" android:background="@color/uikit_ec_color_surface_bg" android:padding="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:text="@string/app_hi_title_buy_package" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvPackgaeCount" android:layout_marginStart="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Caption.Medium" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rvHiPackage" android:layout_marginTop="@dimen/_2sdp" style="@style/Widget.Uikit.RecyclerView" />
+            </LinearLayout>
+            <include android:id="@id/ivProductBanner" android:layout_width="@dimen/_0sdp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/llPackage" layout="@layout/layout_esewa_care_product_ad" />
+            <FrameLayout android:id="@id/plotlineWidgetContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ivProductBanner" app:layout_constraintVertical_bias="0.0" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

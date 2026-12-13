@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCardKyc" layout="@layout/layout_card_kyc" />
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout android:id="@id/parentLl" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/provinceSpinner" app:ms_floatingLabelText="@string/province_label" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/districtSpinner" app:ms_floatingLabelText="@string/district_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+            <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/bankAutocomplete" app:mat_floatingLabelText="@string/destination_sahakari_text" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/accountNumberET" app:mat_floatingLabelText="@string/account_number_label_text" style="@style/Widget.Uikit.MaterialEditText.BankAccountNumber.Sahakari" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/editextAccountHolderName" app:mat_floatingLabelText="@string/account_holder_name_label_text" style="@style/Widget.Uikit.MaterialEditText.Bank" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountEdittextId" android:hint="@string/transfer_amount_hint" app:mat_maximum="50000" app:mat_minimum="100" style="@style/Widget.Uikit.MaterialEditText.Amount.Decimal" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/edittextRemarks" style="@style/Widget.Uikit.MaterialEditText.Remarks" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

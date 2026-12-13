@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/infoMsgView" android:background="@drawable/uikit_vd_shimmer_rectangle_medium_rounded_corner" android:visibility="gone" android:layout_marginBottom="@dimen/_16sdp" android:backgroundTint="@color/uikit_ec_color_success_bg_light" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivInfo" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_marginStart="8.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_multi_ic_info_filled" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_success_text" android:id="@id/tvInfoMsg" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:layout_marginHorizontal="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/ivInfo" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/customerIdET" android:visibility="visible" android:maxLength="30" app:mat_floatingLabelText="@string/customer_Id_label_text" style="@style/Widget.Uikit.MaterialEditText" />
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/typeSpinner" android:inputType="textNoSuggestions" app:cs_floatingLabelText="@string/hint_renewal_type" style="@style/Widget.Uikit.CustomSpinner" />
+        <LinearLayout android:id="@id/contentLayout" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/licenseNoET" app:cet_digits="@string/digits_alphanumeric_dot_dash_slash" app:cet_floatingLabelText="@string/license_number" app:cet_hint="Enter number" app:cet_maxLines="1" style="@style/Widget.Uikit.CustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/licenseIssuedDateTv" app:catv_floatingLabelText="@string/label_license_issued_date" app:catv_hint="YYYY-MM-DD" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Calendar" />
+            <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/purposeProgress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <LinearLayout android:id="@id/utilityView" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <TextView android:textSize="@dimen/_10ssp" android:id="@id/utilityTypeTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/label_agent_type" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/productRv" app:layoutManager="androidx.recyclerview.widget.StaggeredGridLayoutManager" app:spanCount="2" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/insurerNameTv" android:inputType="textNoSuggestions" app:catv_floatingLabelText="@string/label_insurer_name" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <LinearLayout android:id="@id/parentLl" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/isPassengerCB" android:visibility="visible" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/register_self_label" style="@style/Widget.Uikit.CheckBox" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/fullNameET" android:maxLength="100" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/mobileET" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/emailET" app:mat_isRequired="true" style="@style/Widget.Uikit.MaterialEditText.Email" />
+            <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/visitorsTV" android:focusableInTouchMode="false" android:hint="@string/select_visitors_label" app:mat_floatingLabelText="@string/visitors_label" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:enabled="false" android:id="@id/amountET" app:mat_isRequired="true" style="@style/Widget.Uikit.MaterialEditText.Amount" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

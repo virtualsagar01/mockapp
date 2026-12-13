@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:paddingTop="@dimen/_6sdp" android:paddingBottom="@dimen/_6sdp" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/_5sdp" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/_5sdp" android:paddingVertical="@dimen/_6sdp" style="@style/match_parent_wrap_content">
+        <View android:id="@id/iconView1" android:background="@drawable/uikit_vd_shimmer_oval" android:layout_width="@dimen/icon_size_x_large" android:layout_height="@dimen/icon_size_x_large" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_4sdp" />
+        <LinearLayout android:orientation="vertical" android:layout_centerVertical="true" android:layout_marginStart="@dimen/_10sdp" android:layout_toEndOf="@id/iconView1" style="@style/wrap_content">
+            <View android:layout_gravity="center_vertical" android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_100sdp" android:layout_height="@dimen/_10sdp" />
+            <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_150sdp" android:layout_height="@dimen/_14sdp" android:layout_marginTop="@dimen/_8sdp" />
+            <View android:layout_gravity="center_vertical" android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_80sdp" android:layout_height="@dimen/_10sdp" android:layout_marginTop="@dimen/_8sdp" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:paddingTop="@dimen/_6sdp" android:paddingBottom="@dimen/_6sdp" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/_5sdp" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/_5sdp" android:paddingVertical="@dimen/_6sdp" style="@style/match_parent_wrap_content">
+        <View android:id="@id/iconView2" android:background="@drawable/uikit_vd_shimmer_oval" android:layout_width="@dimen/icon_size_x_large" android:layout_height="@dimen/icon_size_x_large" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_4sdp" />
+        <LinearLayout android:orientation="vertical" android:layout_centerVertical="true" android:layout_marginStart="@dimen/_10sdp" android:layout_toEndOf="@id/iconView2" style="@style/wrap_content">
+            <View android:layout_gravity="center_vertical" android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_100sdp" android:layout_height="@dimen/_10sdp" />
+            <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_150sdp" android:layout_height="@dimen/_14sdp" android:layout_marginTop="@dimen/_8sdp" />
+            <View android:layout_gravity="center_vertical" android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_80sdp" android:layout_height="@dimen/_10sdp" android:layout_marginTop="@dimen/_8sdp" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:paddingTop="@dimen/_6sdp" android:paddingBottom="@dimen/_6sdp" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/_5sdp" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/_5sdp" android:paddingVertical="@dimen/_6sdp" style="@style/match_parent_wrap_content">
+        <View android:id="@id/iconView3" android:background="@drawable/uikit_vd_shimmer_oval" android:layout_width="@dimen/icon_size_x_large" android:layout_height="@dimen/icon_size_x_large" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_4sdp" />
+        <LinearLayout android:orientation="vertical" android:layout_centerVertical="true" android:layout_marginStart="@dimen/_10sdp" android:layout_toEndOf="@id/iconView3" style="@style/wrap_content">
+            <View android:layout_gravity="center_vertical" android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_100sdp" android:layout_height="@dimen/_10sdp" />
+            <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_150sdp" android:layout_height="@dimen/_14sdp" android:layout_marginTop="@dimen/_8sdp" />
+            <View android:layout_gravity="center_vertical" android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_80sdp" android:layout_height="@dimen/_10sdp" android:layout_marginTop="@dimen/_8sdp" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:paddingTop="@dimen/_6sdp" android:paddingBottom="@dimen/_6sdp" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/_5sdp" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/_5sdp" android:paddingVertical="@dimen/_6sdp" style="@style/match_parent_wrap_content">
+        <View android:id="@id/iconView4" android:background="@drawable/uikit_vd_shimmer_oval" android:layout_width="@dimen/icon_size_x_large" android:layout_height="@dimen/icon_size_x_large" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_4sdp" />
+        <LinearLayout android:orientation="vertical" android:layout_centerVertical="true" android:layout_marginStart="@dimen/_10sdp" android:layout_toEndOf="@id/iconView4" style="@style/wrap_content">
+            <View android:layout_gravity="center_vertical" android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_100sdp" android:layout_height="@dimen/_10sdp" />
+            <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_150sdp" android:layout_height="@dimen/_14sdp" android:layout_marginTop="@dimen/_8sdp" />
+            <View android:layout_gravity="center_vertical" android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_80sdp" android:layout_height="@dimen/_10sdp" android:layout_marginTop="@dimen/_8sdp" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

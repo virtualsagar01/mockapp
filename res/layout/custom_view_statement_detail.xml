@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/layoutStatementItem" android:background="?selectableItemBackground" android:padding="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/confirmationTvTag" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Caption" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_13ssp" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/confirmationTvValue" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Caption.Medium" />
+</LinearLayout>

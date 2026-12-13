@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/main" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/parentLinearLayout" android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.pageheader.title.TitlePageHeader android:layout_marginStart="@dimen/_minus16sdp" app:tph_state="normal" app:tph_title="Vehicle Information" style="@style/match_parent_wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/licence_type_label" android:layout_marginTop="@dimen/_16sdp" android:text="@string/license_type" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+        <com.google.android.material.chip.ChipGroup android:id="@id/chipGroup" style="@style/Widget.Uikit.ChipGroup.SingleRequired">
+            <com.google.android.material.chip.Chip android:id="@id/provisionalChip" android:checked="true" android:text="@string/province_label" app:chipCornerRadius="@dimen/_8sdp" style="@style/Widget.Uikit.ChipChoice" />
+            <com.google.android.material.chip.Chip android:id="@id/zonalChip" android:text="@string/zone_label_text" app:chipCornerRadius="@dimen/_8sdp" style="@style/Widget.Uikit.ChipChoice" />
+        </com.google.android.material.chip.ChipGroup>
+        <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/vehicleType" android:layout_marginTop="@dimen/_16sdp" android:hint="@string/select_vehicle_type_hint" app:mat_floatingLabelText="Vehicle Type" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+        <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/vehicleProvince" android:hint="@string/select_province_hint" app:mat_floatingLabelText="@string/province_label" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+        <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/provinceOfficeCode" android:hint="@string/office_code" app:mat_floatingLabelText="Provincial Office Code" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+        <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/zonalCode" android:visibility="gone" android:hint="@string/zonal_code" app:mat_floatingLabelText="Zonal Code" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+        <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_8sdp" android:text="@string/enter_vehicle_no" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+        <LinearLayout android:weightSum="2.0" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/vehicleLotNo" android:layout_width="0.0dip" android:hint="@string/lot_no_label" android:maxLength="4" android:layout_weight="1.0" style="@style/Widget.Uikit.MaterialEditText.Number" />
+            <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/vehicleNoSymbol" android:layout_width="0.0dip" android:hint="@string/symbol_label" android:layout_weight="1.0" android:layout_marginStart="@dimen/_8sdp" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/vehicleNumber" android:layout_marginTop="-12.0dip" android:hint="@string/vehicle_number_label" style="@style/Widget.Uikit.MaterialEditText.Number" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/vehicelDetailCard" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:backgroundTint="@color/uikit_ec_color_info_bg_light" android:layout_marginVertical="@dimen/_8sdp" app:cardElevation="0.0dip" style="@style/Widget.Uikit.CardView.NoPadding">
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/_16sdp">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/infoIcon" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_multi_ic_info_filled" app:tint="@color/uikit_ec_color_info" style="@style/wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_info_text" android:id="@id/vehicleNumberTV" android:layout_width="0.0dip" android:text="@string/vrs_insurance_vehicle_details" android:textAlignment="textStart" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/infoIcon" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

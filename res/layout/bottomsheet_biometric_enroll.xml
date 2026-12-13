@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/image" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="@dimen/_100sdp" android:layout_marginBottom="@dimen/_8sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/ic_finger_print_scanner" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/titleText" android:paddingBottom="@dimen/_4sdp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/biometric_access_text" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.appcompat.widget.AppCompatTextView android:gravity="center_horizontal" android:id="@id/bodyText" android:text="@string/biometric_access_desc" style="@style/wrap_content" />
+        <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/orText" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="@dimen/_10sdp" android:text="@string/or_label_text" style="@style/wrap_content" />
+        <com.google.android.material.button.MaterialButton android:id="@id/skipBtn" android:text="@string/dont_show_text" style="@style/Widget.Uikit.Buttons.Primary.Text" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

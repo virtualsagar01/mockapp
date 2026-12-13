@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:layout_height="fill_parent" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <LinearLayout android:id="@id/emptyStateLL" android:visibility="visible" style="@style/Widget.App.EmptyState.Container">
+                <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_info_message" style="@style/Widget.App.EmptyState.Title" />
+            </LinearLayout>
+            <com.google.android.material.card.MaterialCardView android:id="@id/profileCard" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/owner_info_text" style="@style/TextAppearance.Uikit.Headline4" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/infoRV" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/documentCard" android:layout_marginTop="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/owner_doc_text" style="@style/TextAppearance.Uikit.Headline4" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/imagesRV" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

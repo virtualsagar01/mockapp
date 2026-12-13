@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="?selectableItemBackground" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_8sdp" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+        <FrameLayout android:id="@id/img_frame" android:background="@drawable/uikit_vd_rectangle_shape_medium_large_with_secondary_bg_light_tint" android:layout_width="@dimen/_40sdp" android:layout_height="@dimen/_40sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.google.android.material.imageview.ShapeableImageView android:id="@id/icon" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/_6sdp" app:srcCompat="@drawable/uikit_ic_placeholder_square_transparent" style="@style/Widget.Uikit.ShapeableImageView.CornerMedium" />
+        </FrameLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvTitle" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_16sdp" app:layout_constraintBottom_toTopOf="@id/layoutOffer" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/img_frame" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" style="@style/TextAppearance.Uikit.Body2" />
+        <include android:id="@id/layoutOffer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toEndOf="@id/img_frame" app:layout_constraintTop_toBottomOf="@id/tvTitle" layout="@layout/layout_offer" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.google.android.material.divider.MaterialDivider android:id="@id/divider" style="@style/Widget.Uikit.Divider" />
+</LinearLayout>

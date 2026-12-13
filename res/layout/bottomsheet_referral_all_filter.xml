@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:text="@string/refer_and_earn_filter_label" style="@style/TextAppearance.Uikit.Headline4" />
+    <com.google.android.material.divider.MaterialDivider android:layout_marginBottom="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+    <RelativeLayout style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_dark" android:text="@string/by_referral_status" android:layout_centerInParent="true" android:layout_toStartOf="@id/clearReferralStatusTV" android:layout_alignParentStart="true" style="@style/TextAppearance.Uikit.Headline6" />
+        <com.google.android.material.button.MaterialButton android:id="@id/clearReferralStatusTV" android:text="@string/clear_button_text" android:layout_centerInParent="true" android:layout_alignParentEnd="true" style="@style/Widget.Uikit.Buttons.Primary.Text" />
+    </RelativeLayout>
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_white" android:gravity="center" android:id="@id/referredTV" android:background="@drawable/referral_button_background_selected" android:padding="@dimen/_12sdp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/_2sdp" android:text="@string/referred" android:layout_weight="1.0" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:gravity="center" android:id="@id/availableTV" android:background="@drawable/referral_button_background_unselected" android:padding="@dimen/_12sdp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/_2sdp" android:text="@string/available_text" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

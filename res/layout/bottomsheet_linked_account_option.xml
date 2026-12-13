@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/codeLayout" android:padding="@dimen/_16sdp" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconProductLL" android:background="@drawable/uikit_vd_rectangle_medium_rounded_corner" android:padding="@dimen/_4sdp" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/_16sdp" android:backgroundTint="@color/uikit_ec_color_surface_bg" app:srcCompat="@drawable/uikit_28dp_ic_bank_transfer" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textColor="@color/uikit_ec_color_text_dark" android:ellipsize="end" android:id="@id/titleTV2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:layout_centerVertical="true" android:layout_toStartOf="@id/iconExpandCollapse" android:layout_toEndOf="@id/iconProductLL" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconExpandCollapse" android:layout_centerVertical="true" android:contentDescription="@string/app_content_description_view_more" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_down_view_more" style="@style/Widget.App.ImageView.Icon" />
+    </RelativeLayout>
+    <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+    <RelativeLayout android:id="@id/autoWithdrawItem" android:paddingTop="@dimen/_16sdp" android:paddingBottom="@dimen/_16sdp" android:visibility="gone" style="@style/Widget.App.List.Clickable.Background">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/autoWithdrawIcon" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_marginEnd="@dimen/_16sdp" app:srcCompat="@drawable/uikit_28dp_ic_autowithdraw" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/autowithdrawEnableValue" android:text="@string/enable_auto_withdraw" android:layout_toEndOf="@id/autoWithdrawIcon" style="@style/match_parent_wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:text="@string/auto_withdraw_balance_exceeding_text" android:layout_below="@id/autowithdrawEnableValue" android:layout_toEndOf="@id/autoWithdrawIcon" style="@style/match_parent_wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/loadWalletItem" android:paddingTop="@dimen/_16sdp" android:paddingBottom="@dimen/_16sdp" style="@style/Widget.App.List.Clickable.Background">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/loadWalletIcon" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_marginEnd="@dimen/_16sdp" app:srcCompat="@drawable/uikit_28dp_ic_load" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/loadWalletValue" android:text="@string/title_load_money" android:layout_toEndOf="@id/loadWalletIcon" style="@style/match_parent_wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:text="@string/load_money_description" android:layout_below="@id/loadWalletValue" android:layout_toEndOf="@id/loadWalletIcon" style="@style/match_parent_wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/unlinkAccountItem" android:paddingTop="@dimen/_16sdp" android:paddingBottom="@dimen/_16sdp" android:visibility="gone" style="@style/Widget.App.List.Clickable.Background">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/unlinkAccountIcon" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_marginEnd="@dimen/_16sdp" app:srcCompat="@drawable/uikit_28dp_ic_unlink_state_circle" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/unlinkAccountValue" android:text="@string/unlink_bank_account_label" android:layout_toEndOf="@id/unlinkAccountIcon" style="@style/match_parent_wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:text="@string/unlink_bank_account_description" android:layout_below="@id/unlinkAccountValue" android:layout_toEndOf="@id/unlinkAccountIcon" style="@style/match_parent_wrap_content" />
+    </RelativeLayout>
+</LinearLayout>

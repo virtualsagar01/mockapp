@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d नयाँ सूचनाहरू</item>
+        <item quantity="one">%d नयाँ सूचना</item>
+    </plurals>
+    <plurals name="uikit_comment_nos">
+        <item quantity="other">%d कमेन्टहरू</item>
+        <item quantity="one">%d कमेन्ट</item>
+    </plurals>
+    <plurals name="uikit_reactions_nos">
+        <item quantity="other">%d प्रतिक्रियाहरू</item>
+        <item quantity="one">%d प्रतिक्रिया</item>
+    </plurals>
+</resources>

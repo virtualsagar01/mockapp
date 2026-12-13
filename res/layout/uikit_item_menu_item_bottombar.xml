@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@color/uikit_ec_color_surface_bg" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:paddingTop="@dimen/_8sdp" android:paddingBottom="@dimen/_8sdp" android:paddingVertical="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivIcon" android:padding="@dimen/_2sdp" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" />
+        <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/tvTitle" android:maxLines="1" style="@style/TextAppearance.Uikit.Caption.Medium" />
+    </LinearLayout>
+    <View android:id="@id/viewIndicator" android:background="@drawable/uikit_vd_bottom_tab_indicator" android:layout_width="wrap_content" android:layout_height="@dimen/_2sdp" />
+</LinearLayout>

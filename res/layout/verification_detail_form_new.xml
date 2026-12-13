@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/verificationFormLl" android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:text="@string/identification_detail_text" style="@style/TextAppearance.Uikit.Headline4" />
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/ppImageLabel" android:layout_marginTop="0.0dip" android:text="@string/pp_photo_text" style="@style/Widget.App.TextView.Title" />
+            <LinearLayout android:id="@id/ppImageLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/ppImageButton" android:text="@string/pp_size_photo_text" style="@style/Widget.Kyc_Document_Button" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/ppImageIV" android:visibility="gone" android:layout_height="@dimen/_125sdp" style="@style/match_parent_wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/ppImageRequiredTV" style="@style/Widget.App.Text.Error" />
+            </LinearLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_marginTop="@dimen/_14sdp" style="@style/Widget.Uikit.NoClip">
+                <com.google.android.material.button.MaterialButton android:id="@id/ppImageView" android:visibility="visible" android:text="@string/view_image_text" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+                <com.google.android.material.button.MaterialButton android:id="@id/ppEditIV" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:contentDescription="@string/edit_text" android:layout_toStartOf="@id/ppDownloadIV" app:icon="@drawable/uikit_28dp_ic_edit" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toLeftOf="@id/ppDownloadIV" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light.Icon" />
+                <com.google.android.material.button.MaterialButton android:id="@id/ppDownloadIV" android:contentDescription="@string/download_text" app:icon="@drawable/uikit_28dp_ic_download_1" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light.Icon" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/documentsLabel" android:layout_marginTop="0.0dip" android:text="@string/document_photos_text" style="@style/Widget.App.TextView.Title" />
+            <LinearLayout android:id="@id/documentFrontLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/documentFrontButton" android:text="@string/document_front_text" style="@style/Widget.Kyc_Document_Button" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/documentFrontIV" android:visibility="gone" android:layout_height="@dimen/_125sdp" style="@style/match_parent_wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/documentFrontRequiredTV" style="@style/Widget.App.Text.Error" />
+            </LinearLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_marginTop="@dimen/_14sdp" style="@style/Widget.Uikit.NoClip">
+                <com.google.android.material.button.MaterialButton android:id="@id/documentFrontView" android:visibility="visible" android:text="@string/view_image_text" android:layout_centerHorizontal="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+                <com.google.android.material.button.MaterialButton android:id="@id/frontEditIV" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:contentDescription="@string/edit_text" app:icon="@drawable/uikit_28dp_ic_edit" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toLeftOf="@id/frontdownloadIV" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light.Icon" />
+                <com.google.android.material.button.MaterialButton android:id="@id/frontdownloadIV" android:contentDescription="@string/download_text" app:icon="@drawable/uikit_28dp_ic_download_1" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light.Icon" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <View android:id="@id/horizontalLine" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" style="@style/Widget.Uikit.View.Divider.Dotted.Horizontal" />
+            <LinearLayout android:id="@id/documentBackLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/documentBackButton" android:text="@string/document_back_text" style="@style/Widget.Kyc_Document_Button" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/documentBackIV" android:visibility="gone" android:layout_height="@dimen/_125sdp" style="@style/match_parent_wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/documentBackRequiredTV" style="@style/Widget.App.Text.Error" />
+            </LinearLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_marginTop="@dimen/_14sdp" style="@style/Widget.Uikit.NoClip">
+                <com.google.android.material.button.MaterialButton android:id="@id/documentBackView" android:visibility="visible" android:text="@string/view_image_text" android:layout_centerHorizontal="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+                <com.google.android.material.button.MaterialButton android:id="@id/backEditIV" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:contentDescription="@string/edit_text" app:icon="@drawable/uikit_28dp_ic_edit" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toLeftOf="@id/backdownloadIV" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light.Icon" />
+                <com.google.android.material.button.MaterialButton android:id="@id/backdownloadIV" android:contentDescription="@string/download_text" app:icon="@drawable/uikit_28dp_ic_download_1" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light.Icon" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/docDetailsCV" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="0.0dip" android:text="@string/document_detail_text" style="@style/Widget.App.TextView.Title" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/documentTypeSpinner" app:cs_floatingLabelText="@string/document_type_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/documentNoEt" style="@style/Widget.Uikit.CustomEditText.Document" />
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/docIssuedFromET" app:catv_floatingLabelText="@string/doc_issued_from_text" app:catv_hint="@string/hint_search_address_here" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+            <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_8sdp" android:text="@string/doc_issued_date_text" style="@style/TextAppearance.Uikit.Body" />
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/adBsSpinner" android:layout_width="0.0dip" android:layout_weight="1.3" app:cs_floatingLabelText="@string/ad_bs_text" style="@style/Widget.Uikit.CustomSpinner" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/yearDob" android:layout_width="0.0dip" android:layout_weight="1.4" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Year" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/monthDob" android:layout_width="0.0dip" android:layout_weight="0.8" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Month" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/dayDob" android:layout_width="0.0dip" android:layout_weight="0.8" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Day" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/professionCV" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="0.0dip" android:text="@string/profession_text" style="@style/Widget.App.TextView.Title" />
+            <LinearLayout android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/occupationSpinner" android:layout_weight="1.0" app:cs_floatingLabelText="@string/occupation_text" style="@style/Widget.Uikit.CustomSpinner" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/panNoEt" android:layout_weight="1.5" android:layout_marginStart="@dimen/_4sdp" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.Pan" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_marginBottom="@dimen/_16sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/kycLandingPageLayout" android:background="@drawable/background_gradiant_rounded_corner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentStart="true" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/kycLandingPageIcon" android:padding="@dimen/_6sdp" android:layout_width="@dimen/_40sdp" android:layout_height="@dimen/_40sdp" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:textAppearance="@style/TextAppearance.AppCompat.Title" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/kycLandingPageTitle" android:layout_width="0.0dip" android:layout_marginStart="@dimen/_16sdp" app:layout_constraintStart_toEndOf="@id/kycLandingPageLayout" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/kycLandingInfoBody" android:layout_width="0.0dip" android:maxLines="3" android:layout_marginStart="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/kycLandingPageLayout" app:layout_constraintTop_toBottomOf="@id/kycLandingPageTitle" style="@style/TextAppearance.Uikit.Caption" />
+</androidx.constraintlayout.widget.ConstraintLayout>

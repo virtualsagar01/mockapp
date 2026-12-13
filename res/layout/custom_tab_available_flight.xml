@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/titleTV" style="@style/TextAppearance.Uikit.Body2" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/dateTV" style="@style/TextAppearance.Uikit.Body2" />
+</LinearLayout>

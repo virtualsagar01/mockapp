@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:id="@id/key" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Caption" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/value_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/esewa_care_confirmation_terms_and_conditions" android:layout_marginStart="@dimen/_6sdp" style="@style/TextAppearance.Uikit.Caption" />
+</LinearLayout>

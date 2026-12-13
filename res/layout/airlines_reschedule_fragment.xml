@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:id="@id/nested_scrollView" style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/airlinesSpinner" app:cs_floatingLabelText="@string/title_airlines" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/nameET" app:cet_floatingLabelText="@string/passenger_name_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/newNameET" android:visibility="gone" app:cet_floatingLabelText="@string/new_passenger_name_label" style="@style/Widget.Uikit.CustomEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/ticketNoET" app:cet_floatingLabelText="@string/ticket_no_label" style="@style/Widget.Uikit.CustomEditText.Number" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/flightDateET" android:visibility="visible" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" app:catv_floatingLabelText="@string/flight_date_label" app:catv_hint="@string/hint_date" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Calendar" />
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/changeDateET" android:visibility="visible" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" app:catv_floatingLabelText="@string/change_date_label" app:catv_hint="@string/hint_date" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Calendar" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/timeET" android:visibility="visible" app:catv_floatingLabelText="@string/change_time_label" app:catv_hint="@string/hint_time" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Time" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEditText" app:cet_minimum="100" style="@style/Widget.Uikit.CustomEditText.Amount" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEditText" app:cet_floatingLabelText="@string/remarks_label" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+        <include android:id="@id/buttons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

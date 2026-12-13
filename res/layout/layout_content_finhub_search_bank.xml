@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView app:cardCornerRadius="0.0dip" style="@style/Widget.Uikit.CardView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/bankListLayout" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/colSelectText" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/select_bank_title" app:layout_constraintEnd_toStartOf="@id/colTitleTextView" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Label.Medium" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/colTitleTextView" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/interest_text" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Label.Medium" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/gridRV" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/colSelectText" style="@style/match_parent_wrap_content" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout android:id="@id/emptyImageListLayout" android:paddingLeft="@dimen/_36sdp" android:paddingTop="@dimen/_100sdp" android:paddingRight="@dimen/_36sdp" android:paddingBottom="@dimen/_100sdp" android:visibility="gone" android:paddingHorizontal="@dimen/_36sdp" android:paddingVertical="@dimen/_100sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:layout_width="@dimen/_200sdp" android:layout_height="@dimen/_200sdp" app:srcCompat="@drawable/uikit_ic_es_empty_image_list" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/empty_state_sorry_title" style="@style/TextAppearance.Uikit.Body2.Medium" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/bank_not_found_body_msg" style="@style/TextAppearance.Uikit.Caption" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

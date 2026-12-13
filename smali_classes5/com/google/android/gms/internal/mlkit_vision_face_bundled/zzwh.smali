@@ -1,0 +1,43 @@
+.class interface abstract Lcom/google/android/gms/internal/mlkit_vision_face_bundled/zzwh;
+.super Ljava/lang/Object;
+.source "r8-map-id-af440316e7b988c2b9fd3d29947eb8fa88a0db4c59afb4eb31a48241ee927a4d"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract zza(Ljava/lang/Object;)I
+.end method
+
+.method public abstract zzb(Ljava/lang/Object;)I
+.end method
+
+.method public abstract zze()Ljava/lang/Object;
+.end method
+
+.method public abstract zzf(Ljava/lang/Object;)V
+.end method
+
+.method public abstract zzg(Ljava/lang/Object;Ljava/lang/Object;)V
+.end method
+
+.method public abstract zzh(Ljava/lang/Object;[BIILcom/google/android/gms/internal/mlkit_vision_face_bundled/zztj;)V
+.end method
+
+.method public abstract zzi(Ljava/lang/Object;Lcom/google/android/gms/internal/mlkit_vision_face_bundled/zzxi;)V
+.end method
+
+.method public abstract zzj(Ljava/lang/Object;Ljava/lang/Object;)Z
+.end method
+
+.method public abstract zzk(Ljava/lang/Object;)Z
+.end method

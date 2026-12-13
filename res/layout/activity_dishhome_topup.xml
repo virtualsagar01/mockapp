@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/dishhomeSpinner" app:cs_floatingLabelText="@string/dishhome_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/dishHomeAccount" style="@style/Widget.Uikit.CustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/dishHomeTopupSpinner" app:cs_floatingLabelText="@string/topup_amount_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

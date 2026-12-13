@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_fund_transfer" app:startDestination="@id/fundTransferEsewaIdFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="fragment_fund_trasnfer_esewa_id" android:name="com.f1soft.esewa.mf.p2p.fundtransfer.ui.fragment.FundTransferEsewaIdFragment" android:id="@id/fundTransferEsewaIdFragment">
+        <action android:id="@id/action_fundTransferEsewaIdFragment_to_fundTransferAmountFragment" app:destination="@id/fundTransferAmountFragment" />
+    </fragment>
+    <fragment android:label="fragment_fund_transfer_amount" android:name="com.f1soft.esewa.mf.p2p.fundtransfer.ui.fragment.FundTransferAmountFragment" android:id="@id/fundTransferAmountFragment">
+        <action android:id="@id/action_fundTransferAmountFragment_to_fundTransferPurposeFragment" app:destination="@id/fundTransferPurposeFragment" />
+        <action android:id="@id/action_fundTransferAmountFragment_to_fundTransferEsewaIdFragment" app:destination="@id/fundTransferEsewaIdFragment" />
+    </fragment>
+    <fragment android:label="fragment_fund_transfer_purpose" android:name="com.f1soft.esewa.mf.p2p.fundtransfer.ui.fragment.FundTransferPurposeFragment" android:id="@id/fundTransferPurposeFragment">
+        <action android:id="@id/action_fundTransferPurposeFragment_to_fundTransferAmountFragment" app:destination="@id/fundTransferAmountFragment" />
+        <action android:id="@id/action_fundTransferPurposeFragment_to_fundTransferConfirmationFragment" app:destination="@id/fundTransferConfirmationFragment" />
+    </fragment>
+    <fragment android:label="fragment_fund_transfer_confirmation" android:name="com.f1soft.esewa.mf.p2p.fundtransfer.ui.fragment.FundTransferConfirmationFragment" android:id="@id/fundTransferConfirmationFragment">
+        <action android:id="@id/action_fundTransferConfirmationFragment_to_fundTransferPurposeFragment" app:destination="@id/fundTransferPurposeFragment" />
+        <action android:id="@id/action_fundTransferConfirmationFragment_to_fundTransferMiniStatementFragment" app:destination="@id/fundTransferMiniStatementFragment" />
+    </fragment>
+    <fragment android:label="fragment_fund_transfer_mini_statement" android:name="com.f1soft.esewa.mf.p2p.fundtransfer.ui.fragment.FundTransferMiniStatementFragment" android:id="@id/fundTransferMiniStatementFragment">
+        <action android:id="@id/action_fundTransferMiniStatementFragment_to_fundTransferEsewaIdFragment" app:destination="@id/fundTransferEsewaIdFragment" />
+    </fragment>
+</navigation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:paddingTop="@dimen/_2sdp" android:paddingBottom="@dimen/_2sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/snoTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="0.5" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/packageNameTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/startDateTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/endDateTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    </LinearLayout>
+    <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+</LinearLayout>

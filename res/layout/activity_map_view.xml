@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolbarLayout" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" />
+    <androidx.fragment.app.FragmentContainerView android:name="com.google.android.gms.maps.SupportMapFragment" android:id="@id/map" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/toolbarLayout" />
+    <RelativeLayout android:id="@id/terrainLayout" android:background="@drawable/background_grey_rounded_corner_ripple_effect" android:layout_marginTop="@dimen/_8sdp" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintLeft_toLeftOf="@id/map" app:layout_constraintTop_toTopOf="@id/map" style="@style/wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/icon_size_x_small" android:layout_height="@dimen/icon_size_x_small" android:layout_margin="@dimen/_6sdp" android:layout_centerInParent="true" app:srcCompat="@drawable/uikit_18dp_ic_layers" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

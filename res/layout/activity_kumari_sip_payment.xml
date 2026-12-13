@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/chosenSipType" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_minus16sdp" android:layout_marginTop="@dimen/_minus16sdp" android:layout_marginRight="@dimen/_minus16sdp" android:layout_marginHorizontal="@dimen/_minus16sdp" app:layout_constraintTop_toTopOf="parent" layout="@layout/layout_kumari_sip_selected_scheme" />
+    <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/chosenSipType" style="@style/Widget.Uikit.CardView.Outlined">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/lumpsumAmtET" android:visibility="gone" android:hint="@string/app_sip_enter_lumpsum_amount" app:mat_floatingLabelText="@string/app_sip_lumpsum_amount" style="@style/Widget.Uikit.MaterialEditText" />
+            <include android:id="@id/noInstallmentLayout" android:visibility="gone" layout="@layout/layout_kumari_sip_no_installment" />
+            <include android:id="@id/installmentLayout" layout="@layout/layout_kumari_sip_installments" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

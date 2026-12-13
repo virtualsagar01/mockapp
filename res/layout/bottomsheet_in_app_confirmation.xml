@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingLarge">
+        <RelativeLayout android:id="@id/codeLayout" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/confirm" android:drawablePadding="@dimen/_8sdp" android:layout_centerVertical="true" android:layout_toStartOf="@id/iconCloseAlert" android:layout_alignParentStart="true" app:drawableStartCompat="@drawable/uikit_28dp_ic_info" style="@style/TextAppearance.Uikit.Headline6" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconCloseAlert" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/alertMessage" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/are_you_sure_raise_issue_msg" style="@style/TextAppearance.Uikit.Headline6" />
+        <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/agreementCb" android:layout_marginTop="@dimen/_14sdp" app:check_required="true" style="@style/Widget.Uikit.CheckBox" />
+        <com.google.android.material.button.MaterialButton android:id="@id/confirmButton" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/yes_confirm_button_label" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rowParentLL" android:padding="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/iconProductLL" android:background="@drawable/uikit_vd_shimmer_rectangle_medium_rounded_corner" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" android:layout_margin="@dimen/_8sdp" android:layout_centerVertical="true" />
+    <View android:id="@id/titleTV" android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="wrap_content" android:layout_height="@dimen/_16sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_centerVertical="true" android:layout_marginStart="@dimen/_16sdp" android:layout_marginEnd="@dimen/_8sdp" android:layout_toStartOf="@id/arrow_expand_imageview" android:layout_toEndOf="@id/iconProductLL" />
+    <View android:id="@id/arrow_expand_imageview" android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/icon_size_x_small" android:layout_height="@dimen/icon_size_x_small" android:layout_margin="@dimen/_8sdp" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

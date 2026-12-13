@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/container" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.ScrollView">
+        <RelativeLayout android:clipChildren="false" android:clipToPadding="false" style="@style/match_parent_wrap_content">
+            <View style="@style/Widget.Uikit.Toolbar.Overhang" />
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium.NoClip">
+                <com.google.android.material.card.MaterialCardView android:layout_marginBottom="@dimen/layout_default_half_padding" style="@style/match_parent_wrap_content">
+                    <LinearLayout android:gravity="center_vertical" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <include android:id="@id/layoutCustomProductLogoCircle" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" layout="@layout/layout_custom_product_logo_circle" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:textColor="@color/uikit_ec_color_text_dark" android:ellipsize="end" android:id="@id/banknameTV" android:maxLines="1" android:layout_marginStart="@dimen/_8sdp" style="@style/wrap_content" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/layout_default_half_padding" android:layout_marginBottom="@dimen/layout_default_half_padding" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/account_details" style="@style/TextAppearance.Uikit.Body" />
+                        <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_2sdp" android:layout_marginBottom="@dimen/_16sdp" android:text="@string/account_details_description" />
+                        <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/accountHolderNameSpinner" android:visibility="gone" app:cs_floatingLabelText="@string/account_holder_name_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/accountHolderNameEditText" app:cet_floatingLabelText="@string/account_holder_name_label_text" style="@style/Widget.Uikit.CustomEditText.Bank" />
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/accountNumberET" app:cet_hint="@string/receiver_account_no_hint" style="@style/Widget.Uikit.CustomEditText.BankAccountNumber" />
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEditText" android:visibility="gone" app:cet_floatingLabelText="@string/mobile_number_label_text" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+                            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/mobileNumberSpinner" android:visibility="gone" app:cs_floatingLabelText="@string/mobile_number_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <include android:id="@id/formButtons" layout="@layout/proceed_clear_button_layout" />
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

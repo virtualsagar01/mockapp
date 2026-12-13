@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedSV" android:layout_height="fill_parent" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_100sdp" android:layout_height="wrap_content" android:layout_margin="@dimen/_10sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/ic_cashout_complete" />
+                    <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/postFixMessageTV" android:layout_marginLeft="@dimen/_20sdp" android:layout_marginRight="@dimen/_20sdp" android:text="@string/cashout_success_title" style="@style/match_parent_wrap_content" />
+                    <View android:background="@color/uikit_ec_color_primary" android:layout_width="@dimen/_8sdp" android:layout_height="@dimen/_2sdp" android:layout_margin="@dimen/_16sdp" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecylerview" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" style="@style/match_parent_wrap_content" />
+                    <FrameLayout android:background="@color/uikit_ec_color_body_bg" android:padding="@dimen/_8sdp" android:layout_marginTop="@dimen/_16sdp" style="@style/match_parent_wrap_content">
+                        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalAmountLtv" app:lv_label="@string/total_amount_label" app:lv_label_style="bold" app:lv_value="@string/default_amount_with_nrs" app:lv_value_style="bold" style="@style/match_parent_wrap_content" />
+                    </FrameLayout>
+                    <View android:background="@color/uikit_ec_color_primary" android:layout_width="@dimen/_8sdp" android:layout_height="@dimen/_2sdp" android:layout_margin="@dimen/_16sdp" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_dark" android:gravity="center" android:layout_marginBottom="@dimen/_16sdp" android:text="@string/thank_you" style="@style/wrap_content" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.button.MaterialButton android:id="@id/finishButton" android:layout_marginTop="@dimen/_10sdp" android:text="@string/ok_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/personalDetailsTV" android:text="@string/app_sip_personal_details" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Caption" />
+    <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/firstNameET" android:hint="@string/app_sip_enter_first_name" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/personalDetailsTV" app:mat_floatingLabelText="@string/app_sip_first_name" style="@style/Widget.Uikit.MaterialEditText.FirstName" />
+    <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/lastNameET" android:hint="@string/app_sip_enter_last_name" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/firstNameET" app:mat_floatingLabelText="@string/app_sip_last_name" style="@style/Widget.Uikit.MaterialEditText.LastName" />
+</androidx.constraintlayout.widget.ConstraintLayout>

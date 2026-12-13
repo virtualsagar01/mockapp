@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/uikit_vd_oval_secondary" android:layout_width="@dimen/_40sdp" android:layout_height="@dimen/_40sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_white" android:gravity="center" android:layout_gravity="center" android:id="@id/initialMerchantText" android:background="@drawable/uikit_vd_oval" android:layout_width="@dimen/_34sdp" android:layout_height="@dimen/_34sdp" android:includeFontPadding="false" android:textAllCaps="true" style="@style/TextAppearance.Uikit.Headline4.SemiBold" />
+</FrameLayout>

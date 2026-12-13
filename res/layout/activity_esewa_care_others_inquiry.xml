@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/extraService" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/inquiryForOthersView" android:visibility="visible" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/buyingForOthersView" android:paddingBottom="@dimen/_8sdp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvBuyingFor2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_buying_for_other" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivInfo2" android:tint="@color/uikit_ec_color_primary" android:contentDescription="@string/app_content_description_information" android:layout_marginStart="@dimen/_4sdp" app:layout_constraintBottom_toBottomOf="@id/tvBuyingFor2" app:layout_constraintStart_toEndOf="@id/tvBuyingFor2" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_16dp_multi_ic_info_fq" style="@style/wrap_content" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/etFullName" android:layout_marginTop="@dimen/_14sdp" android:hint="@string/hint_full_name" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/etMobileNo" android:hint="@string/hint_mobile_no" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

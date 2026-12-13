@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="@dimen/_4sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:layout_height="@dimen/_72sdp" android:paddingHorizontal="@dimen/_4sdp" style="@style/wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/tabIcon" android:visibility="gone" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintBottom_toTopOf="@id/tabText" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:gravity="center|top" android:id="@id/tabText" android:maxLines="2" android:minLines="2" android:textAlignment="center" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/TextAppearance.Uikit.Body2" />
+</androidx.constraintlayout.widget.ConstraintLayout>

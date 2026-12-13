@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_height="fill_parent" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <RelativeLayout style="@style/match_parent">
+        <androidx.core.widget.NestedScrollView android:id="@id/container" style="@style/Widget.Uikit.ScrollView">
+            <RelativeLayout style="@style/match_parent_wrap_content">
+                <View android:id="@id/curveBg" android:layout_height="@dimen/_24sdp" style="@style/Widget.Uikit.Toolbar.Overhang" />
+                <com.google.android.material.card.MaterialCardView android:id="@id/filterCard" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" app:contentPadding="0.0dip" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+                            <LinearLayout android:gravity="center_vertical" android:paddingTop="@dimen/_16sdp" android:paddingBottom="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                                <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_50sdp" android:layout_height="@dimen/_16sdp" android:layout_marginLeft="@dimen/_12sdp" android:layout_marginRight="@dimen/_12sdp" />
+                                <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_80sdp" android:layout_height="@dimen/_16sdp" android:layout_marginLeft="@dimen/_12sdp" android:layout_marginRight="@dimen/_12sdp" />
+                                <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_70sdp" android:layout_height="@dimen/_16sdp" android:layout_marginLeft="@dimen/_12sdp" android:layout_marginRight="@dimen/_12sdp" />
+                                <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_60sdp" android:layout_height="@dimen/_16sdp" android:layout_marginLeft="@dimen/_12sdp" android:layout_marginRight="@dimen/_12sdp" />
+                            </LinearLayout>
+                        </com.facebook.shimmer.ShimmerFrameLayout>
+                        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/filterRv" android:visibility="gone" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <androidx.core.widget.NestedScrollView android:layout_below="@id/filterCard" style="@style/Widget.Uikit.ScrollView">
+                    <FrameLayout style="@style/match_parent_wrap_content">
+                        <LinearLayout android:id="@id/emptyStateLL" style="@style/Widget.App.EmptyState.Container">
+                            <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+                            <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyMessage" android:text="@string/no_data_packs_available_right_now" style="@style/Widget.App.EmptyState.Title" />
+                        </LinearLayout>
+                        <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer1" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+                            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                                <include layout="@layout/shimmer_row_data_pack" />
+                                <include layout="@layout/shimmer_row_data_pack" />
+                                <include layout="@layout/shimmer_row_data_pack" />
+                                <include layout="@layout/shimmer_row_data_pack" />
+                            </LinearLayout>
+                        </com.facebook.shimmer.ShimmerFrameLayout>
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/datapackRv" style="@style/match_parent_wrap_content" />
+                    </FrameLayout>
+                </androidx.core.widget.NestedScrollView>
+            </RelativeLayout>
+        </androidx.core.widget.NestedScrollView>
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView.NoPadding"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <include android:id="@id/topHalfContent" layout="@layout/layout_fm_dashboard_top_bar_content" />
+        <com.google.android.material.divider.MaterialDivider android:id="@id/divider" android:layout_marginLeft="@dimen/_12sdp" android:layout_marginRight="@dimen/_12sdp" android:layout_marginHorizontal="@dimen/_12sdp" style="@style/Widget.Uikit.Divider" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/containerAddExpenses" android:background="?selectableItemBackground" android:paddingLeft="@dimen/_12sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_12sdp" android:paddingBottom="@dimen/_12sdp" android:paddingHorizontal="@dimen/_12sdp" style="@style/match_parent_wrap_content">
+            <FrameLayout android:id="@id/iconContainer" android:background="@drawable/uikit_vd_oval" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:backgroundTint="@color/uikit_ec_color_primary_bg_light" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/uikit_28dp_ic_add_filled" style="@style/match_parent" />
+            </FrameLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/labelAddExpenses" android:layout_width="0.0dip" android:text="@string/add_expenses" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintBottom_toTopOf="@id/labelAddExpensesManually" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/iconContainer" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/labelAddExpensesManually" android:layout_width="0.0dip" android:text="@string/add_expense_manually" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/iconContainer" app:layout_constraintTop_toBottomOf="@id/labelAddExpenses" style="@style/TextAppearance.Uikit.SubCaption" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

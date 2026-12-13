@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/codeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/enter_code_here" app:layout_constraintBottom_toTopOf="@id/firstET" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" style="@style/TextAppearance.Uikit.Label" />
+                <androidx.constraintlayout.widget.Barrier android:id="@id/barrier" android:layout_width="wrap_content" android:layout_height="wrap_content" app:barrierDirection="bottom" app:barrierMargin="@dimen/_2sdp" app:constraint_referenced_ids="codeLabel" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/firstET" app:layout_constraintEnd_toStartOf="@id/secondET" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/barrier" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/secondET" app:layout_constraintEnd_toStartOf="@id/thirdET" app:layout_constraintStart_toEndOf="@id/firstET" app:layout_constraintTop_toBottomOf="@id/barrier" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/thirdET" app:layout_constraintEnd_toStartOf="@id/forthET" app:layout_constraintStart_toEndOf="@id/secondET" app:layout_constraintTop_toBottomOf="@id/barrier" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/forthET" app:layout_constraintEnd_toStartOf="@id/fifthET" app:layout_constraintStart_toEndOf="@id/thirdET" app:layout_constraintTop_toBottomOf="@id/barrier" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/fifthET" app:layout_constraintEnd_toStartOf="@id/sixthET" app:layout_constraintStart_toEndOf="@id/forthET" app:layout_constraintTop_toBottomOf="@id/barrier" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/sixthET" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/fifthET" app:layout_constraintTop_toBottomOf="@id/barrier" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/errorMsgOldTV" android:visibility="gone" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_minus12sdp" android:text="@string/required_label" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/firstET" style="@style/Widget.Uikit.CustomComponent.ErrorMessage" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/tooltip" android:layout_marginLeft="@dimen/_10sdp" android:layout_marginRight="@dimen/_10sdp" android:layout_marginHorizontal="@dimen/_10sdp" style="@style/match_parent_wrap_content">
+                <com.google.android.material.card.MaterialCardView android:id="@id/messageCard" android:visibility="gone" app:cardBackgroundColor="@color/uikit_ec_color_tooltip_bg" app:cardElevation="0.0dip" app:contentPadding="0.0dip" app:layout_constraintBottom_toTopOf="@id/triangle" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/wrap_content">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_tooltip_fg" android:id="@id/label" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_4sdp" android:layout_marginRight="@dimen/_8sdp" android:layout_marginBottom="@dimen/_4sdp" android:minWidth="@dimen/_50sdp" android:layout_marginHorizontal="@dimen/_8sdp" android:layout_marginVertical="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Caption" />
+                </com.google.android.material.card.MaterialCardView>
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/triangle" android:layout_width="wrap_content" android:layout_height="@dimen/_10sdp" android:adjustViewBounds="true" android:rotation="90.0" android:layout_marginStart="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="@id/messageCard" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="@id/messageCard" app:layout_constraintTop_toBottomOf="@id/messageCard" app:srcCompat="@drawable/uikit_24dp_ic_triangle_indicator" app:tint="@color/uikit_ec_color_tooltip_bg" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/messageTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tms_otp_message" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/errorMsgOldTV" style="@style/TextAppearance.Uikit.Caption" />
+            <LinearLayout android:gravity="center" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/otp_not_received_label" style="@style/TextAppearance.Uikit.Label" />
+                <FrameLayout android:layout_marginStart="@dimen/_4sdp" style="@style/wrap_content">
+                    <com.google.android.material.button.MaterialButton android:layout_gravity="center_vertical" android:id="@id/resendOtpButton" android:visibility="invisible" android:text="@string/resend_button_label" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center_vertical" android:id="@id/optTimer" android:padding="@dimen/_4sdp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/resend_otp_in_value" style="@style/TextAppearance.Uikit.Caption.Italic" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/client_details" style="@style/TextAppearance.Uikit.Headline6" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/infoRv" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

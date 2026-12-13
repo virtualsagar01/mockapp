@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/_8sdp" android:text="@string/choose_package_label" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/packagesRV" style="@style/match_parent_wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_16sdp" android:text="@string/or_text" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/enter_vote_manually_label" style="@style/TextAppearance.Uikit.Body" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/voteET" app:cet_floatingLabelText="@string/vote_count_label" style="@style/Widget.Uikit.CustomEditText.Number" />
+        <RelativeLayout android:layout_marginTop="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vote_price_label" android:layout_toStartOf="@id/voteAmount" android:layout_alignParentStart="true" style="@style/TextAppearance.Uikit.Headline6" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:id="@id/voteAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" style="@style/TextAppearance.Uikit.Headline6" />
+        </RelativeLayout>
+        <include android:id="@id/layoutProceedClearButton" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

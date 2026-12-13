@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/lineConnector" android:background="#ffe0e0e0" android:layout_width="2.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="@id/iconContainer" app:layout_constraintStart_toStartOf="@id/iconContainer" app:layout_constraintTop_toTopOf="parent" />
+    <FrameLayout android:id="@id/iconContainer" android:layout_width="40.0dip" android:layout_height="40.0dip" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/instructionIcon" android:background="@drawable/uikit_vd_appwidget_rectangle_medium_rounded_corner" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:contentDescription="@string/app_content_description_instruction" app:tint="@color/white" />
+    </FrameLayout>
+    <TextView android:textAppearance="@style/TextAppearance.Material3.BodyLarge" android:textColor="?android:textColorPrimary" android:id="@id/instructionText" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="16.0dip" app:layout_constraintBottom_toBottomOf="@id/iconContainer" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/iconContainer" app:layout_constraintTop_toTopOf="@id/iconContainer" />
+</androidx.constraintlayout.widget.ConstraintLayout>

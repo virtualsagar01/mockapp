@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="bottom" android:paddingLeft="@dimen/_4sdp" android:paddingTop="@dimen/_4sdp" android:paddingRight="@dimen/_4sdp" android:paddingHorizontal="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/passengerTypeTV" style="@style/TextAppearance.Uikit.Body" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/nepaliPrice" style="@style/TextAppearance.Uikit.Headline4" />
+    <LinearLayout android:id="@id/layoutCashBackPopUp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:text="@string/esewa_cashback_text" android:layout_weight="0.0" android:layout_marginEnd="@dimen/_2sdp" style="@style/TextAppearance.Uikit.Body" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:id="@id/CashbackTVPopUp" android:layout_weight="0.0" style="@style/TextAppearance.Uikit.Headline6" />
+    </LinearLayout>
+    <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.Divider" />
+</LinearLayout>

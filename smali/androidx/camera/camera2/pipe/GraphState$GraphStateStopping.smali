@@ -1,0 +1,73 @@
+.class public final Landroidx/camera/camera2/pipe/GraphState$GraphStateStopping;
+.super Landroidx/camera/camera2/pipe/GraphState;
+.source "r8-map-id-af440316e7b988c2b9fd3d29947eb8fa88a0db4c59afb4eb31a48241ee927a4d"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/camera/camera2/pipe/GraphState;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "GraphStateStopping"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\n\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\u0008\u00c6\u0002\u0018\u00002\u00020\u0001\u00a8\u0006\u0002"
+    }
+    d2 = {
+        "Landroidx/camera/camera2/pipe/GraphState$GraphStateStopping;",
+        "Landroidx/camera/camera2/pipe/GraphState;",
+        "camera-camera2-pipe"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x1,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final b:Landroidx/camera/camera2/pipe/GraphState$GraphStateStopping;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Landroidx/camera/camera2/pipe/GraphState$GraphStateStopping;
+
+    .line 2
+    .line 3
+    const-string v1, "GRAPH_STOPPING"
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Landroidx/camera/camera2/pipe/GraphState;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Landroidx/camera/camera2/pipe/GraphState$GraphStateStopping;->b:Landroidx/camera/camera2/pipe/GraphState$GraphStateStopping;
+
+    .line 9
+    .line 10
+    return-void
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+.end method

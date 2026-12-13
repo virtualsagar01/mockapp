@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/issueHistoryList" android:visibility="gone" android:paddingStart="@dimen/_10sdp" android:paddingEnd="0.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent" />
+    <com.google.android.material.card.MaterialCardView android:id="@id/emptyCardView" android:visibility="gone" android:layout_marginLeft="@dimen/_10sdp" android:layout_marginRight="@dimen/_10sdp" android:layout_marginBottom="@dimen/_10sdp" android:layout_marginHorizontal="@dimen/_10sdp" app:contentPadding="0.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent_wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:padding="@dimen/_18sdp" style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/emptyStateImage" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_es_support" style="@style/wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:gravity="center" android:id="@id/issueSupportTitleMsg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintTop_toBottomOf="@id/emptyStateImage" style="@style/TextAppearance.MaterialComponents.Subtitle1" />
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/issueSupportBodyMsg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintTop_toBottomOf="@id/issueSupportTitleMsg" style="@style/TextAppearance.MaterialComponents.Subtitle1" />
+            <com.google.android.material.divider.MaterialDivider android:id="@id/dividerView" android:layout_marginTop="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/issueSupportBodyMsg" style="@style/Widget.Uikit.Divider" />
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/issueSupportBodySemiMsg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/support_guidance_msg" app:layout_constraintTop_toBottomOf="@id/dividerView" style="@style/TextAppearance.MaterialComponents.Body2" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:gravity="center" android:id="@id/issueHelpFaqText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/help_faq_label" app:layout_constraintTop_toBottomOf="@id/issueSupportBodySemiMsg" style="@style/TextAppearance.MaterialComponents.Subtitle2" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" android:visibility="gone" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/emptyCardView" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <include layout="@layout/shimmer_row_issue_list" />
+            <include layout="@layout/shimmer_row_issue_list" />
+            <include layout="@layout/shimmer_row_issue_list" />
+            <include layout="@layout/shimmer_row_issue_list" />
+            <include layout="@layout/shimmer_row_issue_list" />
+            <include layout="@layout/shimmer_row_issue_list" />
+            <include layout="@layout/shimmer_row_issue_list" />
+        </LinearLayout>
+    </com.facebook.shimmer.ShimmerFrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

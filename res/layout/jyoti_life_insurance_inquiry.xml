@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/policyNumberET" android:maxLength="10" android:digits="@string/digits_numbers" android:inputType="phone" app:mat_floatingLabelText="@string/policy_number_label_text" app:mat_isRequired="true" style="@style/Widget.Uikit.MaterialEditText" />
+        <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_8sdp" android:text="@string/dob_label_text_ad_bs" style="@style/TextAppearance.Uikit.Body" />
+        <LinearLayout android:id="@id/dobLL" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/adBsSpinner" android:layout_width="0.0dip" android:layout_weight="1.4" android:layout_marginEnd="@dimen/_4sdp" app:ms_floatingLabelText="@string/ad_bs_text" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/yearDob" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:maxLength="4" android:digits="@string/digits_numbers" android:layout_weight="1.2" android:inputType="phone" app:mat_floatingLabelText="@string/format_year" app:mat_inValidMessage="@string/invalid_year_text" app:mat_isShowHelperText="false" style="@style/Widget.Uikit.MaterialEditText" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/monthDob" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:maxLength="2" android:digits="@string/digits_numbers" android:layout_weight="0.8" android:inputType="phone" app:mat_floatingLabelText="@string/format_month" app:mat_inValidMessage="@string/invalid_month_text" app:mat_isShowHelperText="false" app:mat_maximum="12" app:mat_minimum="1" style="@style/Widget.Uikit.MaterialEditText" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/dayDob" android:layout_width="0.0dip" android:maxLength="2" android:digits="@string/digits_numbers" android:layout_weight="0.8" android:inputType="phone" android:layout_marginStart="@dimen/_4sdp" app:mat_floatingLabelText="@string/format_day" app:mat_inValidMessage="@string/invalid_day_text" app:mat_isShowHelperText="false" app:mat_minimum="1" style="@style/Widget.Uikit.MaterialEditText" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

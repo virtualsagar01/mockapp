@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent_wrap_content">
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollViewBodyLayout" style="@style/Widget.Uikit.ScrollView">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium.NoClip">
+                <com.google.android.material.card.MaterialCardView android:id="@id/walletBalanceCard" style="@style/Widget.Uikit.CardView">
+                    <RelativeLayout style="@style/match_parent_wrap_content">
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/walletDropArrow" android:background="?selectableItemBackgroundBorderless" android:layout_marginTop="@dimen/_10sdp" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_caret_down" style="@style/wrap_content" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/walletBalanceLabel" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="0.0dip" android:text="@string/wallet_balance_label" style="@style/Widget.App.TextView.Title" />
+                        <include android:id="@id/walletLimit" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/walletBalanceLabel" layout="@layout/layout_txn_velocity_single_progress" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center_horizontal" android:id="@id/additionalMsgTV" android:visibility="gone" android:layout_marginTop="@dimen/_12sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_below="@id/walletLimit" style="@style/match_parent_wrap_content" />
+                        <com.google.android.material.button.MaterialButton android:id="@id/updateKycButton" android:visibility="gone" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:text="@string/update_kyc_label" android:layout_below="@id/additionalMsgTV" android:layout_marginHorizontal="@dimen/_4sdp" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/bankLoadCV" android:layout_marginTop="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.CardView">
+                    <RelativeLayout style="@style/match_parent_wrap_content">
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/bankTransferDropArrow" android:background="?selectableItemBackgroundBorderless" android:layout_marginTop="@dimen/_10sdp" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_caret_down" style="@style/wrap_content" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/walletBankLabel" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="0.0dip" android:text="@string/bank_transfer_label" style="@style/Widget.App.TextView.Title" />
+                        <include android:id="@id/bankTransfer" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/walletBankLabel" layout="@layout/layout_txn_velocity_double_progress" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/p2pCV" android:layout_marginTop="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.CardView">
+                    <RelativeLayout style="@style/match_parent_wrap_content">
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/sendMoneyDropArrow" android:background="?selectableItemBackgroundBorderless" android:layout_marginTop="@dimen/_10sdp" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_caret_down" style="@style/wrap_content" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/sendMoneyLabel" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="0.0dip" android:text="@string/send_money_p2p_label" style="@style/Widget.App.TextView.Title" />
+                        <include android:id="@id/sendMoney" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/sendMoneyLabel" layout="@layout/layout_txn_velocity_double_progress" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/p2pReceivingCV" android:layout_marginTop="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.CardView">
+                    <RelativeLayout style="@style/match_parent_wrap_content">
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/p2pReceivingDropArrow" android:background="?selectableItemBackgroundBorderless" android:layout_marginTop="@dimen/_10sdp" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_caret_down" style="@style/wrap_content" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/p2pReceivingLabel" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="0.0dip" android:text="@string/send_money_receiving_label" style="@style/Widget.App.TextView.Title" />
+                        <include android:id="@id/p2pReceiving" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/p2pReceivingLabel" layout="@layout/layout_txn_velocity_double_progress" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/merchantTxnCV" android:layout_marginTop="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.CardView">
+                    <RelativeLayout style="@style/match_parent_wrap_content">
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/merchantTxnDropArrow" android:background="?selectableItemBackgroundBorderless" android:layout_marginTop="@dimen/_10sdp" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_caret_down" style="@style/wrap_content" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/merchantTxnLabel" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="0.0dip" android:text="@string/merchant_transaction_label" style="@style/Widget.App.TextView.Title" />
+                        <include android:id="@id/merchantTxn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/merchantTxnLabel" layout="@layout/layout_txn_velocity_double_progress" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

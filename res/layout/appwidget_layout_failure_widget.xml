@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/failureWidgetTextView" android:layout_width="wrap_content" android:text="@string/cal_widget_account_was_logged_off_msg" android:includeFontPadding="false" style="@style/TextAppearance.Uikit.Body2.Widget.Medium" />
+        <TextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/failureSubWidgetTextView" android:layout_width="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/cal_widget_failure_sub_text" android:includeFontPadding="true" android:layout_below="@id/failureWidgetTextView" style="@style/TextAppearance.Uikit.SubCaption.Widget" />
+        <include android:layout_gravity="center" android:id="@id/addEventLayout" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/failureSubWidgetTextView" layout="@layout/appwidget_layout_add_event" />
+    </RelativeLayout>
+</LinearLayout>

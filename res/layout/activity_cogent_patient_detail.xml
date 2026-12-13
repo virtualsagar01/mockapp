@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_height="fill_parent" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <RelativeLayout style="@style/match_parent">
+        <androidx.core.widget.NestedScrollView android:id="@id/container" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.ScrollView">
+            <RelativeLayout style="@style/match_parent_wrap_content">
+                <View android:id="@id/curveBg" style="@style/Widget.Uikit.Toolbar.Overhang" />
+                <com.google.android.material.card.MaterialCardView android:id="@id/infoCard" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/_60sdp" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/hospital_details_label" style="@style/TextAppearance.Uikit.Headline6" />
+                        <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/hospitalDetailTv" style="@style/match_parent_wrap_content" />
+                        <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/appointment_details_label" style="@style/TextAppearance.Uikit.Headline6" />
+                        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                            <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/detailTv" style="@style/match_parent_wrap_content" />
+                                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:textColor="?colorPrimary" android:id="@id/subDetailTv" style="@style/wrap_content" />
+                            </LinearLayout>
+                            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/appointmentTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:lv_label="@string/appointment_on" />
+                        </LinearLayout>
+                        <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+                        <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_16sdp" android:text="@string/book_appointment_for_label" style="@style/TextAppearance.Uikit.Body" />
+                        <RadioGroup android:id="@id/patientTypeRG" style="@style/Widget.Uikit.RadioGroup">
+                            <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/myself" android:layout_width="0.0dip" android:text="@string/patient_type_myself" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                            <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/other" android:layout_width="0.0dip" android:text="@string/patient_type_other" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                        </RadioGroup>
+                        <LinearLayout android:id="@id/patientDetailLayout" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:text="@string/patient_details_label" style="@style/TextAppearance.Uikit.Headline6" />
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerViewPatientDetail" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:spanCount="2" style="@style/match_parent_wrap_content" />
+                            <include android:id="@id/layoutAddress" layout="@layout/layout_address" />
+                        </LinearLayout>
+                        <LinearLayout android:id="@id/dynamicViewGroupLL" android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical" />
+                        <LinearLayout android:id="@id/amountLayout" android:background="@drawable/background_grey_rectangle_rounded_corner" android:padding="@dimen/_8sdp" android:visibility="gone" android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/refundPercentage" android:visibility="gone" android:layout_marginBottom="@dimen/_8sdp" app:lv_label="@string/refund" style="@style/match_parent_wrap_content" />
+                            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                                <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTv" app:lv_label="@string/amount_label_all_caps" app:lv_label_text_color="?colorPrimary" app:lv_value_text_color="?colorPrimary" style="@style/match_parent_wrap_content" />
+                                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="?colorPrimary" android:layout_gravity="end" android:text="@string/included_tax" style="@style/wrap_content" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </RelativeLayout>
+        </androidx.core.widget.NestedScrollView>
+        <include android:id="@id/dialogButton" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/proceed_clear_button_layout" />
+    </RelativeLayout>
+</LinearLayout>

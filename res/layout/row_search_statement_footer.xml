@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.button.MaterialButton android:id="@id/btnFooterAction" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginHorizontal="@dimen/_16sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.Buttons.Primary.Text"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

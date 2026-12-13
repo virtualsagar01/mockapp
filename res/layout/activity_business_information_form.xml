@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:text="@string/business_info_text" style="@style/Widget.App.TextView.Title" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/orgNameEt" app:cet_floatingLabelText="@string/business_name" style="@style/Widget.Uikit.CustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/businessTypeSpinner" app:cs_floatingLabelText="@string/business_type_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/orgPanEt" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.Pan" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:text="@string/business_Address_text" style="@style/Widget.App.TextView.Title" />
+            <com.esewa.uikit.checkbox.CustomCheckbox android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/checkboxMarkAsOwnership" android:layout_marginTop="@dimen/_9sdp" android:text="@string/mark_as_ownership_text" style="@style/Widget.Uikit.CheckBox" />
+            <LinearLayout android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/zoneSpinner" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" app:cs_floatingLabelText="@string/zone_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/districtSpinner" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" app:cs_floatingLabelText="@string/district_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            </LinearLayout>
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/vdcMunicipalitySpinner" app:cs_floatingLabelText="@string/vdc_municipality_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/fragmentPersonalDetailLlToleWardNumberNa" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/orgWardNoEt" android:layout_weight="2.0" android:layout_marginEnd="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Ward" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/orgToleEt" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Tole" />
+            </LinearLayout>
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/nearestLandmarkEt" app:cet_floatingLabelText="@string/nearest_landmark_text" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.Address" />
+            <include android:id="@id/buttons" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/voteCountSpinner" app:ms_floatingLabelText="@string/vote_count_label" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/voucherCountET" android:maxLength="4" android:inputType="phone" app:mat_floatingLabelText="@string/voucher_count_label" app:mat_maximum="1000" app:mat_minimum="1" style="@style/Widget.Uikit.MaterialEditText" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:enabled="false" android:id="@id/totalAmountET" android:focusable="false" android:focusableInTouchMode="false" android:text="@string/zero_text" android:inputType="phone" app:mat_floatingLabelText="@string/total_paying_amount_npr" app:mat_maximum="10000" app:mat_minimum="1" style="@style/Widget.Uikit.MaterialEditText" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

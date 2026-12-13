@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableRow android:paddingLeft="@dimen/_4sdp" android:paddingRight="@dimen/_4sdp" android:paddingHorizontal="@dimen/_4sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/snTv" android:layout_weight="0.13" style="@style/Widget.Uikit.Table.Body" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/ticketNoTv" android:layout_weight="0.6" style="@style/Widget.Uikit.Table.Body" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/passengerTypeTv" android:layout_weight="0.3" style="@style/Widget.Uikit.Table.Body" />
+</TableRow>

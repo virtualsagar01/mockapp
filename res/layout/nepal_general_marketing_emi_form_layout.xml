@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/nameEdittext" app:cet_floatingLabelText="@string/customer_full_name_label_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/bikeNumberEdittext" app:cet_floatingLabelText="@string/bike_number_label_text" app:cet_hint="@string/invalid_bike_number_message" app:cet_maxLength="14" app:cet_regex="@string/digits_alphanumeric" style="@style/Widget.Uikit.CustomEditText" />
+    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEdittext" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEdittext" app:cet_minimum="100" style="@style/Widget.Uikit.CustomEditText.Amount" />
+    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEdittext" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+</LinearLayout>

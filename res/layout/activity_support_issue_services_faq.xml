@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollViewBodyLayout" style="@style/Widget.Uikit.ScrollView">
+        <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="true" style="@style/match_parent">
+            <com.google.android.material.card.MaterialCardView android:id="@id/searchLayout" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+                <LinearLayout android:layout_marginLeft="@dimen/_14sdp" android:layout_marginTop="@dimen/_14sdp" android:layout_marginRight="@dimen/_14sdp" android:layout_marginBottom="@dimen/_2sdp" android:layout_marginHorizontal="@dimen/_14sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:gravity="center" android:id="@id/helpQuestionTitle" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_6sdp" android:text="@string/how_can_we_help_you_title" style="@style/TextAppearance.Uikit.Headline4" />
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/searchEditText" app:cet_drawableRightCompat="@drawable/uikit_24dp_ic_search" app:cet_isRequired="true" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/serviceHelpFaqCard" android:layout_marginLeft="@dimen/_10sdp" android:layout_marginTop="@dimen/_14sdp" android:layout_marginRight="@dimen/_10sdp" android:layout_marginBottom="@dimen/_10sdp" android:layout_marginHorizontal="@dimen/_10sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/searchLayout" app:layout_constraintVertical_bias="0.0" style="@style/match_parent_wrap_content">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/serviceHelpFaqTitleText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline5" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/serviceHelpFaqList" android:layout_marginTop="@dimen/_14sdp" app:layout_constraintEnd_toStartOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/serviceHelpFaqTitleText" style="@style/match_parent_wrap_content" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/emptyBodyImage" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_50sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/empty_box" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyBodyText" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_50sdp" android:text="@string/no_result_found_text" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/emptyBodyImage" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

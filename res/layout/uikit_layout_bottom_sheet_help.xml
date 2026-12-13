@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:background="@drawable/uikit_vd_rectangle_shape_corner_top_left_primary" android:paddingLeft="@dimen/_32sdp" android:paddingTop="@dimen/_16sdp" android:paddingRight="@dimen/_32sdp" android:paddingBottom="@dimen/_16sdp" android:paddingHorizontal="@dimen/_32sdp" android:paddingVertical="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView style="@style/Widget.Uikit.BottomSheet.Icon" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_marginStart="@dimen/_32sdp" style="@style/Widget.Uikit.BottomSheet.Icon" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_marginStart="@dimen/_32sdp" style="@style/Widget.Uikit.BottomSheet.Icon" />
+</LinearLayout>

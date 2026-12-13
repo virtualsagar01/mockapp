@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical" xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_marginBottom="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/passengerSNo" android:background="@drawable/uikit_vd_oval_secondary" android:padding="2.0dip" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:includeFontPadding="false" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/passengerTypeTV" android:layout_marginStart="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Body2.Medium" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/layoutPassangerDetail" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/titleSpinner" android:layout_width="0.0dip" android:layout_weight="0.35" app:ms_floatingLabelText="@string/title_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/fullNameET" android:layout_width="0.0dip" android:hint="@string/uikit_full_name" android:layout_weight="0.65" android:layout_marginStart="@dimen/_8sdp" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+    </LinearLayout>
+    <com.google.android.material.divider.MaterialDivider android:id="@id/divider" android:layout_marginBottom="@dimen/_16sdp" style="@style/Widget.Uikit.Divider" />
+</LinearLayout>

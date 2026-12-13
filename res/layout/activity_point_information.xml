@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" style="@style/Widget.Uikit.ScrollView.WrapContent">
+        <com.google.android.material.card.MaterialCardView android:id="@id/cardView" android:layout_margin="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.CardView">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/listRv" style="@style/Widget.Uikit.RecyclerView" />
+        </com.google.android.material.card.MaterialCardView>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/layoutAge" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingLarge"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/child_age_selection_text" android:layout_marginHorizontal="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Headline5" />
+    <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@id/button1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/_2sdp" android:text="@string/one_text" android:layout_weight="1.0" />
+            <com.google.android.material.button.MaterialButton android:id="@id/button2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/_2sdp" android:text="@string/two_text" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@id/button3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/_2sdp" android:text="@string/three_text" android:layout_weight="1.0" />
+            <com.google.android.material.button.MaterialButton android:id="@id/button4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/_2sdp" android:text="@string/four_text" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@id/button5" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/_2sdp" android:text="@string/five_text" android:layout_weight="1.0" />
+            <View android:layout_width="0.0dip" android:layout_height="@dimen/_30sdp" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

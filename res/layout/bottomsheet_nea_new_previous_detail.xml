@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/uikit_vd_surface_background_top_large_corner" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/llTitle" android:padding="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/app_nea_title_enter_previous_detail" android:includeFontPadding="false" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivClose" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:tint="@color/uikit_ec_color_icon_gray" app:srcCompat="@drawable/uikit_28dp_ic_cancel" style="@style/Widget.App.ImageView.Icon.Cancel" />
+    </LinearLayout>
+    <LinearLayout android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" android:layout_marginVertical="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/llTitle" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/etScNumber" android:hint="@string/scno_label_text" app:mat_floatingLabelText="@string/scno_label_text" style="@style/Widget.Uikit.MaterialEditText" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/etConsumerId" android:hint="@string/consumer_Id_label_text" app:mat_floatingLabelText="@string/consumer_Id_label_text" style="@style/Widget.Uikit.MaterialEditText" />
+        <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_8sdp" android:text="@string/app_nea_title_get_consumer_number" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

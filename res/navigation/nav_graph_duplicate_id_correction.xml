@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_duplicate_id_correction" app:startDestination="@id/duplicateIdCorrectionLandingFragment2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="DuplicateIdCorrectionLandingFragment" android:name="com.f1soft.esewa.refactor.mf.duplicateIdCorrection.view.fragments.DuplicateIdCorrectionLandingFragment" android:id="@id/duplicateIdCorrectionLandingFragment2">
+        <action android:id="@id/action_duplicateIdCorrectionLandingFragment2_to_duplicateIdListFragment" app:destination="@id/duplicateIdListFragment" />
+    </fragment>
+    <fragment android:label="fragment_duplicate_id_list" android:name="com.f1soft.esewa.refactor.mf.duplicateIdCorrection.view.fragments.DuplicateIdListFragment" android:id="@id/duplicateIdListFragment">
+        <action android:id="@id/action_duplicateIdListFragment_to_documentProofFragment" app:destination="@id/documentProofFragment" />
+    </fragment>
+    <fragment android:label="fragment_document_proof" android:name="com.f1soft.esewa.refactor.mf.duplicateIdCorrection.view.fragments.DocumentProofFragment" android:id="@id/documentProofFragment">
+        <action android:id="@id/action_documentProofFragment_to_duplicateIdConfirmationFragment" app:destination="@id/duplicateIdConfirmationFragment" />
+    </fragment>
+    <fragment android:label="fragment_duplicate_id_confirmation" android:name="com.f1soft.esewa.refactor.mf.duplicateIdCorrection.view.fragments.DuplicateIdConfirmationFragment" android:id="@id/duplicateIdConfirmationFragment">
+        <action android:id="@id/action_duplicateIdConfirmationFragment_to_duplicateIdFinalFragment" app:destination="@id/duplicateIdFinalFragment" />
+        <argument android:name="documentData" app:argType="string" />
+        <argument android:name="displayData" app:argType="string" />
+        <argument android:name="remarks" app:argType="string" />
+    </fragment>
+    <fragment android:label="fragment_duplicate_id_final" android:name="com.f1soft.esewa.refactor.mf.duplicateIdCorrection.view.fragments.DuplicateIdFinalFragment" android:id="@id/duplicateIdFinalFragment" />
+</navigation>

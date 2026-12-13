@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingLarge">
+        <RelativeLayout android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/fundTypeIcon" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/_8sdp" app:srcCompat="@drawable/uikit_28dp_multi_ic_info_fq" />
+            <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center" android:id="@id/fundTypeText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/iconCloseDisclaimer" android:layout_toEndOf="@id/fundTypeIcon" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconCloseDisclaimer" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center" android:id="@id/bodyMessage" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Body" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEditText" android:visibility="gone" android:layout_marginTop="@dimen/_10sdp" app:cet_hint="@string/enter_remark_hint_text" app:cet_maxLength="150" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+        <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

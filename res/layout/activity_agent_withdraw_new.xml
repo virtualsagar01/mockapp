@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCardAccountLink" layout="@layout/layout_card_account_link" />
+    <LinearLayout android:id="@id/myBanksLayout" android:visibility="gone" android:layout_marginBottom="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/myBanksTitle" android:text="@string/my_banks_title" android:drawablePadding="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Headline5.Bold" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/bankListRV" android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.RecyclerView.Horizontal" />
+    </LinearLayout>
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout android:id="@id/parentLayout" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <LinearLayout android:id="@id/accountTypeLL" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:layout_marginBottom="@dimen/_2sdp" android:text="@string/choose_account_type" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+                <RadioGroup android:id="@id/categoryRG" android:layout_marginBottom="@dimen/_12sdp" style="@style/Widget.Uikit.RadioGroup">
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/personalCB" android:layout_width="0.0dip" android:text="@string/personal_account" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" style="@style/Widget.Uikit.RadioButton.Button" />
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/otherCB" android:layout_width="0.0dip" android:text="@string/other_account" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.RadioButton.Button" />
+                </RadioGroup>
+            </LinearLayout>
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/bankAutocomplete" app:catv_floatingLabelText="@string/destination_bank_label_text" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/accountNumberET" app:cet_hint="@string/receiver_account_no_hint" style="@style/Widget.Uikit.CustomEditText.BankAccountNumber" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerAccountHolderName" android:visibility="gone" app:cs_floatingLabelText="@string/account_holder_name_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/editextAccountHolderName" app:cet_floatingLabelText="@string/account_holder_name_label_text" app:cet_hint="@string/receiver_account_holder_name_hint" style="@style/Widget.Uikit.CustomEditText.Bank" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEdittextId" app:cet_hint="@string/transfer_amount_hint" app:cet_maximum="50000" app:cet_minimum="100" style="@style/Widget.Uikit.CustomEditText.Amount.Decimal" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/purposeSpinner" app:cs_floatingLabelText="@string/purpose_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/edittextRemarks" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

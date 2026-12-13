@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/uikit_vd_rectangle_shape_largest_primary" android:padding="@dimen/_10sdp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/esewaLogoIV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/uikit_28dp_ic_esewa_logo" android:layout_centerVertical="true" android:contentDescription="@string/esewa_logo_content_desc_text" />
+    <TextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/onlineSearchWidgetTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/search_with_esewa_placeholder_text" android:layout_centerVertical="true" android:layout_toStartOf="@id/onlineSearchWidgetIV" android:layout_toEndOf="@id/esewaLogoIV" style="@style/TextAppearance.Uikit.Body2" />
+    <ImageView android:id="@id/onlineSearchWidgetIV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/uikit_28dp_ic_mic" android:layout_centerVertical="true" android:contentDescription="@string/search_by_voice_content_desc" android:layout_alignParentEnd="true" />
+</RelativeLayout>

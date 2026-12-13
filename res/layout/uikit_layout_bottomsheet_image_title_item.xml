@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_width="wrap_content" android:backgroundTint="?selectableItemBackground" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/uikit_shapeableimageview1" android:layout_width="@dimen/_40sdp" android:layout_height="@dimen/_40sdp" android:layout_marginLeft="@dimen/_29sdp" android:layout_marginRight="@dimen/_29sdp" android:layout_marginHorizontal="@dimen/_29sdp" app:srcCompat="@drawable/uikit_ic_placeholder_square" style="@style/Widget.Uikit.ShapeableImageView.CornerLarge" />
+    <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/tvtitle" android:layout_marginTop="@dimen/_14sdp" android:text="Lorem Ipsum" style="@style/TextAppearance.Uikit.Body2" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/image" android:layout_width="@dimen/_4sdp" android:layout_height="@dimen/_4sdp" android:layout_marginTop="@dimen/_6sdp" android:tint="@color/uikit_ec_color_black" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_vd_oval" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/descBulletTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_12sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2" />
+</androidx.constraintlayout.widget.ConstraintLayout>

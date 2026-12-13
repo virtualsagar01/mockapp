@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@color/uikit_ec_color_body_bg" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:background="@color/uikit_ec_color_body_bg" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.google.android.material.card.MaterialCardView android:id="@id/dateCard" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView.Medium">
+            <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/previousDateIv" android:padding="@dimen/_4sdp" android:layout_width="@dimen/icon_size" android:layout_height="@dimen/icon_size" android:contentDescription="@string/app_content_description_previous_date" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_left_grey" app:tint="@color/uikit_ec_color_text_dark" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/dateTv" android:layout_width="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/nextDateIv" app:layout_constraintStart_toEndOf="@id/previousDateIv" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/nextDateIv" android:padding="@dimen/_4sdp" android:layout_width="@dimen/icon_size" android:layout_height="@dimen/icon_size" android:contentDescription="@string/app_content_description_next_date" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_right_grey" app:tint="@color/uikit_ec_color_text_dark" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <FrameLayout android:layout_margin="@dimen/layout_default_half_padding" style="@style/match_parent">
+            <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" android:visibility="gone" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                    <LinearLayout android:layout_marginTop="@dimen/layout_default_padding" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <include layout="@layout/shimmer_row_flight_new_ticket" />
+                        <include layout="@layout/shimmer_row_flight_new_ticket" />
+                        <include layout="@layout/shimmer_row_flight_new_ticket" />
+                        <include layout="@layout/shimmer_row_flight_new_ticket" />
+                        <include layout="@layout/shimmer_row_flight_new_ticket" />
+                        <include layout="@layout/shimmer_row_flight_new_ticket" />
+                    </LinearLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.facebook.shimmer.ShimmerFrameLayout>
+            <com.google.android.material.card.MaterialCardView android:id="@id/emptyPlacheholderCard" android:visibility="gone" android:layout_margin="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <LinearLayout android:gravity="center_horizontal" android:paddingTop="@dimen/_30sdp" android:paddingBottom="@dimen/_30sdp" android:paddingVertical="@dimen/_30sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_200sdp" android:layout_height="@dimen/_200sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/ic_es_airlines" />
+                    <androidx.appcompat.widget.AppCompatTextView android:text="@string/empty_reschedule_flight_ticket_title" style="@style/TextAppearance.Uikit.Headline6" />
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_4sdp" android:text="@string/no_flights_text_message" android:textAlignment="center" style="@style/TextAppearance.Uikit.Caption" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/contentLayout" android:background="@color/uikit_ec_color_body_bg" android:visibility="gone" style="@style/match_parent_wrap_content">
+                <LinearLayout android:id="@id/sortView" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/ivTimeSort" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/layout_default_half_padding" app:srcCompat="@drawable/ic_sorting_up" app:tint="@color/uikit_ec_color_primary" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:id="@id/timeTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/time_text" android:drawablePadding="@dimen/_4sdp" android:layout_marginEnd="@dimen/layout_default_padding" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Label" />
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/ivPriceSort" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/layout_default_half_padding" app:srcCompat="@drawable/ic_sorting_down" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:layout_gravity="center" android:id="@id/priceTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/price_text" android:layout_marginEnd="@dimen/layout_default_padding" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintEnd_toStartOf="@id/timeTv" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Label" />
+                </LinearLayout>
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/flightsFoundTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.constraintlayout.widget.Barrier android:id="@id/barrier1" android:layout_width="wrap_content" android:layout_height="wrap_content" app:barrierDirection="bottom" app:barrierMargin="@dimen/_8sdp" app:constraint_referenced_ids="flightsFoundTv" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/myticketRv" android:clipChildren="false" android:clipToPadding="false" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/barrier1" app:layout_constraintVertical_bias="0.0" style="@style/Widget.Uikit.RecyclerView" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

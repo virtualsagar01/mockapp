@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/widgetEsewaLogo" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/uikit_img_widget_logo" android:layout_centerVertical="true" android:contentDescription="@string/cal_widget_content_desc_esewa_calendar" />
+    <TextView android:textColor="@color/uikit_ec_color_text_dark" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:text="@string/cal_widget_calendar_title" android:layout_centerVertical="true" android:layout_toStartOf="@id/widgetRefreshIV" android:layout_toEndOf="@id/widgetEsewaLogo" android:layout_marginHorizontal="4.0dip" style="@style/TextAppearance.Uikit.Body2.Widget.Medium" />
+    <ImageView android:id="@id/widgetRefreshIV" android:background="@drawable/uikit_ripple_effect_oval" android:padding="4.0dip" android:focusable="true" android:clickable="true" android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/uikit_img_widget_refresh" android:layout_centerVertical="true" android:contentDescription="@string/cal_widget_content_desc_refresh_widget" android:layout_alignParentEnd="true" />
+</RelativeLayout>

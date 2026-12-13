@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingTop="@dimen/_8sdp" android:paddingBottom="@dimen/_8sdp" android:paddingVertical="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.esewa.uikit.checkbox.CustomCheckbox android:layout_gravity="center_vertical" android:id="@id/domesticAirlinesCB" style="@style/Widget.Uikit.CheckBox" />
+    <LinearLayout android:gravity="center_vertical" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/airlineLogo" android:background="@drawable/uikit_vd_oval" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_40sdp" android:layout_height="@dimen/_40sdp" android:backgroundTint="@color/uikit_ec_color_secondary_bg_light" />
+        <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center_vertical" android:id="@id/airlinesNameTV" android:layout_marginStart="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Body2" />
+    </LinearLayout>
+</LinearLayout>

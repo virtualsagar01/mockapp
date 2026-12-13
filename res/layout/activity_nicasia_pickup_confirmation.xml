@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_4sdp" android:text="@string/payment_info" style="@style/TextAppearance.Uikit.Headline4" />
+            <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+                <LinearLayout android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:text="@string/payment_amount" style="@style/TextAppearance.Uikit.Caption" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/paymentAmountTV" android:text="@string/na_text" style="@style/TextAppearance.Uikit.Headline6" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:text="@string/txn_date" style="@style/TextAppearance.Uikit.Caption" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/transactionDateTV" android:text="@string/na_text" style="@style/TextAppearance.Uikit.Body2" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_8sdp" android:text="@string/sender_info" style="@style/TextAppearance.Uikit.Headline4" />
+            <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <LinearLayout android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:text="@string/name" style="@style/TextAppearance.Uikit.Caption" />
+                            <androidx.appcompat.widget.AppCompatTextView android:id="@id/nameTV" android:text="@string/na_text" style="@style/TextAppearance.Uikit.Body2" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:text="@string/mobile_number_label_text" style="@style/TextAppearance.Uikit.Caption" />
+                            <androidx.appcompat.widget.AppCompatTextView android:id="@id/mobileNoTV" android:text="@string/na_text" style="@style/TextAppearance.Uikit.Body2" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_marginTop="@dimen/_7sdp" android:text="@string/address_label" style="@style/TextAppearance.Uikit.Caption" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/addressTV" android:text="@string/na_text" style="@style/TextAppearance.Uikit.Body2" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_8sdp" android:text="@string/receiver_info" style="@style/TextAppearance.Uikit.Headline4" />
+            <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <LinearLayout android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:text="@string/name" style="@style/TextAppearance.Uikit.Caption" />
+                            <androidx.appcompat.widget.AppCompatTextView android:id="@id/receiverNameTV" android:text="@string/na_text" style="@style/TextAppearance.Uikit.Body2" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:text="@string/phone_number" style="@style/TextAppearance.Uikit.Caption" />
+                            <androidx.appcompat.widget.AppCompatTextView android:id="@id/receiverMobileNoTV" android:text="@string/na_text" style="@style/TextAppearance.Uikit.Body2" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_marginTop="@dimen/_7sdp" android:text="@string/address_label" style="@style/TextAppearance.Uikit.Caption" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/receiverAddressTV" android:text="@string/na_text" style="@style/TextAppearance.Uikit.Body2" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_8sdp" android:text="@string/identification_info_text" style="@style/TextAppearance.Uikit.Headline4" />
+            <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+                <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/documentTypeSpinner" app:cs_floatingLabelText="@string/document_type_text" style="@style/Widget.Uikit.CustomSpinner" />
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/documentNoEt" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_4sdp" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_2sdp" style="@style/Widget.Uikit.CustomEditText.Document" />
+                        <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/docIssuedFromET" android:focusableInTouchMode="false" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_2sdp" app:catv_floatingLabelText="@string/doc_issued_from_text" app:catv_hint="@string/hint_search_address_here" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+                    </LinearLayout>
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberET" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/payoutLocationET" app:cet_floatingLabelText="@string/payout_location_label" style="@style/Widget.Uikit.CustomEditText" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <include android:id="@id/buttons" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

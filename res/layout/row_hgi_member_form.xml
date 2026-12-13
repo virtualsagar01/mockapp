@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textStyle="bold" android:id="@id/memberNoTv" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Body" />
+    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/memberNameTv" app:cet_floatingLabelText="@string/member_name_label" style="@style/Widget.Uikit.CustomEditText.FullName" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/customFontTextView2" android:layout_marginTop="@dimen/_8sdp" android:text="@string/dob_label_text_AD" style="@style/TextAppearance.Uikit.Body" />
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/dobYear" android:layout_width="0.0dip" android:layout_weight="1.5" android:layout_marginEnd="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Year" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/dobMonth" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:layout_weight="1.0" style="@style/Widget.Uikit.CustomEditText.Month" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/dobDay" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Day" />
+    </LinearLayout>
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/relationshipTv" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" app:cet_digits="@string/digits_alphabets_whitespace" app:cet_floatingLabelText="@string/relationship_text" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/genderSpinner" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" app:cs_floatingLabelText="@string/gender_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+    </LinearLayout>
+    <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/Widget.Uikit.Divider" />
+</LinearLayout>

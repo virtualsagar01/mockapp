@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/recentPaymentCard" android:visibility="gone" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/Widget.Uikit.CardView.NoPadding">
+        <LinearLayout android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" android:layout_marginVertical="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:text="@string/recent_payment" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Body2.Medium" />
+            <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/recentPaymentRv" android:paddingLeft="@dimen/_8sdp" android:paddingRight="@dimen/_8sdp" android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/_8sdp" android:paddingHorizontal="@dimen/_8sdp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <LinearLayout android:id="@id/errorMsgView" android:background="@drawable/uikit_vd_shimmer_rectangle_medium_rounded_corner" android:visibility="gone" android:layout_marginBottom="@dimen/_16sdp" android:backgroundTint="@color/uikit_ec_color_danger_bg_light" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivInfo" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_multi_ic_info_filled" app:tint="@color/uikit_ec_color_danger_text" />
+                    <TextView android:textColor="@color/uikit_ec_color_danger_text" android:id="@id/errorMsgTv" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/mutual_fund_invalid_boid_message" android:layout_marginHorizontal="@dimen/_8sdp" app:layout_constraintEnd_toStartOf="@id/ivClose" app:layout_constraintStart_toEndOf="@id/ivInfo" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_danger_text" android:id="@id/errorMsgPleaseRegister" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/please_register" android:layout_marginHorizontal="@dimen/_8sdp" app:layout_constraintStart_toStartOf="@id/ivInfo" app:layout_constraintTop_toBottomOf="@id/errorMsgTv" style="@style/TextAppearance.Uikit.Body2" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivClose" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_cancel" app:tint="@color/uikit_ec_color_danger_text" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <com.google.android.material.button.MaterialButton android:id="@id/btnRegisterBOID" android:layout_marginTop="@dimen/_8sdp" android:text="@string/btn_label_register_now" style="@style/Widget.Uikit.Buttons.Danger.Outlined.Small" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/labelTV" android:layout_marginBottom="@dimen/_16sdp" android:text="@string/label_investment_type" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+            <LinearLayout android:id="@id/tab" android:layout_marginBottom="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.google.android.material.chip.ChipGroup android:id="@id/sipChipGroup" android:scrollbars="horizontal" android:layout_width="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/Widget.Uikit.ChipGroup.SingleRequired">
+                    <com.google.android.material.chip.Chip android:id="@id/sipTab" android:checked="true" android:text="@string/sip" style="@style/Widget.Uikit.ChipChoice.Square" />
+                    <com.google.android.material.chip.Chip android:id="@id/unitPurchaseTab" android:text="@string/unit_purchase" style="@style/Widget.Uikit.ChipChoice.Square" />
+                </com.google.android.material.chip.ChipGroup>
+            </LinearLayout>
+            <LinearLayout android:id="@id/contentLayout" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/schemeTv" android:visibility="gone" android:inputType="textNoSuggestions" app:catv_floatingLabelText="@string/label_scheme" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+                <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/depositoryParticipantsTv" android:inputType="textNoSuggestions" app:catv_floatingLabelText="@string/label_text_depository_participants" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/boidET" app:cet_digits="@string/digits_numbers" app:cet_floatingLabelText="@string/label_client_id" app:cet_hint="@string/hint_mutual_fund_client_id" app:cet_inputType="number" app:cet_maxLength="8" app:cet_regex="@string/regex_mutual_fund_client_id" style="@style/Widget.Uikit.CustomEditText" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

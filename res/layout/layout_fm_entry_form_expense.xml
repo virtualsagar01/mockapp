@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/etCategory" app:mat_floatingLabelText="@string/choose_a_category" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+    <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/etModeOfPayment" app:mat_floatingLabelText="@string/mode_of_payment" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+    <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/etTransactionDate" android:hint="@string/dd_mm_yyyy" app:mat_floatingLabelText="@string/transaction_date_label" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.Calendar" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/gridCardView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/uikit_margin_small" android:layout_marginRight="@dimen/uikit_margin_small" android:layout_marginBottom="@dimen/uikit_margin_small" android:layout_marginHorizontal="@dimen/uikit_margin_small" layout="@layout/row_dashboard_grid_card" />
+    <include android:id="@id/cvPromoLayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/uikit_margin_small" android:layout_marginRight="@dimen/uikit_margin_small" android:layout_marginBottom="@dimen/uikit_margin_small" android:layout_marginHorizontal="@dimen/uikit_margin_small" layout="@layout/layout_dashboard_promo_card" />
+    <include android:id="@id/alertBannerCard" android:visibility="gone" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/uikit_margin_small" android:layout_marginRight="@dimen/uikit_margin_small" android:layout_marginBottom="@dimen/uikit_margin_small" android:layout_marginHorizontal="@dimen/uikit_margin_small" layout="@layout/uikit_layout_alert_card_landing" />
+    <FrameLayout android:id="@id/plotlineWidgetContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

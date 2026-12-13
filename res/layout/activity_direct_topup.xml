@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.banner.Banner android:id="@id/infoLayout" android:visibility="gone" android:layout_marginBottom="@dimen/uikit_margin_medium" app:setText="@string/topup_notice" app:showIcon="false" app:showNegativeButton="false" app:showPositiveButton="false" app:showTitle="false" app:state="info" style="@style/match_parent_wrap_content" />
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                <com.esewa.uikit.textfield.custom.CountryCodeCustomEditText android:id="@id/topUpNumberEt" android:visibility="visible" android:nextFocusLeft="@id/esewaId" android:nextFocusUp="@id/esewaId" android:layout_width="0.0dip" android:layout_marginEnd="@dimen/_10sdp" app:cccet_floatingLabelText="@string/mobile_number_label_text" app:cccet_hint="@string/mobile_number_label_text" app:cccet_isRequired="true" app:cccet_maxLength="10" app:layout_constraintEnd_toStartOf="@id/myNumberIV" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CountryCodeCustomEditText.ContactPicker" />
+                <com.google.android.material.button.MaterialButton android:id="@id/myNumberIV" android:visibility="gone" android:contentDescription="@string/app_content_description_your_number" app:icon="@drawable/uikit_28dp_ic_phone" app:layout_constraintBottom_toBottomOf="@id/topUpNumberEt" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/topUpNumberEt" style="@style/Widget.Uikit.Buttons.Primary.Contained.Icon" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout android:gravity="center_vertical" android:id="@id/productChip" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_success_bg_light" android:paddingLeft="@dimen/_8sdp" android:paddingTop="@dimen/_4sdp" android:paddingRight="@dimen/_8sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" android:layout_width="wrap_content" android:layout_marginTop="@dimen/_minus10sdp" android:paddingHorizontal="@dimen/_8sdp" android:paddingVertical="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.google.android.material.imageview.ShapeableImageView android:id="@id/productChipIcon" android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" app:srcCompat="@drawable/uikit_ic_placeholder_square_transparent" style="@style/Widget.Uikit.ShapeableImageView.CornerSmall" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_success_text" android:id="@id/productChipText" android:layout_marginStart="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Caption" />
+            </LinearLayout>
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/landlinePaymentType" android:visibility="gone" android:contentDescription="@string/payment_for" app:ms_floatingLabelText="@string/payment_for" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountEditText" android:visibility="gone" android:maxLength="4" android:contentDescription="@string/amount_npr_text" app:mat_maximum="5000" app:mat_minimum="10" style="@style/Widget.Uikit.MaterialEditText.Amount" />
+            <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/recommendedAmountRV" android:clipToPadding="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/amountSpinner" android:visibility="gone" android:contentDescription="@string/amount_npr_text" app:ms_floatingLabelText="@string/amount_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

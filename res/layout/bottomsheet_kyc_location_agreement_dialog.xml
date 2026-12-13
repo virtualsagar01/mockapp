@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:padding="@dimen/_16sdp" android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/bannerIv" android:layout_width="@dimen/_200sdp" android:layout_height="@dimen/_200sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/img_permission_location" />
+        <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/titleText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/gps_agreement_title_kyc" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/bodyText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/gps_agreement_body_kyc" android:lineSpacingMultiplier="1.2" style="@style/TextAppearance.Uikit.Body" />
+        <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/agreementCb" android:layout_marginTop="@dimen/_20sdp" android:text="@string/kyc_declaration_agreement" app:check_required="true" style="@style/Widget.Uikit.CheckBox" />
+        <com.google.android.material.button.MaterialButton android:layout_gravity="start" android:id="@id/redirectButton" android:visibility="gone" android:text="@string/terms_and_conditions_label" android:textAllCaps="false" style="@style/Widget.Uikit.Buttons.Primary.Text" />
+        <LinearLayout android:padding="@dimen/_1sdp" android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@id/negButton" android:layout_width="0.0dip" android:text="@string/cancel_placeholder" android:layout_weight="1.0" android:textAllCaps="true" android:layout_marginEnd="@dimen/_4sdp" style="@style/Widget.Uikit.Buttons.Secondary.Contained" />
+            <com.google.android.material.button.MaterialButton android:enabled="false" android:id="@id/posButton" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/submit_kyc" android:layout_weight="1.0" android:textAllCaps="true" android:layout_marginStart="@dimen/_4sdp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.camera.view.PreviewView android:id="@id/viewFinder" style="@style/match_parent" />
+    <com.esewa.mobileml.overlay.face.FaceBoxOverlay android:id="@id/faceBoxOverlay" style="@style/match_parent" />
+    <com.esewa.mobileml.overlay.face.FacePlacementOverlay android:id="@id/facePlacementOverlay" style="@style/match_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconClose" android:background="?selectableItemBackground" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_36sdp" android:layout_height="@dimen/_36sdp" android:layout_marginTop="@dimen/_36sdp" android:tint="@color/uikit_ec_color_white" android:layout_marginEnd="@dimen/layout_default_padding" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_cancel" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guideline" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.63" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_white" android:gravity="center" android:id="@id/counterText" android:background="@drawable/uikit_vd_oval_transparent_with_white_stroke" android:visibility="invisible" android:layout_width="@dimen/_52sdp" android:layout_height="@dimen/_52sdp" android:layout_marginTop="@dimen/_32sdp" android:includeFontPadding="false" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/guideline" style="@style/TextAppearance.Uikit.Headline3.SemiBold" />
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollViewBodyLayout" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/counterText" style="@style/Widget.Uikit.ScrollView.WrapContent">
+            <FrameLayout style="@style/match_parent_wrap_content">
+                <LinearLayout android:gravity="center" android:id="@id/descriptionLayout" android:background="@drawable/uikit_vd_rectangle_medium_rounded_corner" android:padding="@dimen/_12sdp" android:layout_marginLeft="@dimen/_20sdp" android:layout_marginTop="@dimen/_22sdp" android:layout_marginRight="@dimen/_20sdp" android:backgroundTint="@color/uikit_color_screen" android:layout_marginHorizontal="@dimen/_20sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_white" android:gravity="center" android:text="@string/liveliness_helper_title" style="@style/TextAppearance.Uikit.Body.SemiBold" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_white" android:gravity="center" android:id="@id/tvDescription" android:layout_marginTop="@dimen/_4sdp" android:text="@string/liveliness_helper_body" style="@style/TextAppearance.Uikit.Headline5.SemiBold" />
+                </LinearLayout>
+            </FrameLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

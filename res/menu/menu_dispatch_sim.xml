@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/uikit_28dp_ic_sim_white" android:id="@id/dispatch_to_point" android:orderInCategory="1" android:title="@string/dispatch_to_point" app:showAsAction="always" />
+</menu>

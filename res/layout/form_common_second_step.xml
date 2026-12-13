@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecyclerView" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/mobileNumberEdittext" android:visibility="gone" app:mat_isRequired="false" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/spinnerPackage" android:visibility="gone" app:ms_floatingLabelText="@string/package_gham_power_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/spinnerSubPackage" android:visibility="gone" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/spinnerChildPackage" android:visibility="gone" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountET" android:visibility="gone" android:text="@string/zero_text" style="@style/Widget.Uikit.MaterialEditText.Amount" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountLayout" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/rewardPoint" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/reward_point_label" app:lv_label_text_color="@color/uikit_ec_color_primary" app:lv_value="@string/default_amount_zero" app:lv_value_text_color="@color/uikit_ec_color_primary" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

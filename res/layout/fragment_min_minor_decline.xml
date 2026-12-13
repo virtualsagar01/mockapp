@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="H,375:311" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" app:srcCompat="@drawable/app_gradient_surface_to_transparent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:id="@id/container" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:background="@color/uikit_ec_color_surface_bg" android:layout_height="@dimen/_56sdp" style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivBack" android:layout_marginEnd="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+            <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                <LinearLayout android:id="@id/containerInner" android:paddingBottom="@dimen/_4sdp" app:layout_constraintBottom_toTopOf="@id/flexSpacerBottom" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip">
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvTitle" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:text="@string/minor_child_decline_detail_title_1" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Headline3.SemiBold" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvDescription" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_16sdp" android:text="@string/minor_child_decline_detail_subtitle_1" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Headline6" />
+                    <include android:id="@id/childCard" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_26sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" layout="@layout/layout_min_minor_card" />
+                    <com.google.android.material.card.MaterialCardView android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/match_parent_wrap_content">
+                        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_warning_text" android:text="@string/minor_decline_reason_title" android:drawablePadding="@dimen/_6sdp" app:drawableStartCompat="@drawable/uikit_18dp_ic_danger_filled_color_warning" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body" />
+                            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/remarksET" android:maxLength="50" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:mat_floatingLabelText="@null" style="@style/Widget.Uikit.MaterialEditText.Remarks.Alphanumeric" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+                <Space android:id="@id/flexSpacerBottom" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toTopOf="@id/btnContinue" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/containerInner" />
+                <com.google.android.material.button.MaterialButton android:enabled="false" android:id="@id/btnContinue" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" android:text="@string/minor_button_decline_request" android:layout_marginHorizontal="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/flexSpacerBottom" style="@style/Widget.Uikit.Buttons.Danger.Outlined" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</FrameLayout>

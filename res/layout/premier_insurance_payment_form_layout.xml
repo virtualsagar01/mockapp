@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/policyTypeSpinner" app:cs_floatingLabelText="@string/policy_type_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEdittext" app:cet_minimum="100" style="@style/Widget.Uikit.CustomEditText.Amount" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/policyNumberEdittext" app:cet_digits="@string/digits_numbers_dash_slash" app:cet_floatingLabelText="@string/policy_number_label_text" app:cet_hint="@string/policy_no_help_text" app:cet_maxLength="16" app:cet_regex="@string/regex_premier_insurance_policy_no" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/debitNoteNumberEdittext" app:cet_floatingLabelText="@string/debit_note_number_label_text" app:cet_hint="@string/debit_note_no_help_text" app:cet_maxLength="11" style="@style/Widget.Uikit.CustomEditText.Number" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/billNumberEdittext" app:cet_floatingLabelText="@string/bill_number_label_text" app:cet_hint="@string/bill_no_4_help_text" app:cet_isRequired="false" app:cet_maxLength="4" style="@style/Widget.Uikit.CustomEditText.Number" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/nameEdittext" app:cet_floatingLabelText="@string/customer_name_label_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/addressEdittext" app:cet_floatingLabelText="@string/customer_address_label_text" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEdittext" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/emailEdittext" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.Email" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/policyDescriptionEdittext" app:cet_floatingLabelText="@string/policy_description_label_text" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivLogo" android:background="@drawable/uikit_vd_oval_with_secondary_bg_light_tint" android:padding="@dimen/_6sdp" android:layout_width="@dimen/_40sdp" android:layout_height="@dimen/_40sdp" android:layout_marginStart="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="@id/llItemInfo" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/llItemInfo" />
+    <LinearLayout android:id="@id/llItemInfo" android:layout_width="@dimen/_0sdp" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginHorizontal="@dimen/_16sdp" android:layout_marginVertical="@dimen/_8sdp" app:layout_constraintBottom_toTopOf="@id/divider" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/ivLogo" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/tvName" style="@style/TextAppearance.Uikit.Body2" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvNumber" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_secondary_bg_light_tint" android:padding="@dimen/_4sdp" style="@style/TextAppearance.Uikit.SubCaption2" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvAddress" style="@style/TextAppearance.Uikit.SubCaption" />
+    </LinearLayout>
+    <com.google.android.material.divider.MaterialDivider android:id="@id/divider" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/llItemInfo" style="@style/Widget.Uikit.Divider" />
+</androidx.constraintlayout.widget.ConstraintLayout>

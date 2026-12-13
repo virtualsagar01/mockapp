@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/banksAC" android:visibility="gone" app:mat_floatingLabelText="@string/select_banks_label" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountEditText" style="@style/Widget.Uikit.MaterialEditText.Amount.Clear" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/amountRV" android:clipToPadding="false" style="@style/Widget.Uikit.RecyclerView.Horizontal" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/purposeSpinner" android:layout_marginTop="@dimen/_16sdp" app:ms_floatingLabelText="@string/purpose_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/remarksET" android:visibility="gone" app:mat_floatingLabelText="@string/purpose_remarks_text" style="@style/Widget.Uikit.MaterialEditText.Purpose" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

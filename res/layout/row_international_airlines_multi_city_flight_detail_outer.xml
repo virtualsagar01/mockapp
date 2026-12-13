@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_marginBottom="@dimen/_8sdp" style="@style/Widget.Uikit.CardView"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/departureFlightNoTv" style="@style/match_parent_wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textStyle="bold" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/fromToTv" style="@style/match_parent_wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/segmentsRv" style="@style/Widget.Uikit.RecyclerView" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

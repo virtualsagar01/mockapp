@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/ivStepperBackground" android:background="@color/uikit_ec_color_primary_bg_light" android:layout_width="@dimen/_44sdp" android:layout_height="@dimen/_44sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.ShapeableImageView" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivStepperIcon" android:layout_width="@dimen/_20sdp" android:layout_height="@dimen/_20sdp" app:layout_constraintBottom_toBottomOf="@id/ivStepperBackground" app:layout_constraintEnd_toEndOf="@id/ivStepperBackground" app:layout_constraintStart_toStartOf="@id/ivStepperBackground" app:layout_constraintTop_toTopOf="@id/ivStepperBackground" app:srcCompat="@drawable/uikit_20dp_multi_ic_tick_filled" />
+    <View android:id="@id/ivProgressLine" android:layout_width="@dimen/_1sdp" android:layout_height="@dimen/_22sdp" app:layout_constraintEnd_toEndOf="@id/ivStepperBackground" app:layout_constraintStart_toStartOf="@id/ivStepperBackground" app:layout_constraintTop_toBottomOf="@id/ivStepperBackground" style="@style/Widget.Uikit.View.Divider.Solid.Vertical" />
+    <LinearLayout android:layout_width="@dimen/_0sdp" android:layout_marginStart="@dimen/_12sdp" app:layout_constraintBottom_toBottomOf="@id/ivStepperBackground" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/ivStepperBackground" app:layout_constraintTop_toTopOf="@id/ivStepperBackground" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/tvTitle" android:includeFontPadding="false" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvSubTitle" android:layout_marginTop="@dimen/_4sdp" android:includeFontPadding="false" style="@style/TextAppearance.Uikit.Caption" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

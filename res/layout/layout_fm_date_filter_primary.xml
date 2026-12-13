@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.chip.ChipGroup android:id="@id/filterChipGroup" app:chipSpacingHorizontal="@dimen/_4sdp" app:chipSpacingVertical="@dimen/_4sdp" style="@style/Widget.Uikit.ChipGroup.SingleRequired">
+        <com.google.android.material.chip.Chip android:id="@id/filterToday" android:text="@string/today" style="@style/Widget.Uikit.ChipChoice.Square" />
+        <com.google.android.material.chip.Chip android:id="@id/filterWeek" android:text="@string/week" style="@style/Widget.Uikit.ChipChoice.Square" />
+        <com.google.android.material.chip.Chip android:id="@id/filterMonth" android:text="@string/month" style="@style/Widget.Uikit.ChipChoice.Square" />
+        <com.google.android.material.chip.Chip android:id="@id/filterCustom" android:text="@string/custom" app:chipIcon="@drawable/app_selector_28dp_ic_calendar" app:chipIconEnabled="true" style="@style/Widget.Uikit.ChipChoice.Square" />
+    </com.google.android.material.chip.ChipGroup>
+</HorizontalScrollView>

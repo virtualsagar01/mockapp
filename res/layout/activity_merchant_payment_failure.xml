@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <include layout="@layout/custom_toolbar_new" />
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollView" style="@style/Widget.Uikit.ScrollView">
+            <RelativeLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <View android:id="@id/bg_toolbar" style="@style/Widget.Uikit.Toolbar.Overhang" />
+                <com.google.android.material.card.MaterialCardView android:layout_margin="@dimen/_10sdp" app:layout_anchor="@id/bg_toolbar" app:layout_anchorGravity="bottom" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_marginTop="@dimen/_50sdp" android:layout_marginBottom="@dimen/_20sdp" app:srcCompat="@drawable/ic_payment_failure" style="@style/Widget.App.EmptyState.Image" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/title" android:text="@string/merchant_payment_failure" style="@style/Widget.App.EmptyState.Title" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/msgBodyTV" android:layout_marginBottom="@dimen/_20sdp" style="@style/Widget.App.EmptyState.Body" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/confirmMsgBody" android:layout_marginBottom="@dimen/_16sdp" android:text="@string/confirmation_msg_for_loaded_amount" style="@style/Widget.App.EmptyState.Title" />
+                        <com.google.android.material.button.MaterialButton android:id="@id/okButton" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/ok_text" />
+                        <LinearLayout android:id="@id/merchantFailureBtns" android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <com.google.android.material.button.MaterialButton android:id="@id/keepInEsewaButton" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/keep_in_esewa" />
+                            <com.google.android.material.button.MaterialButton android:id="@id/withdrawButton" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_8sdp" android:text="@string/withdraw_to_bank" style="@style/Widget.Uikit.Buttons.Secondary.Contained" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </RelativeLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

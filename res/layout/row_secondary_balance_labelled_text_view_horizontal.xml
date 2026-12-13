@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="horizontal" android:id="@id/labelledHorizontalTv" android:paddingLeft="@dimen/_12sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_12sdp" android:paddingBottom="@dimen/_8sdp" android:paddingHorizontal="@dimen/_12sdp" app:lv_label_maxLines="2" app:lv_value_maxLines="4" style="@style/match_parent_wrap_content" />
+    <com.google.android.material.divider.MaterialDivider android:id="@id/divider" style="@style/Widget.Uikit.Divider" />
+</LinearLayout>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/ThemeOverlay.Uikit.AppBarLayout" android:id="@id/toolbarAppBarlayout" android:background="@color/uikit_color_transparent" style="@style/match_parent_wrap_content">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsingToolbar" android:background="@color/uikit_ec_color_body_bg" app:contentScrim="@color/uikit_ec_color_appbar_bg_top" app:expandedTitleGravity="top" app:layout_scrollFlags="scroll|exitUntilCollapsed|snap" app:scrimAnimationDuration="200" app:titleEnabled="false" style="@style/match_parent_wrap_content">
+            <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" app:contentInsetLeft="0.0dip" app:contentInsetStart="0.0dip" app:contentInsetStartWithNavigation="0.0dip" app:layout_collapseMode="pin" style="@style/Widget.Uikit.Toolbar">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent">
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_white" android:ellipsize="end" android:id="@id/titleTV" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:maxLines="2" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/searchView" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/searchView" android:padding="@dimen/_10sdp" android:layout_width="wrap_content" android:layout_height="@dimen/_40sdp" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_filter_white" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.appbar.MaterialToolbar>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.google.android.material.card.MaterialCardView app:cardCornerRadius="0.0dip" app:cardElevation="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmerTotal" android:visibility="gone" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_180sdp" android:layout_height="@dimen/_20sdp" />
+                    <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_160sdp" android:layout_height="@dimen/_16sdp" android:layout_marginTop="@dimen/_4sdp" />
+                </LinearLayout>
+            </com.facebook.shimmer.ShimmerFrameLayout>
+            <LinearLayout android:id="@id/totalAmountLayout" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/total_transaction_amount" style="@style/match_parent_wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_16ssp" android:id="@id/totalAmountTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/default_empty_value" style="@style/TextAppearance.Uikit.Body" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <LinearLayout android:id="@id/emptyStateLL" android:layout_marginTop="@dimen/_50sdp" style="@style/Widget.App.EmptyState.Container">
+        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_statement_body" style="@style/Widget.App.EmptyState.Body" />
+    </LinearLayout>
+    <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" android:visibility="gone" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <include layout="@layout/shimmer_row_remit_transaction_detail" />
+            <include layout="@layout/shimmer_row_remit_transaction_detail" />
+            <include layout="@layout/shimmer_row_remit_transaction_detail" />
+            <include layout="@layout/shimmer_row_remit_transaction_detail" />
+        </LinearLayout>
+    </com.facebook.shimmer.ShimmerFrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/statementRecyclerView" android:paddingTop="@dimen/layout_default_half_padding" android:paddingBottom="@dimen/layout_default_half_padding" android:clipChildren="false" android:clipToPadding="false" android:paddingVertical="@dimen/layout_default_half_padding" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+</LinearLayout>

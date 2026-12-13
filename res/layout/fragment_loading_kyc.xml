@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/layoutShimmer" style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutShimmerKyc" layout="@layout/shimmer_layout_kyc" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/emptyStateLL" android:visibility="gone" style="@style/Widget.App.EmptyState.Container">
+        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+        <androidx.appcompat.widget.AppCompatTextView android:visibility="gone" android:text="@string/no_statement_title" style="@style/Widget.App.EmptyState.Title" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyStateBody" android:text="@string/service_available_text" style="@style/Widget.App.EmptyState.Body" />
+        <com.google.android.material.button.MaterialButton android:id="@id/goBackMB" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_16sdp" android:text="@string/go_back_label" android:paddingStart="@dimen/_30sdp" android:paddingEnd="@dimen/_30sdp" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+    </LinearLayout>
+</FrameLayout>

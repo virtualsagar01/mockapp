@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_4sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_4sdp" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="@dimen/_60sdp">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/imgInfo" android:background="@drawable/uikit_vd_oval" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:backgroundTint="@color/uikit_ec_color_secondary_bg_light" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_info" />
+        <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/cal_reminder_popup_title" android:maxLines="1" android:layout_marginHorizontal="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/btnCancel" app:layout_constraintStart_toEndOf="@id/imgInfo" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/btnCancel" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.Icon.Cancel" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout style="@style/match_parent_wrap_content">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/lottieLoader" android:visibility="gone" android:layout_margin="@dimen/_32sdp" style="@style/Widget.Uikit.Lottie.Loading" />
+        <LinearLayout android:id="@id/emptyStateLayout" android:visibility="gone" style="@style/Widget.Uikit.EmptyState.Container" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/menuRecyclerview" style="@style/Widget.Uikit.RecyclerView.NoClip" />
+    </FrameLayout>
+</LinearLayout>

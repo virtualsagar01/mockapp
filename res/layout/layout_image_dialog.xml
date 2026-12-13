@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/labelTV" android:padding="@dimen/_8sdp" android:layout_width="fill_parent" style="@style/TextAppearance.Uikit.Headline4" />
+    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@id/progressbar" android:layout_below="@id/labelTV" style="@style/match_parent_wrap_content" />
+    <com.esewa.uikit.zoomlayout.ZoomLayout android:id="@id/imageZoomLayout" android:layout_below="@id/labelTV" style="@style/match_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/imageIV" style="@style/match_parent" />
+    </com.esewa.uikit.zoomlayout.ZoomLayout>
+    <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:text="@string/close_button_label" android:layout_alignParentBottom="true" style="@style/match_parent_wrap_content" />
+</RelativeLayout>

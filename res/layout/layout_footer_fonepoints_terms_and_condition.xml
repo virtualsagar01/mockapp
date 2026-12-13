@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView.Sharp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/footerConstraintContainer" style="@style/Widget.Uikit.NoClip">
+        <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/customCheckbox" android:layout_width="0.0dip" android:text="@string/fonepoints_terms_and_condition" android:layout_marginEnd="@dimen/_16sdp" app:check_required="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/continueButton" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CheckBox" />
+        <com.google.android.material.button.MaterialButton android:id="@id/continueButton" android:text="@string/continue_text" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/wrap_content" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

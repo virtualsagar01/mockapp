@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:focusable="true" android:clickable="true" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/checkBox" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CheckBox" />
+    <androidx.constraintlayout.widget.Barrier android:id="@id/barrier" android:layout_width="wrap_content" android:layout_height="wrap_content" app:barrierDirection="right" app:constraint_referenced_ids="checkBox" />
+    <LinearLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:baselineAligned="false" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/barrier" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <LinearLayout android:id="@id/detailsLL" android:paddingTop="@dimen/_8sdp" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <LinearLayout android:layout_width="0.0dip" android:layout_weight="0.6" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/ticketNoLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ticket_no_labels" style="@style/TextAppearance.Uikit.SubCaption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:id="@id/ticketNo" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Caption.SemiBold" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:layout_weight="1.0" android:layout_marginHorizontal="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/passengerLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/passenger_label" style="@style/TextAppearance.Uikit.SubCaption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:id="@id/passenger" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Caption.SemiBold" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0.0dip" android:layout_weight="0.5" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/typeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/type_text" style="@style/TextAppearance.Uikit.SubCaption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:id="@id/type" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Caption.SemiBold" />
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvDisclaimerMsg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/TextAppearance.Uikit.Caption.Italic" />
+    </LinearLayout>
+    <com.google.android.material.divider.MaterialDivider android:id="@id/line" android:layout_width="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/Widget.Uikit.Divider" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/customerNameEditText" app:cet_floatingLabelText="@string/customer_name_label_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/addressEditText" style="@style/Widget.Uikit.CustomEditText.Address" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEditText" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/optionalMobileNumberEditText" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/emailEditText" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.Email" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/packageTypeSpinner" app:cs_floatingLabelText="@string/package_type_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/periodSpinner" android:visibility="gone" app:cs_floatingLabelText="@string/period_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEditText" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTv" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/amount_npr_text" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

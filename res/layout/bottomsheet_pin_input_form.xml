@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:layout_width="fill_parent" style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center_vertical" android:id="@id/titleTextPINRequest" android:text="@string/confirm_pin_text" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/pinEdittext" android:layout_marginTop="@dimen/_16sdp" app:cet_hint="@string/enter_4_digit_mpin_placeholder" style="@style/Widget.Uikit.CustomEditText.Mpin" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/waitTimeTextView" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Body" />
+        <LinearLayout android:layout_marginTop="@dimen/_12sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/biometricInfoImage" android:layout_marginTop="@dimen/_3sdp" android:src="@drawable/uikit_28dp_ic_face_recognisation" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/pinEdittext" style="@style/wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/mpin_text_info" android:paddingBottom="@dimen/_12sdp" android:text="@string/mpin_biometric_info" android:layout_marginStart="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Body2" />
+        </LinearLayout>
+        <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

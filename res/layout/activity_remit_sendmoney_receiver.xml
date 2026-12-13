@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <LinearLayout android:layout_width="wrap_content" android:layout_alignParentStart="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/transactionSymbolNo" android:text="@string/number_one_label" style="@style/Widget.Circle_Info_Text.Green" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/transactionTV" android:text="@string/transaction_text" style="@style/Widget.App.Text.Green" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_centerHorizontal="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/customerSymbolNo" android:text="@string/number_two_label" style="@style/Widget.Circle_Info_Text.Green" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/customerTV" android:text="@string/sender_text" style="@style/Widget.App.Text.Green" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_alignParentEnd="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/receiverSymbolNo" android:text="@string/number_three_label" style="@style/Widget.Circle_Info_Text" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/receiverTV" android:text="@string/receiver_text" style="@style/Widget.App.Text.Black" />
+            </LinearLayout>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_10sdp" style="@style/match_parent_wrap_content">
+        <LinearLayout android:id="@id/parentLayout" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:text="@string/personal_info_text" style="@style/TextAppearance.Uikit.Headline4" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/receiverNameET" app:mat_floatingLabelText="@string/receiver_name_text" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+            <com.esewa.uikit.textfield.custom.CountryCodeCustomEditText android:id="@id/mobileNumberET" style="@style/Widget.Uikit.CountryCodeCustomEditText" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/addressET" app:mat_floatingLabelText="@string/address_label" style="@style/Widget.Uikit.MaterialEditText" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/cityET" app:mat_floatingLabelText="@string/city_text" style="@style/Widget.Uikit.MaterialEditText" />
+            <androidx.appcompat.widget.AppCompatTextView android:text="@string/relation_purpose_text" style="@style/TextAppearance.Uikit.Headline4" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/relationshipSpinner" app:ms_floatingLabelText="@string/relationship_text" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/purposeSpinner" app:ms_floatingLabelText="@string/remit_purpose_text" style="@style/Widget.Uikit.MaterialSpinner" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

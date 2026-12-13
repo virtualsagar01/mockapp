@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/_6sdp" android:paddingEnd="@dimen/layout_default_half_padding">
+                    <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/allSelectionCheckBox" style="@style/Widget.Uikit.CheckBox" />
+                </RelativeLayout>
+                <LinearLayout android:id="@id/cbInfoLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ticket_summary" style="@style/TextAppearance.Uikit.Headline6" />
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ticket_summary_description" style="@style/TextAppearance.Uikit.Caption" />
+                </LinearLayout>
+            </LinearLayout>
+            <com.google.android.material.card.MaterialCardView android:id="@id/flightCardView" android:layout_marginTop="@dimen/layout_default_padding" app:cardCornerRadius="@dimen/layout_default_padding" app:contentPadding="0.0dip" style="@style/match_parent_wrap_content">
+                <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/myticketRv" android:visibility="visible" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/Widget.Uikit.RecyclerView" />
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.button.MaterialButton android:enabled="false" android:id="@id/continueButton" android:layout_marginTop="@dimen/_20sdp" android:text="@string/continue_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

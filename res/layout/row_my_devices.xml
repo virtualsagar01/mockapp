@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.esewa.uikit.swipereveallayout.SwipeRevealLayout android:id="@id/swipeLayout" android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" app:srl_dragFromEdge="right" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout style="@style/wrap_content_match_parent">
+        <LinearLayout android:layout_gravity="end|center" android:id="@id/menuItemLayout" android:layout_marginEnd="@dimen/layout_default_padding" style="@style/wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:id="@id/blockUnblockButton" android:layout_width="@dimen/_40sdp" android:layout_marginEnd="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/blockUnblockIcon" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/blockUnblockLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Caption" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:id="@id/deleteButton" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" app:srcCompat="@drawable/uikit_28dp_multi_ic_delete_filled" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4sdp" android:text="@string/delete_text" style="@style/TextAppearance.Uikit.Caption" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:paddingLeft="@dimen/layout_default_padding" android:paddingRight="@dimen/layout_default_padding" android:focusable="true" android:clickable="true" android:clipChildren="false" android:clipToPadding="false" android:paddingHorizontal="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/logo" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_devices" />
+                    <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/deviceName" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:maxLines="1" android:layout_marginHorizontal="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/more" app:layout_constraintStart_toEndOf="@id/logo" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/more" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.MoreMenu" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <LinearLayout android:layout_marginTop="@dimen/_16sdp" android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/app_version" style="@style/TextAppearance.Uikit.Body" />
+                        <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/appVersion" android:maxLines="1" style="@style/TextAppearance.Uikit.Headline6" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/added_on" style="@style/TextAppearance.Uikit.Body" />
+                        <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/addedDate" android:maxLines="1" style="@style/TextAppearance.Uikit.Headline6" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </FrameLayout>
+</com.esewa.uikit.swipereveallayout.SwipeRevealLayout>

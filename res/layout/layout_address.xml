@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerProvince" app:cs_floatingLabelText="@string/province_label" style="@style/Widget.Uikit.CustomSpinner" />
+    <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerDistrict" app:cs_floatingLabelText="@string/district_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+    <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerMunicipality" app:cs_floatingLabelText="@string/vdc_municipality_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/customEditTextWardNo" style="@style/Widget.Uikit.CustomEditText.Ward" />
+</LinearLayout>

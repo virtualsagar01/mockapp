@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/timerCard" android:visibility="gone" android:layout_marginBottom="@dimen/_10sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <LinearLayout android:gravity="center_vertical" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/infoIcon" android:visibility="gone" android:layout_width="@dimen/icon_size_small" android:layout_height="@dimen/icon_size_small" android:layout_marginEnd="@dimen/_8sdp" app:srcCompat="@drawable/uikit_28dp_ic_info" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_16ssp" android:id="@id/counterLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Headline4" />
+        </LinearLayout>
+        <com.esewa.uikit.timer.Counter android:id="@id/counter" style="@style/match_parent_wrap_content" />
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/voteButton" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" android:text="@string/vote_now_label" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

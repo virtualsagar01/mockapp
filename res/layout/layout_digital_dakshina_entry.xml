@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/llDigitalDakshina" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/ctvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/uikit_margin_medium" android:text="@string/title_digital_dakshina" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/catvEsewaId" android:layout_marginEnd="@dimen/_12sdp" app:catv_drawableRightCompat="@drawable/uikit_28dp_ic_contact" app:catv_hint="@string/hint_dakshina_for" app:catv_inValidMessage="@string/invalid_esewa_id_msg_text" app:catv_isRequired="true" app:catv_regex="@string/regex_esewa_id" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/btnQr" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CustomAutoCompleteTextView.WrapContent.EsewaIdPicker" />
+            <com.google.android.material.button.MaterialButton android:layout_gravity="center_vertical" android:id="@id/btnQr" app:cornerRadius="@dimen/_8sdp" app:icon="@drawable/uikit_28dp_ic_scan_pay" app:layout_constraintBottom_toBottomOf="@id/catvEsewaId" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/catvEsewaId" style="@style/Widget.Uikit.Buttons.Primary.Contained.Icon" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/cetAmount" android:hint="@string/hint_dakshina_amount" app:mat_floatingLabelText="@string/amount_label" style="@style/Widget.Uikit.MaterialEditText.Amount" />
+        <HorizontalScrollView style="@style/Widget.Uikit.ScrollView">
+            <com.google.android.material.chip.ChipGroup android:id="@id/chipGroupDynamic" android:scrollbars="horizontal" android:isScrollContainer="false" style="@style/Widget.Uikit.ChipGroup.SingleRequired" />
+        </HorizontalScrollView>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/onboarding_layout" android:background="@color/uikit_ec_color_card_bg" style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager.widget.ViewPager android:id="@id/viewPager" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.ScrollView" />
+    <com.google.android.material.button.MaterialButton android:id="@id/getStartedBtn" android:visibility="gone" android:layout_marginLeft="@dimen/_32sdp" android:layout_marginRight="@dimen/_32sdp" android:text="@string/go_to_homepage" app:layout_constraintBottom_toTopOf="@id/guideline" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/match_parent_wrap_content" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guideline" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.92" />
+    <com.google.android.material.button.MaterialButton android:id="@id/skipBtn" android:visibility="invisible" android:text="@string/skip_text" android:layout_marginStart="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/guideline" style="@style/Widget.Uikit.Buttons.Secondary.Text" />
+    <com.google.android.material.button.MaterialButton android:id="@id/nextBtn" android:layout_marginEnd="@dimen/_16sdp" app:icon="@drawable/uikit_28dp_ic_right_grey" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/guideline" style="@style/Widget.Uikit.Buttons.Secondary.Text.Icon" />
+    <LinearLayout android:layout_width="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/nextBtn" app:layout_constraintStart_toEndOf="@id/skipBtn" app:layout_constraintTop_toBottomOf="@id/guideline" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <View android:id="@id/indicator01" style="@style/Widget.Indicator" />
+        <View android:id="@id/indicator02" style="@style/Widget.Indicator" />
+        <View android:id="@id/indicator03" style="@style/Widget.Indicator" />
+        <View android:id="@id/indicator04" style="@style/Widget.Indicator" />
+        <View android:id="@id/indicator05" style="@style/Widget.Indicator" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

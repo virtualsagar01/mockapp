@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textStyle="bold" android:id="@id/cardLabelTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/renewYearTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" app:lv_label="@string/label_text_renew_year" />
+    <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/renewChargeTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" app:lv_label="@string/charge_label" />
+    <View style="@style/Widget.Uikit.View.Divider.Dotted.Horizontal" />
+    <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalAmtTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" app:lv_label="@string/total_text" app:lv_label_text_size="@dimen/_14ssp" app:lv_value_text_size="@dimen/_14ssp" />
+</LinearLayout>

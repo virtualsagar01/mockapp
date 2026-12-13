@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_dark" android:gravity="center" android:id="@id/bodyText" android:layout_marginLeft="@dimen/_5sdp" android:layout_marginRight="@dimen/_5sdp" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/referral_info_text" style="@style/match_parent_wrap_content" />
+        <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

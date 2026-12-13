@@ -1,0 +1,526 @@
+{
+  "version": 0,
+  "display_type": "GRID",
+  "span_count": 4,
+  "top_image_path": null,
+  "categories": [
+    {
+      "id": 1,
+      "code": "ES_UTILITY_BILL",
+      "title": "Utility & Bill Payments",
+      "layout_type": null,
+      "nested_service_id": 1,
+      "promo_card": {
+        "id": 1,
+        "type": "TEXT",
+        "title": "Limited-Time Amazing Deals!",
+        "description": "Don’t miss out on our exciting deals!",
+        "show_button": true,
+        "button_action": null,
+        "button_label": "Get Offers",
+        "url": null,
+        "redirect_url": null,
+        "service": {
+          "id": 1,
+          "code": "offers_and_promotions",
+          "name": "Cashback & Offers",
+          "redirect_external": false,
+          "url": null,
+          "short_description": "View all offers & available promocodes",
+          "icon": "https://cdn.esewa.com.np/esewa_gprs/images/logos/uikit/dark/ic_offer_gift.png",
+          "type": "IMAGE"
+        },
+        "icon": null,
+        "button_icon": null
+      },
+      "banners": [],
+      "data": [
+        {
+          "id": 1,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3,
+            "code": "Topup",
+            "name": "Topup & Data",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_topup.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 19,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 21,
+            "code": "NEA ONLINE",
+            "name": "Electricity",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_electricity.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 185,
+          "offer": null,
+          "nested_service_id": 185,
+          "animation": null,
+          "service": {
+            "id": 172,
+            "code": "Khanepani",
+            "name": "Khanepani",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_khanepani.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 20,
+          "offer": null,
+          "nested_service_id": 20,
+          "animation": null,
+          "service": {
+            "id": 22,
+            "code": "Internet",
+            "name": "Internet",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_wifi.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 681,
+          "offer": null,
+          "nested_service_id": 681,
+          "animation": null,
+          "service": {
+            "id": 668,
+            "code": "lp_school",
+            "name": "School Fee Payment",
+            "redirect_external": false,
+            "url": null,
+            "short_description": "Pay for school fee",
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/images/logos/uikit/dark/ic_school.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 188,
+          "offer": null,
+          "nested_service_id": 188,
+          "animation": null,
+          "service": {
+            "id": 175,
+            "code": "gov",
+            "name": "Govt. Payment",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_govt_pay.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 130,
+          "offer": null,
+          "nested_service_id": 130,
+          "animation": null,
+          "service": {
+            "id": 131,
+            "code": "tv",
+            "name": "TV",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_tv.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 239,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 226,
+            "code": "cogent_health",
+            "name": "Health",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_health.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 177,
+          "offer": null,
+          "nested_service_id": 177,
+          "animation": null,
+          "service": {
+            "id": 164,
+            "code": "Waste Management",
+            "name": "Waste Management",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/images/logos/uikit/icon_new_dark/ic_waste_dark.png",
+            "type": "IMAGE"
+          }
+        }
+      ],
+      "alert_card": {
+        "show_notice": false,
+        "card_title": "Attention Required!"
+      }
+    },
+    {
+      "id": 2,
+      "code": "ES_TRAVEL_TICKETING",
+      "title": "Travels & Ticketing",
+      "layout_type": null,
+      "nested_service_id": 2,
+      "promo_card": null,
+      "banners": [],
+      "data": [
+        {
+          "id": 3831,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3733,
+            "code": "airlines",
+            "name": "Airlines",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_domestic_airline.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3832,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3734,
+            "code": "INTERNATIONAL_AIRLINES",
+            "name": "Intl Airlines",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_international_airline.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3835,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3737,
+            "code": "hotels_v2",
+            "name": "Hotels",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_hotel.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3833,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3735,
+            "code": "bus_ticket",
+            "name": "Bus Ticket",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_bus.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3837,
+          "offer": null,
+          "nested_service_id": 3837,
+          "animation": null,
+          "service": {
+            "id": 3739,
+            "code": "Events",
+            "name": "Voting",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_vote.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3858,
+          "offer": null,
+          "nested_service_id": 3858,
+          "animation": null,
+          "service": {
+            "id": 3750,
+            "code": "movies",
+            "name": "Movies",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_movie.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3857,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3749,
+            "code": "ESEWA_EVENTS",
+            "name": "eSewa Events",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_calendar_star.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3836,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3738,
+            "code": "MANAKAMANA-CABLE-CAR",
+            "name": "Cable Car",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_cable-car.png",
+            "type": "IMAGE"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "code": "ES_INSURANCE",
+      "title": "Insurance",
+      "layout_type": null,
+      "nested_service_id": 3,
+      "promo_card": null,
+      "banners": [],
+      "data": [
+        {
+          "id": 3931,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3775,
+            "code": "NP-ES-ESEWA-HEALTHCARE",
+            "name": "eSewa Care",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_eCare.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3883,
+          "offer": null,
+          "nested_service_id": 3883,
+          "animation": null,
+          "service": {
+            "id": 3776,
+            "code": "DOFE",
+            "name": "DOFE",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_foreign_employ_insurance.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3946,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3838,
+            "code": "NP-ES-ECARE-WALLET",
+            "name": "Wallet Insurance",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_wallet_insuranc.png",
+            "type": "IMAGE"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "code": "ES_FINANCIAL",
+      "title": "Financial Payments",
+      "layout_type": null,
+      "nested_service_id": 4,
+      "promo_card": null,
+      "banners": [],
+      "data": [
+        {
+          "id": 3947,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3840,
+            "code": "NP-ES-MERO-SHARE",
+            "name": "Mero Share & DEMAT",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_capital_market.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 4018,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3911,
+            "code": "sahakari_withdraw",
+            "name": "Sahakari Deposit",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_sahkari.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 4019,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3912,
+            "code": "ATM_WITHDRAW",
+            "name": "ATM Withdraw",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_atm.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3948,
+          "offer": null,
+          "nested_service_id": 3948,
+          "animation": null,
+          "service": {
+            "id": 3841,
+            "code": "credit_card",
+            "name": "Credit Card",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_creditcard.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3967,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3860,
+            "code": "emi",
+            "name": "EMI",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_emi.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3968,
+          "offer": null,
+          "nested_service_id": null,
+          "animation": null,
+          "service": {
+            "id": 3861,
+            "code": "NP-ES-TMSINAPP",
+            "name": "Broker",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_broker.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 3969,
+          "offer": null,
+          "nested_service_id": 3969,
+          "animation": null,
+          "service": {
+            "id": 3862,
+            "code": "Is_micro_finance",
+            "name": "Micro Finance",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_finance.png",
+            "type": "IMAGE"
+          }
+        },
+        {
+          "id": 4012,
+          "offer": null,
+          "nested_service_id": 4012,
+          "animation": null,
+          "service": {
+            "id": 3905,
+            "code": "investment",
+            "name": "Investment",
+            "redirect_external": false,
+            "url": null,
+            "short_description": null,
+            "icon": "https://cdn.esewa.com.np/esewa_gprs/ir/images/logos/uikit/icon_new_dark/ic_investment.png",
+            "type": "IMAGE"
+          }
+        }
+      ]
+    }
+  ]
+}

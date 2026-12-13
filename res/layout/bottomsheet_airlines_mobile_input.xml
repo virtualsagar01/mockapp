@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/titletext" android:text="@string/request_info_text" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/infoTextview" android:layout_marginTop="@dimen/_12sdp" android:text="@string/ticket_detail_mobile_no_info" style="@style/TextAppearance.Uikit.Body" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/smsEmailEt" android:hint="@string/hint_enter_mobile_number" app:mat_floatingLabelText="@string/mobile_number_label_text" app:mat_regex="@string/regex_mobile_number" style="@style/Widget.Uikit.MaterialEditText" />
+        <include android:id="@id/sendCancelButtons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:id="@id/pointName" style="@style/TextAppearance.Uikit.Headline5" />
+        <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.Divider" />
+        <LinearLayout android:background="@drawable/background_grey_rectangle_rounded_corner" android:padding="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <LinearLayout android:layout_marginBottom="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/total" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:lv_label="@string/total_sim_text" />
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/available" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_weight="1.0" app:lv_label="@string/available_sim_text" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:layout_marginBottom="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/activated" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_weight="1.0" app:lv_label="@string/activated_sim_text" style="@style/match_parent_wrap_content" />
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/requested" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_weight="1.0" app:lv_label="@string/requested_sim_text" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/collectedByZone" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_weight="1.0" app:lv_label="@string/sim_collected_by_zone_text" style="@style/match_parent_wrap_content" />
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/collectedBySp" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_weight="1.0" app:lv_label="@string/sim_collected_by_sp_text" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+        <include android:id="@id/dialogBtns" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

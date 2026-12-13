@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_manage_booking" />
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollViewBodyLayout" style="@style/Widget.Uikit.ScrollView">
+        <FrameLayout android:visibility="visible" android:clipChildren="false" android:clipToPadding="false" style="@style/match_parent_wrap_content">
+            <LinearLayout android:id="@id/formLL" android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <LinearLayout android:clipChildren="false" android:clipToPadding="false" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <LinearLayout android:orientation="vertical" android:id="@id/disclaimerView" android:background="@drawable/background_rounded_corner_green" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_12sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_12sdp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_16sdp" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_12sdp">
+                        <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivInfo" android:layout_width="@dimen/_20sdp" android:layout_height="@dimen/_20sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_info_green" />
+                            <TextView android:textColor="@color/uikit_ec_color_success_text" android:id="@id/errorMsgTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:layout_marginHorizontal="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/ivInfo" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Caption" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </LinearLayout>
+                    <ViewStub android:id="@id/viewStub" android:inflatedId="@id/form" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

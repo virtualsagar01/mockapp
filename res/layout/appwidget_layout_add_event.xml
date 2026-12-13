@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/uikit_ec_color_success_text" android:id="@id/addEventLabel" android:layout_marginTop="6.0dip" android:text="@string/cal_widget_add_event_label" style="@style/TextAppearance.Uikit.Body2.Widget.Medium" />
+    <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="6.0dip" android:src="@drawable/uikit_img_widget_add_filled_gray" android:contentDescription="@string/cal_widget_content_desc_add_event" android:layout_marginStart="4.0dip" />
+</LinearLayout>

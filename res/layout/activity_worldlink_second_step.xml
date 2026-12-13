@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/messageTV" android:visibility="gone" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecylerview" android:layout_marginBottom="@dimen/_8sdp" style="@style/match_parent_wrap_content" />
+            <View android:id="@id/horizontalLine" android:visibility="gone" style="@style/Widget.Uikit.View.Divider.Dotted.Horizontal" />
+            <LinearLayout android:id="@id/tariffLL" android:background="@drawable/background_with_border" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <LinearLayout android:gravity="center_vertical" android:background="@color/uikit_ec_color_body_bg" android:padding="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <androidx.appcompat.widget.AppCompatTextView android:text="@string/s_no_label" android:layout_weight="0.6" style="@style/Widget.Uikit.Table.Header" />
+                    <androidx.appcompat.widget.AppCompatTextView android:paddingLeft="@dimen/_4sdp" android:paddingRight="@dimen/_4sdp" android:text="@string/particular_label" android:layout_weight="1.4" android:paddingHorizontal="@dimen/_4sdp" style="@style/Widget.Uikit.Table.Header" />
+                    <androidx.appcompat.widget.AppCompatTextView android:paddingLeft="@dimen/_4sdp" android:paddingRight="@dimen/_4sdp" android:text="@string/amount_npr_text" android:layout_weight="0.8" android:paddingHorizontal="@dimen/_4sdp" style="@style/Widget.Uikit.Table.Header" />
+                    <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:paddingLeft="@dimen/_4sdp" android:paddingRight="@dimen/_4sdp" android:text="@string/refundable_label" android:layout_weight="0.8" android:paddingHorizontal="@dimen/_4sdp" style="@style/Widget.Uikit.Table.Header" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/tariffRV" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerPackage" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" app:cs_floatingLabelText="@string/package_gham_power_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTv" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_amount" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

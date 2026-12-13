@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_width="wrap_content" android:text="@string/organization_detail_text" android:layout_centerVertical="true" style="@style/TextAppearance.Uikit.Headline5" />
+            <com.google.android.material.button.MaterialButton android:id="@id/qrButton" android:visibility="gone" android:text="@string/become_merchant_label" android:layout_alignParentEnd="true" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small" />
+        </RelativeLayout>
+        <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.Divider" />
+        <LinearLayout android:background="@drawable/background_grey_rectangle_rounded_corner" android:padding="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/nameTV" android:padding="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" app:lv_label="@string/name" style="@style/wrap_content" />
+            <LinearLayout android:id="@id/linearLayout" android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/businessTypeTV" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:lv_label="@string/business_type_label_text" />
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/createdDateTV" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_weight="1.0" app:lv_label="@string/created_date_text" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/addressTV" android:padding="@dimen/_4sdp" app:lv_label="@string/address_text" style="@style/wrap_content" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:text="@string/contact_detail_text" style="@style/TextAppearance.Uikit.Headline5" />
+        <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.Divider" />
+        <LinearLayout android:background="@drawable/background_grey_rectangle_rounded_corner" android:padding="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/businessNameTV" android:padding="@dimen/_4sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_4sdp" app:lv_label="@string/business_name" />
+            <LinearLayout android:layout_marginBottom="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/mobileNumberTV" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:lv_label="@string/mobile_number_text" />
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/landlineNumberTV" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_weight="1.0" app:lv_label="@string/landline_label_text" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/emailTV" android:padding="@dimen/_4sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" app:lv_label="@string/email_label_text" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:text="@string/proprietary_detail_text" style="@style/TextAppearance.Uikit.Headline5" />
+        <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.Divider" />
+        <LinearLayout android:background="@drawable/background_grey_rectangle_rounded_corner" android:padding="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/ownerNameTV" android:padding="@dimen/_4sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_4sdp" app:lv_label="@string/name" />
+            <LinearLayout android:layout_marginBottom="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/ownerMobileNumberTV" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:lv_label="@string/mobile_number_text" />
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/ownerLandlineNumberTV" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_weight="1.0" app:lv_label="@string/landline_label_text" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/ownerEmailTV" android:padding="@dimen/_4sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_4sdp" app:lv_label="@string/email_label_text" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/ownerAddressTV" android:padding="@dimen/_4sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" app:lv_label="@string/address_text" />
+        </LinearLayout>
+        <include android:id="@id/dialogBtns" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

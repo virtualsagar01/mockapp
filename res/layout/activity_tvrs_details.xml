@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/chit_details" style="@style/TextAppearance.Uikit.Body2.SemiBold" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/tvrsDetailRecylerview" style="@style/match_parent_wrap_content" />
+        <LinearLayout android:id="@id/totalPayingAmountView" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <View android:id="@id/line" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.View.Divider.Dotted.Horizontal" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountTv" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/total_paying_amount_npr" app:lv_label_maxLines="2" app:lv_label_text_size="@dimen/_12ssp" app:lv_value_maxLines="4" app:lv_value_text_size="@dimen/_13ssp" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:layout_above="@id/linearLayout" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium.NoClip">
+            <com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView.NoPadding">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:nestedScrollingEnabled="false" style="@style/Widget.Uikit.RecyclerView" />
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/socialMediaLayout" android:background="?colorSurface" android:visibility="gone" android:layout_alignParentBottom="true" android:elevation="@dimen/_4sdp" style="@style/match_parent_wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:layout_width="wrap_content" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorOnSurface" android:text="@string/follow_us_info" android:layout_marginEnd="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Body" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/facebookIV" android:contentDescription="@string/app_content_description_facebook" app:srcCompat="@drawable/ic_logo_facebook" style="@style/Widget.App.ImageView.SocialMedia" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/twitterIV" android:contentDescription="@string/app_content_description_x" app:srcCompat="@drawable/ic_logo_twitter" style="@style/Widget.App.ImageView.SocialMedia" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/youtubeIV" android:contentDescription="@string/app_content_description_youtube" app:srcCompat="@drawable/ic_logo_youtube" style="@style/Widget.App.ImageView.SocialMedia" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/instagramIV" android:contentDescription="@string/app_content_description_instagram" app:srcCompat="@drawable/ic_logo_instagram" style="@style/Widget.App.ImageView.SocialMedia" />
+        </LinearLayout>
+    </FrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@color/uikit_ec_color_surface_bg" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/uikit_vd_rectangle_card_top_shadow" android:layout_width="fill_parent" android:layout_height="@dimen/_2sdp" />
+    <LinearLayout android:gravity="center" android:id="@id/layoutMenuContainer" style="@style/Widget.Uikit.LinearLayout.Horizontal" />
+</LinearLayout>

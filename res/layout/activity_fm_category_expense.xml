@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+        <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+        <com.google.android.material.card.MaterialCardView app:cardBackgroundColor="@color/uikit_ec_color_surface_bg" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+            <include android:id="@id/dateFilter" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" layout="@layout/layout_fm_date_filter_primary" />
+        </com.google.android.material.card.MaterialCardView>
+        <include android:id="@id/loadingState" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/_600sdp" android:layout_marginTop="@dimen/_12sdp" layout="@layout/layout_fm_loading_state" />
+        <include android:id="@id/emptyState" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/_600sdp" android:layout_marginTop="@dimen/_12sdp" layout="@layout/layout_fm_empty_state" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/categoriesRv" android:background="@color/uikit_ec_color_surface_bg" android:visibility="gone" android:layout_marginTop="@dimen/_12sdp" style="@style/Widget.Uikit.RecyclerView" />
+    </LinearLayout>
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:layout_gravity="end|bottom|center" android:id="@id/buttonSet" android:layout_margin="@dimen/_16sdp" android:text="@string/set_budget" app:icon="@drawable/uikit_28dp_multi_ic_budget_add" style="@style/Widget.Uikit.ExtendedFloatingActionButton" />
+</FrameLayout>

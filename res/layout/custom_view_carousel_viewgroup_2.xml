@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/progressBar" style="@style/wrap_content" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView" android:scaleType="centerCrop" app:srcCompat="@drawable/uikit_ic_placeholder_landscape" style="@style/match_parent" />
+</FrameLayout>

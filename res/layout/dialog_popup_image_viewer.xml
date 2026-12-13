@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:background="@color/uikit_ec_color_card_bg" android:paddingStart="@dimen/layout_default_half_padding" android:paddingEnd="@dimen/layout_default_half_padding" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/closeImageIv" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/sampleImageView" android:layout_width="fill_parent" android:layout_height="@dimen/_200sdp" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+        <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:gravity="center" android:id="@id/labelTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:maxLines="2" style="@style/TextAppearance.Uikit.Body" />
+        <com.google.android.material.button.MaterialButton android:id="@id/downloadButton" android:text="@string/download_text" app:icon="@drawable/uikit_28dp_ic_download" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small" />
+        <com.google.android.material.button.MaterialButton android:id="@id/shareButton" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/layout_default_padding" android:text="@string/share_label" app:icon="@drawable/uikit_28dp_ic_share" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small" />
+    </LinearLayout>
+</ScrollView>

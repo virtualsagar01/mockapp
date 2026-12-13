@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollViewBodyLayout" style="@style/Widget.Uikit.ScrollView">
+        <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <View android:id="@id/bg_toolbar" style="@style/Widget.Uikit.Toolbar.Overhang" />
+            <com.google.android.material.card.MaterialCardView android:id="@id/ownerNameCV" android:layout_margin="@dimen/_10sdp" android:elevation="@dimen/_2sdp" style="@style/match_parent_wrap_content">
+                <RelativeLayout style="@style/match_parent_wrap_content">
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:text="@string/owner_name_label" android:layout_centerVertical="true" style="@style/wrap_content" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:id="@id/ownerNameTV" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/wrap_content" />
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/ownerInfoCV" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_below="@id/ownerNameCV" app:contentPadding="0.0dip" style="@style/match_parent_wrap_content">
+                <LinearLayout android:layout_marginBottom="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+                    <RelativeLayout style="@style/match_parent_wrap_content">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/stepNoLabel" android:text="@string/number_three_label" style="@style/Widget.Circle_Info_Text.Green" />
+                        <androidx.appcompat.widget.AppCompatTextView android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/business_personnel_info_label" android:layout_centerVertical="true" android:layout_toEndOf="@id/stepNoLabel" style="@style/wrap_content" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:text="@string/step_three_of_four_label" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/wrap_content" />
+                    </RelativeLayout>
+                    <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/nameET" app:mat_floatingLabelText="@string/personnel_name_label" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+                    <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/mobileET" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <include android:id="@id/buttons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/layout_default_padding" android:layout_below="@id/ownerInfoCV" layout="@layout/proceed_clear_button_layout" />
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "display_type": "landingGrid",
+  "is_category_based": true,
+  "categories": [
+    {
+      "category": "ES_UTILITY_BILL_OFFLINE",
+      "title": "Utility Payments"
+    }
+  ],
+  "data": [
+    {
+      "category": "ES_UTILITY_BILL_OFFLINE",
+      "logo": null,
+      "imageResourceConstant": 1,
+      "offer": null,
+      "product": {
+        "code": "SMS_TOPUP",
+        "name": "Topup",
+        "redirectExternal": false,
+        "shortDescription": null,
+        "url": null,
+        "isOfflineMode": true
+      },
+      "android_version_from": "",
+      "android_version_to": "",
+      "ios_version_from": "",
+      "ios_version_to": "",
+      "display": [
+        "USER"
+      ],
+      "path": null
+    },
+    {
+      "category": "ES_UTILITY_BILL_OFFLINE",
+      "logo": null,
+      "imageResourceConstant": 2,
+      "offer": null,
+      "product": {
+        "code": "CC_khanepani_offline",
+        "name": "Khanepani",
+        "redirectExternal": false,
+        "shortDescription": null,
+        "url": null,
+        "isOfflineMode": true
+      },
+      "android_version_from": "",
+      "android_version_to": "",
+      "ios_version_from": "",
+      "ios_version_to": "",
+      "display": [
+        "USER"
+      ],
+      "path": null
+    },
+    {
+      "category": "ES_UTILITY_BILL_OFFLINE",
+      "logo": null,
+      "imageResourceConstant": 3,
+      "offer": null,
+      "product": {
+        "code": "Credit Card",
+        "name": "Credit Card",
+        "redirectExternal": false,
+        "shortDescription": null,
+        "url": null,
+        "isOfflineMode": true
+      },
+      "android_version_from": "",
+      "android_version_to": "",
+      "ios_version_from": "",
+      "ios_version_to": "",
+      "display": [
+        "USER"
+      ],
+      "path": null
+    },
+    {
+      "category": "ES_UTILITY_BILL_OFFLINE",
+      "logo": null,
+      "imageResourceConstant": 4,
+      "offer": null,
+      "product": {
+        "code": "CC_isp_offline",
+        "name": "Internet",
+        "redirectExternal": false,
+        "shortDescription": null,
+        "url": null,
+        "isOfflineMode": true
+      },
+      "android_version_from": "",
+      "android_version_to": "",
+      "ios_version_from": "",
+      "ios_version_to": "",
+      "display": [
+        "USER"
+      ],
+      "path": null
+    },
+    {
+      "category": "ES_UTILITY_BILL_OFFLINE",
+      "logo": null,
+      "imageResourceConstant": 6,
+      "offer": null,
+      "product": {
+        "code": "school_fee_offline",
+        "name": "School Fee",
+        "redirectExternal": false,
+        "shortDescription": null,
+        "url": null,
+        "isOfflineMode": true
+      },
+      "android_version_from": "",
+      "android_version_to": "",
+      "ios_version_from": "",
+      "ios_version_to": "",
+      "display": [
+        "USER"
+      ],
+      "path": null
+    },
+    {
+      "category": "ES_UTILITY_BILL_OFFLINE",
+      "logo": null,
+      "imageResourceConstant": 7,
+      "offer": null,
+      "product": {
+        "code": "CC_emi_offline",
+        "name": "EMI",
+        "redirectExternal": false,
+        "shortDescription": null,
+        "url": null,
+        "isOfflineMode": true
+      },
+      "android_version_from": "",
+      "android_version_to": "",
+      "ios_version_from": "",
+      "ios_version_to": "",
+      "display": [
+        "USER"
+      ],
+      "path": null
+    },
+    {
+      "category": "ES_UTILITY_BILL_OFFLINE",
+      "logo": null,
+      "imageResourceConstant": 8,
+      "offer": null,
+      "product": {
+        "code": "CC_offline_sim_activation",
+        "name": "SIM Activation",
+        "redirectExternal": false,
+        "shortDescription": null,
+        "url": null,
+        "isOfflineMode": true
+      },
+      "android_version_from": "",
+      "android_version_to": "",
+      "ios_version_from": "",
+      "ios_version_to": "",
+      "display": [
+        "USER"
+      ],
+      "path": null
+    },
+    {
+      "category": "ES_UTILITY_BILL_OFFLINE",
+      "logo": null,
+      "imageResourceConstant": 8,
+      "offer": null,
+      "product": {
+        "code": "BALTXN",
+        "name": "Send Money",
+        "redirectExternal": false,
+        "shortDescription": null,
+        "url": null,
+        "isOfflineMode": true
+      },
+      "android_version_from": "",
+      "android_version_to": "",
+      "ios_version_from": "",
+      "ios_version_to": "",
+      "display": [
+        "USER"
+      ],
+      "path": null
+    }
+  ]
+}

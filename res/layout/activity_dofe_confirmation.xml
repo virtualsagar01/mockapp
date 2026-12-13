@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/messageTV" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/layout_default_padding" android:text="@string/payment_already_done_msg" style="@style/TextAppearance.Uikit.Body" />
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/personal_info_text" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/personalInfoRV" android:nestedScrollingEnabled="false" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_12sdp" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/employers_info_label" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/employersInfoRV" android:nestedScrollingEnabled="false" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_12sdp" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/insurance_detail_label" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/insuranceDetailRV" android:nestedScrollingEnabled="false" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/rewardPoint" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/reward_point_label" app:lv_label_text_color="@color/uikit_ec_color_primary" app:lv_value="@string/default_amount_zero" app:lv_value_text_color="@color/uikit_ec_color_primary" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

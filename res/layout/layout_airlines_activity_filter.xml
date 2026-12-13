@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" app:dividerDrawable="@drawable/uikit_vd_divider_blank_space_medium" style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RadioGroup android:id="@id/radioGroup" style="@style/Widget.Uikit.RadioGroup">
+        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/cheapestRB" android:layout_height="@dimen/_38sdp" android:text="@string/app_da_cheapest_text_label" android:drawableEnd="@drawable/uikit_28dp_ic_low_to_high" android:layout_marginEnd="@dimen/_8sdp" app:rb_corner_radius="@dimen/_20sdp" style="@style/Widget.Uikit.RadioButton.Button.Icon" />
+        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/earliestRB" android:layout_height="@dimen/_38sdp" android:text="@string/app_da_earliest_text_label" android:drawableEnd="@drawable/uikit_28dp_ic_low_to_high" android:layout_marginEnd="@dimen/_8sdp" app:rb_corner_radius="@dimen/_20sdp" style="@style/Widget.Uikit.RadioButton.Button.Icon" />
+        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/shortestRB" android:layout_height="@dimen/_38sdp" android:text="@string/app_da_shortest_text_label" android:drawableEnd="@drawable/uikit_28dp_ic_low_to_high" app:rb_corner_radius="@dimen/_20sdp" style="@style/Widget.Uikit.RadioButton.Button.Icon" />
+    </RadioGroup>
+</HorizontalScrollView>

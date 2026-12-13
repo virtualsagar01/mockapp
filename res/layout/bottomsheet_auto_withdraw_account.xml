@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_margin="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/titleTV" android:text="@string/add_auto_withdraw_account" style="@style/TextAppearance.Uikit.Headline5.SemiBold" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/subTitleTV" android:text="@string/select_one_of_the_your_following_bank_accounts_as_auto_withdraw_bank_account" style="@style/TextAppearance.Uikit.Label.Medium" />
+        <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp">
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/bankListRV" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <com.google.android.material.button.MaterialButton android:layout_gravity="bottom" android:id="@id/saveContinueBtn" android:visibility="gone" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_16sdp" android:text="@string/save_and_continue_text" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

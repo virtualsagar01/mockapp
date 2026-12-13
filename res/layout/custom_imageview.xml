@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:id="@id/imageView" android:layout_height="@dimen/_145sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" android:adjustViewBounds="true" android:layout_marginVertical="@dimen/_16sdp" style="@style/wrap_content" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_danger_text" android:gravity="center_horizontal" android:id="@id/rejectedTV" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_danger_bg_light_tint" android:padding="@dimen/_4sdp" android:paddingLeft="@dimen/_28sdp" android:paddingRight="@dimen/_28sdp" android:visibility="gone" android:layout_marginBottom="@dimen/_16sdp" style="@style/wrap_content" />
+    <com.google.android.material.divider.MaterialDivider android:id="@id/line" style="@style/Widget.Uikit.Divider" />
+</LinearLayout>

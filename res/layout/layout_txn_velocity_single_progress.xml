@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/maxBalanceInfoTV" android:layout_marginTop="@dimen/_4sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent_wrap_content" />
+    <LinearLayout android:id="@id/walletBalanceLL" android:background="@drawable/circle_background" android:padding="@dimen/_12sdp" android:layout_width="@dimen/_150sdp" android:layout_height="@dimen/_150sdp" android:layout_marginTop="@dimen/_20sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/maxBalanceInfoTV">
+        <com.esewa.uikit.arcprogressbar.ArcProgressBar android:id="@id/walletBalancePB" app:arc_finished_color="@color/uikit_ec_color_primary" style="@style/match_parent" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:id="@id/balanceLL" android:padding="@dimen/_8sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/walletBalanceLL" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/balanceLabel" android:text="@string/balance" android:drawablePadding="@dimen/_4sdp" app:drawableStartCompat="@drawable/uikit_8dp_ring_success" style="@style/wrap_content" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/remainingLimitLabel" android:layout_marginTop="@dimen/_4sdp" android:text="@string/remaining_wallet_limit_label" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/balanceLL" style="@style/match_parent_wrap_content" />
+    <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:gravity="center" android:id="@id/remainingLimitAmountTV" android:layout_marginTop="@dimen/_4sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/remainingLimitLabel" style="@style/wrap_content" />
+</androidx.constraintlayout.widget.ConstraintLayout>

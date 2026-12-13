@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/uikit_28dp_ic_overflow_option_white" android:id="@id/overflow" android:title="@string/app_post_transaction_label_share_text" app:showAsAction="always" />
+</menu>

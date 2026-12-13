@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/reportHeader" android:layout_margin="0.0dip" style="@style/Widget.App.TextView.Title" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:id="@id/reportOfTv" android:layout_marginBottom="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Headline5" />
+        <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/itemDetailsRv" android:layout_marginBottom="@dimen/_4sdp" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:spanCount="2" style="@style/match_parent_wrap_content" />
+        </com.google.android.material.card.MaterialCardView>
+        <include android:id="@id/dialogBtns" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

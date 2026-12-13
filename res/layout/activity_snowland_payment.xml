@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/nameEdittext" style="@style/Widget.Uikit.CustomEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/emailEditText" style="@style/Widget.Uikit.CustomEditText.Email" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEditText" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/checkInDateET" app:catv_floatingLabelText="@string/check_in_label" app:catv_hint="@string/hint_date" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Calendar" />
+        <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/checkOutDateET" app:catv_floatingLabelText="@string/check_out_label" app:catv_hint="@string/hint_date" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Calendar" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerRoomType" app:cs_floatingLabelText="@string/room_type_label" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerBedType" android:visibility="gone" app:cs_floatingLabelText="@string/bed_type_label" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/noOfRoomEditText" android:visibility="gone" app:cet_digits="@string/digits_numbers" app:cet_floatingLabelText="No. of Room" app:cet_minimum="1" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEditText" app:cet_floatingLabelText="@string/remarks_label" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountTV" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" app:lv_label="@string/total_paying_amount_npr" app:lv_value="@string/amount_default_text" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

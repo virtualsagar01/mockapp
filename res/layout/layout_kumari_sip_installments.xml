@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+        <com.esewa.uikit.checkbox.CheckBox3 android:enabled="true" android:id="@id/checkBox1" android:layout_width="@dimen/_20sdp" android:layout_height="@dimen/_20sdp" android:checked="false" android:layout_marginStart="@dimen/_2sdp" app:checkbox3_checkableCycle="@array/uikit_checkbox3_cycleCheckedUncheckedOnly" app:checkbox3_indeterminate="false" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Uikit.Widget.Checkbox3" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/installmentTV" android:text="@string/app_sip_your_installment_label" android:layout_marginStart="@dimen/_10sdp" app:layout_constraintStart_toEndOf="@id/checkBox1" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2.Medium" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary_text" android:id="@id/installmentNumTV" android:layout_marginStart="@dimen/_4sdp" app:layout_constraintStart_toEndOf="@id/installmentTV" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2.Medium" />
+        <View android:id="@id/mainDashLine" android:layout_height="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="@id/checkBox1" app:layout_constraintStart_toStartOf="@id/checkBox1" app:layout_constraintTop_toBottomOf="@id/checkBox1" style="@style/Widget.Uikit.View.Divider.Dotted.Vertical" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/installmentRV" style="@style/Widget.Uikit.RecyclerView.NoClip" />
+    <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTv" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:layout_marginTop="@dimen/_16sdp" app:lv_label="@string/app_sip_total_payable_amt" app:lv_label_text_size="@dimen/_12sdp" app:lv_value_style="bold" app:lv_value_text_color="@color/uikit_ec_color_text_dark" app:lv_value_text_size="@dimen/_14sdp" style="@style/match_parent_wrap_content" />
+</LinearLayout>

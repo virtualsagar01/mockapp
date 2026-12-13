@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/widgetParentLayout" android:background="@drawable/uikit_vd_rectangle_medium_rounded_corner" android:padding="@dimen/_10sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:backgroundTint="@color/uikit_ec_color_balance_card_bg"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/widgetBalanceIV" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:src="@drawable/uikit_28dp_ic_wallet" android:layout_centerVertical="true" android:contentDescription="@string/app_content_description_amount" />
+    <TextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/widgetNprTagTV" android:layout_marginTop="@dimen/_4sdp" android:text="@string/uikit_npr_text" android:layout_marginStart="@dimen/_8sdp" android:layout_marginEnd="@dimen/_4sdp" android:layout_toEndOf="@id/widgetBalanceIV" style="@style/TextAppearance.Uikit.Caption" />
+    <TextView android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/widgetBalanceTV" android:text="@string/uikit_amount_hidden_placeholder" android:layout_toEndOf="@id/widgetNprTagTV" style="@style/TextAppearance.Uikit.Body.SemiBold" />
+    <TextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/widgetLabel" android:text="@string/balance" android:layout_below="@id/widgetBalanceIV" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/widgetBalanceIV" style="@style/TextAppearance.Uikit.Caption" />
+    <ImageView android:id="@id/widgetRefreshBalanceIV" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:src="@drawable/uikit_28dp_ic_refresh" android:layout_centerVertical="true" android:contentDescription="@string/app_content_description_refresh_balance_text" android:layout_alignParentEnd="true" />
+</RelativeLayout>

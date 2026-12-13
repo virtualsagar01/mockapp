@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="top" android:orientation="horizontal" android:id="@id/background_horizontal" android:visibility="gone" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_dark" android:ellipsize="end" android:id="@id/label_textview_horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/_2sdp" android:maxLines="2" android:layout_weight="1.4" android:layout_marginEnd="@dimen/_2sdp" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_light" android:ellipsize="end" android:gravity="end" android:id="@id/value_textview_horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_2sdp" android:maxLines="2" android:layout_weight="1.0" android:layout_marginStart="@dimen/_2sdp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/background_vertical" android:visibility="gone" style="@style/wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:textColor="@color/uikit_ec_color_text_dark" android:ellipsize="end" android:id="@id/label_textview_vertical" android:maxLines="2" style="@style/wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_light" android:ellipsize="end" android:id="@id/value_textview_vertical" android:layout_marginTop="@dimen/_2sdp" android:maxLines="2" style="@style/wrap_content" />
+    </LinearLayout>
+</merge>

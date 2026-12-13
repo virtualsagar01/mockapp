@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/codeLayout" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textStyle="bold" android:ellipsize="end" android:id="@id/titleText" android:maxLines="2" android:layout_centerVertical="true" android:layout_toStartOf="@id/iconClose" style="@style/match_parent_wrap_content" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconClose" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+    </RelativeLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/detailBottomSheetParent" style="@style/Widget.Uikit.ScrollView">
+        <FrameLayout style="@style/match_parent_wrap_content">
+            <View android:layout_width="fill_parent" android:layout_height="@dimen/_600sdp" />
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:nestedScrollingEnabled="false" style="@style/match_parent_wrap_content" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerViewFine" android:visibility="gone" android:nestedScrollingEnabled="false" style="@style/match_parent_wrap_content" />
+                <LinearLayout android:background="@color/uikit_ec_color_body_bg" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalLv" android:layout_margin="@dimen/_4sdp" app:lv_label="@string/total_paying_amount_npr" app:lv_label_style="bold" app:lv_label_text_color="@color/uikit_ec_color_text_dark" app:lv_value_style="bold" app:lv_value_text_color="@color/uikit_ec_color_text_dark" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

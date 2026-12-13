@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_24sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_24sdp" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_24sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/image" android:layout_width="@dimen/_100sdp" android:layout_height="@dimen/_100sdp" android:src="@drawable/app_ic_fingerprint_changed" style="@style/Widget.App.EmptyState.Image" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/bodyText" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_24sdp" android:layout_marginBottom="@dimen/_24sdp" android:text="@string/fingerprint_alert_message" android:layout_marginVertical="@dimen/_24sdp" style="@style/TextAppearance.Uikit.Body2" />
+        <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_width="fill_parent" android:text="@string/login_with_mpin_password" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

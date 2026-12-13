@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/_34sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="end" android:background="@color/uikit_ec_color_profile_balance_card_bg" android:layout_width="fill_parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_white" android:id="@id/rewardPointTV" android:text="@string/rewardpoint_hidden_placeholder" app:layout_constraintHorizontal_bias="1.0" style="@style/TextAppearance.Uikit.Headline5.SemiBold" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary_light_text" android:text="@string/reward_points" style="@style/TextAppearance.Uikit.SubCaption" />
+    </LinearLayout>
+</FrameLayout>

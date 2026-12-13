@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_20sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_20sdp" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_20sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/lottieLoader" android:visibility="gone" android:layout_margin="@dimen/_32sdp" style="@style/Widget.Uikit.Lottie.Loading" />
+    <LinearLayout android:id="@id/emptyStateLayout" android:visibility="gone" style="@style/Widget.Uikit.EmptyState.Container" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/menuRecyclerview" app:spanCount="3" style="@style/Widget.Uikit.RecyclerView.Grid.MatchParent" />
+</FrameLayout>

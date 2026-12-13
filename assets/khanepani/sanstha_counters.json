@@ -1,0 +1,140 @@
+[
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-BAHADURGUNJ",
+    "value" : "289:PZM-BAHADURGUNJ",
+    "name" : "Khanepani Sansthan Bahadurganj"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-BANEPA",
+    "value" : "125:PZM-BANEPA",
+    "name" : "Khanepani Sansthan Banepa"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-BHADRAPUR",
+    "value" : "132:PZM-BHADRAPUR",
+    "name" : "Khanepani Sansthan Bhadrapur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-BHAIRAHAWA",
+    "value" : "131:PZM-BHAIRAHAWA",
+    "name" : "Khanepani Sansthan Bhairahawa"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-BIRATNAGAR",
+    "value" : "135:PZM-BIRATNAGAR",
+    "name" : "Khanepani Sansthan Biratnagar"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-BIRGUNJ",
+    "value" : "126:PZM-BIRGUNJ",
+    "name" : "Khanepani Sansthan Birgunj"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-BUTWAL",
+    "value" : "130:PZM-BUTWAL",
+    "name" : "Khanepani Sansthan Butwal"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-DHANGHADI",
+    "value" : "134:PZM-DHANGHADI",
+    "name" : "Khanepani Sansthan Dhangadi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-GAURKP",
+    "value" : "274:PZM-GAURKP",
+    "name" : "Khanepani Sansthan Gaur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-GAUSHALA",
+    "value" : "267:PZM-GAUSHALA",
+    "name" : "Khanepani Sansthan Gaushala"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-JALESHWOR",
+    "value" : "137:PZM-JALESHWOR",
+    "name" : "Khanepani Sansthan Jaleshwor"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-JANAKPUR",
+    "value" : "127:PZM-JANAKPUR",
+    "name" : "Khanepani Sansthan Janakpur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-KALAIYA",
+    "value" : "273:PZM-KALAIYA",
+    "name" : "Khanepani Sansthan Kalaiya"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-KRISHNANAGAR",
+    "value" : "290:PZM-KRISHNANAGAR",
+    "name" : "Khanepani Sansthan Krishnanagar"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-LAHAN",
+    "value" : "264:PZM-LAHAN",
+    "name" : "Khanepani Sansthan Lahan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-MAHENDRANAGAR",
+    "value" : "136:PZM-MAHENDRANAGAR",
+    "name" : "Khanepani Sansthan Mahendranagar"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-NEPANGUNJ",
+    "value" : "133:PZM-NEPANGUNJ",
+    "name" : "Khanepani Sansthan Nepalgunj"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-BINDABASINIPOKHARA",
+    "value" : "121:PZM-BINDABASINIPOKHARA",
+    "name" : "Khanepani Sansthan Pokhara, Bindiyabasini"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-HEMJAPOKHARA",
+    "value" : "129:PZM-HEMJAPOKHARA",
+    "name" : "Khanepani Sansthan Pokhara, Hemja"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-NWSCPOKHARA",
+    "value" : "122:PZM-NWSCPOKHARA",
+    "name" : "Khanepani Sansthan Pokhara, Pardi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-RAJBIRAj",
+    "value" : "265:PZM-RAJBIRAj",
+    "name" : "Khanepani Sansthan Rajbiraj"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PZM-TAULIHAWA",
+    "value" : "281:PZM-TAULIHAWA",
+    "name" : "Khanepani Sansthan Taulihawa"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productcode" : "np-es-nwscmalangwa",
+    "value" : "590:np-es-nwscmalangwa",
+    "name" : "nepal khanepani sansthan ,malangwa"
+  }
+]

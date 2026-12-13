@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation app:startDestination="@id/esewaHiBuyPolicyFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="fragment_esewa_hi_buy_policy" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.fragments.buyPolicy.EsewaHiBuyPolicyFragment" android:id="@id/esewaHiBuyPolicyFragment" />
+    <fragment android:label="EsewaHiMyPolicyFragment" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.fragments.myPolicy.EsewaHiMyPolicyFragment" android:id="@id/esewaHiMyPolicyFragment" />
+    <fragment android:label="fragment_esewa_hi_cashless_hospital" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.fragments.cashlessHospital.EsewaHiCashlessHospitalFragment" android:id="@id/esewaHiCashlessHospitalFragment" />
+    <fragment android:label="EsewaHiMoreFragment" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.fragments.more.EsewaHiMoreFragment" android:id="@id/esewaHiMoreFragment" />
+</navigation>

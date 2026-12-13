@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.esewa.uikit.banner.Banner android:id="@id/loanAmountBanner" app:b_srcCompat="@drawable/uikit_28dp_ic_info" app:showNegativeButton="false" app:showPositiveButton="false" app:showTitle="true" app:state="normal" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

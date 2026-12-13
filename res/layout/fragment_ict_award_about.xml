@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:id="@id/scrollview" style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium.NoClip">
+        <LinearLayout android:id="@id/aboutContainer" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <include android:id="@id/timerCardEmbeddedLayout" layout="@layout/layout_timer_card" />
+            <com.google.android.material.card.MaterialCardView app:contentPadding="0.0dip" style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/bannerIV" android:adjustViewBounds="true" style="@style/match_parent_wrap_content" />
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/layout_default_padding" style="@style/Widget.Uikit.CardView">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/about_label" style="@style/TextAppearance.Uikit.Headline5" />
+                    <LinearLayout android:id="@id/contentLayout" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/descriptionTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Body" />
+                    </LinearLayout>
+                    <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/expandCollapseButtonLayout" android:layout_marginTop="@dimen/_8sdp" android:text="@string/view_more_text" app:icon="@drawable/uikit_28dp_ic_down_view_more" app:iconGravity="end" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/mcContactDetail" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_16ssp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/contact_label" style="@style/TextAppearance.Uikit.Headline4" />
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/contact" android:layout_marginBottom="@dimen/_8sdp" app:lv_label="@string/contact_label" app:lv_value="@string/default_value" style="@style/match_parent_wrap_content" />
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/email" android:layout_marginBottom="@dimen/_8sdp" app:lv_label="@string/email_label_text" app:lv_value="@string/default_value" style="@style/match_parent_wrap_content" />
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/website" app:lv_label="@string/website" app:lv_value="@string/default_value" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+        <LinearLayout android:id="@id/emptyStateLL" style="@style/Widget.App.EmptyState.Container">
+            <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyMessage" android:text="@string/no_info_message" style="@style/Widget.App.EmptyState.Title" />
+        </LinearLayout>
+    </FrameLayout>
+</androidx.core.widget.NestedScrollView>

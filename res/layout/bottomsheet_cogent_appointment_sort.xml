@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="@dimen/toolbar_height">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/titleTV2" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/sort_by_label" android:layout_centerVertical="true" android:layout_toStartOf="@id/cancelButton" android:layout_alignParentStart="true" android:layout_marginHorizontal="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Headline5" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/cancelButton" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+    </RelativeLayout>
+    <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/sortRecyclerView" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+</LinearLayout>

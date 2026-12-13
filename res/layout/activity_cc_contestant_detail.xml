@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:fitsSystemWindows="true" android:layout_above="@id/voteButton" style="@style/match_parent">
+        <com.google.android.material.appbar.AppBarLayout android:theme="@style/ThemeOverlay.Uikit.AppBarLayout" android:id="@id/app_bar_scrolling" android:background="?colorPrimary" android:fitsSystemWindows="true" style="@style/match_parent_wrap_content">
+            <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsingToolbar" android:fitsSystemWindows="true" app:contentScrim="?colorPrimary" app:expandedTitleTextAppearance="@style/TextAppearance.Uikit.Headline5" app:layout_scrollFlags="scroll|exitUntilCollapsed" app:statusBarScrim="@android:color/transparent" app:titleEnabled="true" style="@style/match_parent">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/coverIV" android:layout_width="@dimen/_300sdp" android:layout_height="@dimen/_200sdp" android:scaleType="centerInside" android:adjustViewBounds="true" app:layout_collapseMode="parallax" />
+                <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:background="@android:color/transparent" app:layout_collapseMode="pin" app:title="Comedian Information" style="@style/Widget.Uikit.Toolbar" />
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+        <androidx.core.widget.NestedScrollView android:padding="0.0dip" android:layout_height="fill_parent" app:behavior_overlapTop="@dimen/_20sdp" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+                <com.google.android.material.card.MaterialCardView app:contentPadding="0.0dip" style="@style/match_parent_wrap_content">
+                    <androidx.constraintlayout.widget.ConstraintLayout android:padding="@dimen/_8sdp" android:clipToPadding="false" style="@style/match_parent_wrap_content">
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/profileIV" android:layout_width="@dimen/_96sdp" android:layout_height="@dimen/_96sdp" android:scaleType="centerCrop" android:adjustViewBounds="true" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/contestantNoLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/comedian_no_label" android:textAllCaps="true" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintLeft_toRightOf="@id/profileIV" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Caption" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/contestantNoTV" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="@id/contestantNoLabel" app:layout_constraintRight_toRightOf="@id/contestantNoLabel" app:layout_constraintTop_toBottomOf="@id/contestantNoLabel" style="@style/TextAppearance.Uikit.Headline2" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:id="@id/nameTV" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintBottom_toTopOf="@id/addressTV" app:layout_constraintLeft_toRightOf="@id/profileIV" app:layout_constraintRight_toRightOf="parent" style="@style/TextAppearance.Uikit.Headline4" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:id="@id/addressTV" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="@id/profileIV" app:layout_constraintLeft_toRightOf="@id/profileIV" app:layout_constraintRight_toRightOf="parent" style="@style/TextAppearance.Uikit.Caption" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_16ssp" android:id="@id/aboutLabel" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_14ssp" android:text="@string/about_label" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/profileIV" style="@style/TextAppearance.Uikit.Headline4" />
+                        <LinearLayout app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/aboutLabel" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/descriptionTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Body" />
+                            <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/expandCollapseButtonLayout" android:text="@string/view_more_text" app:icon="@drawable/uikit_28dp_ic_down_view_more" app:iconGravity="end" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+                        </LinearLayout>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/layout_default_padding" app:contentPadding="0.0dip" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/_8sdp" android:text="@string/choose_package_label" style="@style/TextAppearance.Uikit.Headline4" />
+                        <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/voteProgressbar" android:visibility="gone" android:layout_margin="@dimen/_50sdp" style="@style/wrap_content" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/packagesRV" android:nestedScrollingEnabled="false" style="@style/match_parent_wrap_content" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <com.google.android.material.button.MaterialButton android:enabled="false" android:id="@id/voteButton" android:layout_margin="0.0dip" android:text="@string/vote_now_label" android:layout_alignParentBottom="true" app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.None" style="@style/match_parent_wrap_content" />
+</RelativeLayout>

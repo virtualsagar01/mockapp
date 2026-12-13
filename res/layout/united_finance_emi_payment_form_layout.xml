@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/unitedFinanceBranchSpinner" app:cs_floatingLabelText="@string/branch_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/accountNumberEdittext" app:cet_floatingLabelText="@string/account_number_label_text" app:cet_maxLength="20" style="@style/Widget.Uikit.CustomEditText.Number" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/customerNameEdittext" app:cet_floatingLabelText="@string/customer_name_label_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEdittext" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEdittext" app:cet_minimum="100" style="@style/Widget.Uikit.CustomEditText.Amount" />
+        <LinearLayout android:orientation="horizontal" style="@style/match_parent_wrap_content">
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/yearSpinner" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" app:cs_floatingLabelText="@string/year_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/monthSpinner" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" app:cs_floatingLabelText="@string/month_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

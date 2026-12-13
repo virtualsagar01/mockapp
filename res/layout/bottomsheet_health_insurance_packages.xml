@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/uikit_vd_surface_background_top_large_corner" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/llPackage" android:padding="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/app_hi_title_text_package" android:includeFontPadding="false" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivClose" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:tint="@color/uikit_ec_color_icon_gray" app:srcCompat="@drawable/uikit_28dp_ic_cancel" style="@style/Widget.App.ImageView.Icon.Cancel" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvHiPackage" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/llPackage" style="@style/Widget.Uikit.RecyclerView" />
+</androidx.constraintlayout.widget.ConstraintLayout>

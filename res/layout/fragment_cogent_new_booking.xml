@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent">
+        <androidx.core.widget.NestedScrollView android:id="@id/container" style="@style/Widget.Uikit.ScrollView">
+            <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" android:visibility="gone" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <include layout="@layout/shimmer_row_cogent_hospital" />
+                        <include layout="@layout/shimmer_row_cogent_hospital" />
+                        <include layout="@layout/shimmer_row_cogent_hospital" />
+                        <include layout="@layout/shimmer_row_cogent_hospital" />
+                        <include layout="@layout/shimmer_row_cogent_hospital" />
+                        <include layout="@layout/shimmer_row_cogent_hospital" />
+                    </LinearLayout>
+                </com.facebook.shimmer.ShimmerFrameLayout>
+                <LinearLayout android:id="@id/emptyStateLL" style="@style/Widget.App.EmptyState.Container">
+                    <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyStateTitle" android:text="@string/empty_state_title_hospital" style="@style/Widget.App.EmptyState.Title" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyStateDescription" android:text="@string/empty_state_body_hospital" style="@style/Widget.App.EmptyState.Body" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/hospitalLayout" android:focusable="true" android:focusableInTouchMode="true" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.SearchView android:theme="@style/Theme.App.SearchView" android:id="@id/cogentSearchView" android:background="@drawable/uikit_vd_rectangle_medium_rounded_corner_with_card_bg" android:layout_margin="@dimen/layout_default_padding" app:closeIcon="@drawable/uikit_28dp_ic_cancel" app:iconifiedByDefault="false" app:queryBackground="@color/uikit_color_transparent" app:queryHint="@string/search_hospital_label" app:searchIcon="@drawable/uikit_28dp_ic_search" app:submitBackground="@color/uikit_color_transparent" style="@style/match_parent_wrap_content" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/countView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" style="@style/TextAppearance.Uikit.Headline6" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:clipToPadding="false" android:layout_height="fill_parent" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

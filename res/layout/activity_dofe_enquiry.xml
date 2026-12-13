@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <LinearLayout android:id="@id/switchButtons" android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/individualButton" android:background="@color/uikit_ec_color_card_bg" android:layout_width="@dimen/_120sdp" android:layout_height="@dimen/_30sdp" android:layout_marginLeft="@dimen/_5sdp" android:layout_marginRight="@dimen/_5sdp" android:text="@string/individual_label" android:elevation="@dimen/_4sdp" android:layout_marginHorizontal="@dimen/_5sdp" />
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/manpowerButton" android:background="@color/uikit_ec_color_card_bg" android:layout_width="@dimen/_120sdp" android:layout_height="@dimen/_30sdp" android:layout_marginLeft="@dimen/_5sdp" android:layout_marginRight="@dimen/_5sdp" android:text="@string/manpower_label" android:elevation="@dimen/_4sdp" android:layout_marginHorizontal="@dimen/_5sdp" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/companyListSpinner" app:ms_floatingLabelText="@string/insurance_company_label" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/passportNoET" style="@style/Widget.Uikit.MaterialEditText.Passport" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/lotNoET" android:visibility="gone" android:digits="@string/digits_numbers" app:mat_floatingLabelText="@string/lot_no_label" style="@style/Widget.Uikit.MaterialEditText" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/termSpinner" app:ms_floatingLabelText="@string/term_label" style="@style/Widget.Uikit.MaterialSpinner" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

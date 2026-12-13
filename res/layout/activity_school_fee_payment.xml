@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <LinearLayout android:orientation="horizontal" style="@style/match_parent_wrap_content">
+                <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/yearSpinner" android:layout_weight="0.5" app:cs_floatingLabelText="@string/year_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/monthSpinner" android:layout_weight="0.5" android:layout_marginStart="@dimen/_5sdp" app:cs_floatingLabelText="@string/month_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            </LinearLayout>
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/studentName" app:cet_floatingLabelText="@string/student_name_label_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/sectionEditText" app:cet_floatingLabelText="@string/section_placeholder" app:cet_maxLength="15" style="@style/Widget.Uikit.CustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/rollNumberEditText" android:inputType="number" app:cet_floatingLabelText="@string/roll_no_placeholder" app:cet_maxLength="5" style="@style/Widget.Uikit.CustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEditText" app:cet_minimum="100" style="@style/Widget.Uikit.CustomEditText.Amount" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/etMobileNumber" app:cet_floatingLabelText="@string/payer_mobile_number_label_text" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerSchoolName" app:cs_floatingLabelText="@string/school_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerClass" app:cs_floatingLabelText="@string/class_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerRemarks" app:cs_floatingLabelText="@string/remarks_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

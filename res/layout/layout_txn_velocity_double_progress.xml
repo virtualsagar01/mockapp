@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/maxAmountPerTxnInfoTV" android:layout_marginTop="@dimen/_4sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent_wrap_content" />
+    <LinearLayout android:id="@id/progressBodyLL" android:baselineAligned="false" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/maxAmountPerTxnInfoTV" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <LinearLayout android:gravity="center_horizontal" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <LinearLayout android:background="@drawable/circle_background" android:padding="@dimen/_10sdp" android:layout_width="@dimen/_100sdp" android:layout_height="@dimen/_100sdp" android:layout_marginTop="@dimen/_20sdp">
+                <com.esewa.uikit.arcprogressbar.ArcProgressBar android:id="@id/txnCountPB" app:arc_finished_color="@color/uikit_ec_color_warning" app:arc_stroke_width="@dimen/_6sdp" app:arc_suffix_text="@string/times" app:arc_suffix_text_size="@dimen/_9ssp" app:arc_text_size="@dimen/_16ssp" app:arc_type="warning" style="@style/match_parent" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:id="@id/countLabelLL" android:padding="@dimen/_12sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:gravity="center" android:id="@id/countLabel" android:text="@string/count_label" android:drawablePadding="@dimen/_4sdp" app:drawableStartCompat="@drawable/uikit_8dp_ring_warning" style="@style/wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:background="@color/uikit_ec_color_warning_bg_light" android:paddingTop="@dimen/_8sdp" android:paddingBottom="@dimen/_8sdp" android:layout_marginEnd="@dimen/_4sdp" android:paddingVertical="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_warning_text" android:id="@id/yourCountLabel" android:text="@string/your_count_label" style="@style/wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_warning_text" android:id="@id/txnCountTV" style="@style/wrap_content" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_8ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/maxTxnCountLabel" android:layout_marginTop="@dimen/_8sdp" android:text="@string/max_txn_count_limit_label" style="@style/match_parent_wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/maxTxnCountTV" style="@style/match_parent_wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_8ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/remainingTxnCountLabel" android:layout_marginTop="@dimen/_8sdp" android:text="@string/remaining_limit_count_label" style="@style/match_parent_wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/remainingTxnCountTV" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <LinearLayout android:background="@drawable/circle_background" android:padding="@dimen/_10sdp" android:layout_width="@dimen/_100sdp" android:layout_height="@dimen/_100sdp" android:layout_marginTop="@dimen/_20sdp">
+                <com.esewa.uikit.arcprogressbar.ArcProgressBar android:id="@id/txnAmountPB" app:arc_stroke_width="@dimen/_6sdp" app:arc_suffix_text_size="@dimen/_12ssp" app:arc_text_size="@dimen/_16ssp" style="@style/match_parent" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:id="@id/txnTypeLabelLL" android:padding="@dimen/_12sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:gravity="center" android:id="@id/txnTypeLabel" android:text="@string/bank_transfer_label" android:drawablePadding="@dimen/_4sdp" app:drawableStartCompat="@drawable/uikit_8dp_ring_success" style="@style/wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:background="@color/uikit_ec_color_success_bg_light" android:paddingTop="@dimen/_8sdp" android:paddingBottom="@dimen/_8sdp" android:layout_marginStart="@dimen/_4sdp" android:paddingVertical="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_success_text" android:id="@id/yourtxnTypeLabel" android:text="@string/your_bank_transfer_label" style="@style/wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_success_text" android:id="@id/txnAmountTV" style="@style/wrap_content" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_8ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/maxLimitLabel" android:layout_marginTop="@dimen/_8sdp" android:text="@string/max_limit_bank_label" style="@style/match_parent_wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/maxLimitTV" style="@style/match_parent_wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_8ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/remainingLimitTransferLabel" android:layout_marginTop="@dimen/_8sdp" android:text="@string/remaining_limit_transfer_label" style="@style/match_parent_wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/remainingLimitTransferTV" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@id/dailyMonthlyButtonLL" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/progressBodyLL" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/dailyButton" android:background="@color/uikit_ec_color_card_bg" android:layout_width="0.0dip" android:layout_height="@dimen/_30sdp" android:text="@string/daily_label" android:layout_weight="1.0" />
+        <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/monthlyButton" android:background="@color/uikit_ec_color_card_bg" android:layout_width="0.0dip" android:layout_height="@dimen/_30sdp" android:text="@string/monthly_label" android:layout_weight="1.0" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/noteMsgTV" android:visibility="gone" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_8sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/dailyMonthlyButtonLL" style="@style/match_parent_wrap_content" />
+</androidx.constraintlayout.widget.ConstraintLayout>

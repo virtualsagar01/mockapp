@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView style="@style/Widget.Uikit.ScrollView.Surface.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:padding="@dimen/_18sdp" style="@style/match_parent">
+        <LinearLayout android:id="@id/container" app:layout_constraintBottom_toTopOf="@id/resendTokenLayout" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="spread_inside" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@id/progress_bar" android:visibility="gone" android:layout_marginTop="@dimen/uikit_margin_small" android:layout_marginBottom="@dimen/uikit_margin_small" android:layout_marginVertical="@dimen/uikit_margin_small" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent_wrap_content" />
+            <RelativeLayout style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/cancelButton" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView2" android:layout_width="@dimen/_130sdp" android:layout_height="wrap_content" android:adjustViewBounds="true" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/cancelButton" app:srcCompat="@drawable/uikit_brand_logo_ic_full_colored" />
+            </RelativeLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/headerTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_30sdp" android:text="@string/verification_label" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/imageView2" style="@style/TextAppearance.Uikit.Headline3.Medium" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/infoTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/token_valdation_message_text" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/headerTV" style="@style/TextAppearance.Uikit.Headline6" />
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_marginTop="@dimen/_40sdp" style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/codeLabel" android:text="@string/enter_code_label" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_warning" android:id="@id/otpExpiryCounterTv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/otp_expires_in" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="1.0" app:layout_constraintStart_toEndOf="@id/codeLabel" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body.Italic" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/firstET" android:layout_marginStart="0.0dip" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/secondET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/thirdET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/forthET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/fifthET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/sixthET" android:layout_marginEnd="0.0dip" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/errorMessageTV" android:layout_marginTop="@dimen/_minus12sdp" android:text="@string/required_label" style="@style/Widget.Uikit.CustomComponent.ErrorMessage" />
+            <com.google.android.material.button.MaterialButton android:id="@id/proceedButton" android:layout_marginTop="@dimen/_40sdp" android:text="@string/verify_submit_label" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/resendTokenLayout" android:visibility="invisible" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/container" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/otp_not_received_label" style="@style/TextAppearance.Uikit.Label" />
+            <com.google.android.material.button.MaterialButton android:layout_gravity="center_vertical" android:id="@id/resendToken" android:text="@string/resend_button_label" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/barrier1" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

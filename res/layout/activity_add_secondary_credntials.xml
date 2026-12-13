@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <com.google.android.material.card.MaterialCardView android:id="@id/addMobileNumberInLoginLinearlayout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:gravity="center" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/mobile_number_add_text" style="@style/match_parent_wrap_content" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/infoText" android:text="@string/add_mobile_text" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/esewaId" app:catv_drawableRightCompat="@null" app:catv_floatingLabelText="@string/esewa_id" app:catv_hint="@string/mobile_or_email_hint" style="@style/Widget.Uikit.CustomAutoCompleteTextView.EsewaIdPicker" />
+            <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

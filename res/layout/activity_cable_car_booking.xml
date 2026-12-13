@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.google.android.material.tabs.TabLayout android:id="@id/tab" android:background="@drawable/background_grey_round_corner" android:layout_marginBottom="@dimen/_8sdp" android:backgroundTint="@color/uikit_ec_color_secondary_bg_light" app:tabIndicatorHeight="@dimen/_42sdp" app:tabRippleColor="@color/uikit_color_transparent" style="@style/Widget.Uikit.Tab.Curve" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/validityLayout" android:layout_marginBottom="@dimen/_8sdp" android:backgroundTint="@color/uikit_ec_color_info_bg_light" style="@style/Widget.Uikit.CardView.Outlined">
+            <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/validityInfo" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/ticketTermsRV" android:layout_marginTop="@dimen/_4sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/validityInfo" style="@style/match_parent_wrap_content" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout android:id="@id/parentLl" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.checkbox.CustomCheckbox android:gravity="center" android:id="@id/isContactPersonCB" android:visibility="visible" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/i_am_the_contact_person_label" style="@style/Widget.Uikit.CheckBox" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/fullNameET" android:hint="@string/full_name_hint" android:maxLength="30" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/mobileET" android:hint="@string/mobile_number_label_text" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/emailET" style="@style/Widget.Uikit.MaterialEditText.Email" />
+            <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/passengerTV" android:focusableInTouchMode="false" android:hint="@string/select_travellers_label" app:mat_floatingLabelText="@string/travellers_label" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTv" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_amount_npr_label" app:lv_value_style="bold" app:lv_value_text_color="@color/uikit_ec_color_text_dark" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/spinnerWishlist" android:visibility="gone" app:ms_floatingLabelText="@string/label_wishlist" style="@style/Widget.Uikit.MaterialSpinner" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRv" style="@style/match_parent_wrap_content" />
+            <View android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/layout_default_padding" android:layout_marginVertical="@dimen/layout_default_padding" style="@style/Widget.Uikit.View.Divider.Dotted.Horizontal" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPremiumAmtTv" android:paddingLeft="@dimen/layout_default_padding" android:paddingTop="@dimen/layout_default_half_padding" android:paddingRight="@dimen/layout_default_padding" android:paddingBottom="@dimen/layout_default_half_padding" android:visibility="gone" android:paddingHorizontal="@dimen/layout_default_padding" android:paddingVertical="@dimen/layout_default_half_padding" app:lv_background_drawable="@drawable/uikit_vd_rectangle_shape_medium_with_balance_bg_light_grey_tint" app:lv_label="@string/label_total_premium" app:lv_value="@string/amount_default_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

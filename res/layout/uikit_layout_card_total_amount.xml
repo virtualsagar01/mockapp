@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/uikit_vd_rectangle_shape_medium" android:padding="@dimen/_16sdp" android:backgroundTint="@color/uikit_ec_color_balance_bg_light_grey" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/labelTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.SubCaption" />
+    <LinearLayout android:gravity="center" android:id="@id/totalAmountLayout" android:layout_marginTop="@dimen/_2sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/labelTextView" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:id="@id/nprTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/uikit_npr_text" android:layout_marginEnd="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Headline4.SemiBold" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:id="@id/totalAmountTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Headline2.SemiBold" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

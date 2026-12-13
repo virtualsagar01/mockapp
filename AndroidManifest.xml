@@ -1,0 +1,950 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="com.f1soft.esewa" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:maxSdkVersion="28" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.location" android:required="true"/>
+    <uses-feature android:name="android.software.webview" android:required="true"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+            <data android:mimeType="image/jpeg"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+            <data android:mimeType="image/png"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:host="com.android.contacts" android:mimeType="vnd.android.cursor.item/*" android:scheme="content"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data android:host="*" android:scheme="smsto"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data android:host="*" android:scheme="mailto"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <package android:name="com.android.vending"/>
+        <provider android:authorities="com.facebook.katana.provider.PlatformProvider"/>
+        <provider android:authorities="com.facebook.orca.provider.PlatformProvider"/>
+        <intent>
+            <action android:name="com.f1soft.esewa.intent.action.FONEPOINTS_SDK_LOADER"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.CREATE_DOCUMENT"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="androidx.camera.extensions.action.VENDOR_ACTION"/>
+        </intent>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.google.android.apps.maps"/>
+    </queries>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-feature android:name="android.hardware.nfc.hce" android:required="false"/>
+    <uses-feature android:name="android.hardware.nfc" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.any" android:required="false"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS"/>
+    <permission android:name="com.f1soft.esewa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.f1soft.esewa.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="android.permission.REORDER_TASKS"/>
+    <application android:allowBackup="false" android:allowNativeHeapPointerTagging="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:hardwareAccelerated="true" android:icon="@mipmap/esewa_ic_launcher" android:label="eSewa" android:largeHeap="true" android:name="com.f1soft.esewa.resource.volley.AppController" android:supportsRtl="true" android:theme="@style/Theme.Uikit" android:usesCleartextTraffic="true">
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cable_car" android:name="com.f1soft.esewa.refactor.mi.cablecar_new.ui.booking.CableCarBookingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cable_car_confirm" android:name="com.f1soft.esewa.refactor.mi.cablecar_new.ui.confirmation.CableCarConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cable_car_statement" android:name="com.f1soft.esewa.refactor.mi.cablecar_new.ui.statement.CableCarStatementActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="true" android:name="com.f1soft.esewa.activity.splash.ui.SplashScreenActivity" android:screenOrientation="portrait" android:theme="@style/Theme.App.SplashScreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="esewa.com.np" android:pathPrefix="/a" android:scheme="https"/>
+                <data android:host="links.esewa.com.np" android:pathPrefix="/d/" android:scheme="https"/>
+                <data android:host="links.esewa.com.np" android:pathPrefix="/pay/" android:scheme="https"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="d" android:scheme="esewa"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/pc_loading_screen" android:name="com.f1soft.esewa.refactor.mf.paycircle.loader.PayCircleLoaderActivity" android:theme="@style/Theme.Uikit.Transparent"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/calendar_loading_screen" android:name="com.f1soft.esewa.refactor.mf.calendarevent.ui.activity.CeDashboardActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/calendar_schedule_page" android:name="com.f1soft.esewa.refactor.mf.calendarevent.ui.activity.CeScheduleActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/calendar_search_page" android:name="com.f1soft.esewa.refactor.mf.calendarevent.ui.activity.CeSearchActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/microlife_inquiry" android:name="com.f1soft.esewa.refactor.mi.insurance.microlife.ui.MicroLifeInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_care_home" android:name="com.f1soft.esewa.refactor.mi.insurance.esewahealthcare.commons.ui.EsewaHealthCareHomeActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/customer_detail_screen" android:name="com.f1soft.esewa.refactor.mi.gov.patake.ui.customerdetails.CustomerDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/patake_route_details" android:name="com.f1soft.esewa.refactor.mi.gov.patake.ui.routedetail.PatakeRouteDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/patake_vehicle_information" android:name="com.f1soft.esewa.refactor.mi.gov.patake.ui.inquiry.PatakeVehicleInformationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/customer_detail_review_screen" android:name="com.f1soft.esewa.refactor.mi.gov.patake.ui.customerdetails.CustomerDetailReviewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/meroshare_demat_screen" android:name="com.f1soft.esewa.paymentforms.merosharedemat.ui.inquiry.MeroShareDematRenewInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/meroshare_demat_screen_details" android:name="com.f1soft.esewa.paymentforms.merosharedemat.ui.secondstep.MeroShareDematRenewSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/kukl_inquiry" android:name="com.f1soft.esewa.paymentforms.khanepani.kukl.inquiry.KUKLInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/kukl_detail" android:name="com.f1soft.esewa.paymentforms.khanepani.kukl.secondstep.KUKLSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/skycom_tv_inquiry" android:name="com.f1soft.esewa.refactor.mi.tv.skycomTv.ui.SkycomTvInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/skycom_tv_detail" android:name="com.f1soft.esewa.refactor.mi.tv.skycomTv.ui.SkycomTvSecondPageActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nea_inquiry" android:name="com.f1soft.esewa.refactor.mi.nea_new.enquiry.ui.NeaEnquiryActivityNew" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nea_detail" android:name="com.f1soft.esewa.refactor.mi.nea_new.secondStep.ui.NeaSecondStepActivityNew" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/net_tv_world_cup_second_step" android:name="com.f1soft.esewa.paymentforms.tv.nettv.ui.NetTvWorldCupSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/jyoti_life_loan" android:name="com.f1soft.esewa.paymentforms.loan.jyotilife.JyotiLifeLoanRepaymentSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/palsnet_inquiry" android:name="com.f1soft.esewa.paymentforms.isp.palsnet.inquiry.PalsNetInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/palsnet_detail" android:name="com.f1soft.esewa.paymentforms.isp.palsnet.secondstep.PalsNetSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/tms_inquiry" android:name="com.f1soft.esewa.paymentforms.tms.inquiry.ui.TmsInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/tms_bill_otp" android:name="com.f1soft.esewa.paymentforms.tms.billpayment.ui.TmsBillOtpActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/tms_bill_detail" android:name="com.f1soft.esewa.paymentforms.tms.billpayment.ui.TmsBillThirdStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/tms_load_detail_screen" android:name="com.f1soft.esewa.paymentforms.tms.loadcollateral.ui.TmsLoadSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/my_profile" android:name="com.f1soft.esewa.refactor.mf.profile.ui.MyProfileActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/my_profile" android:name="com.f1soft.esewa.user.gprs.activity.AddSecondaryCredentialsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.DirectPaymentEnquiry" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/statement" android:name="com.f1soft.esewa.refactor.mf.individualstatement.ui.IndividualStatementActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/send_money_screen" android:name="com.f1soft.esewa.user.activity.SendMoneyActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/send_money_screen" android:name="com.f1soft.esewa.mf.p2p.fundtransfer.ui.activity.FundTransferActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/secured_fund_transfer_history" android:name="com.f1soft.esewa.mf.p2p.securedfundtransferhistory.ui.activity.SecuredFundTransferHistoryActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.user.gprs.activity.dynamicwebview.DynamicWebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/confirmation_screen" android:name="com.f1soft.esewa.confirmation.ui.ConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/add_notification_id" android:name="com.f1soft.esewa.user.gprs.activity.AddNotificationIDsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/statement" android:name="com.f1soft.esewa.user.gprs.activity.statement.ui.StatementActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/recharge_card_screen" android:name="com.f1soft.esewa.user.activity.RechargeCardsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/view_all_screen" android:name="com.f1soft.esewa.user.gprs.activity.ViewAllActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sim_tv_screen" android:name="com.f1soft.esewa.user.sms.activity.payment.SimTvPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/dish_home_screen" android:name="com.f1soft.esewa.user.sms.activity.payment.DishHomePaymentFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/title_school_fee_payment" android:name="com.f1soft.esewa.user.sms.activity.payment.SchoolFeePaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/title_sim_card_activation" android:name="com.f1soft.esewa.user.sms.activity.payment.SimCardRegistrationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/midase_screen" android:name="com.f1soft.esewa.user.sms.activity.payment.MidaseClassPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/gham_power_emi" android:name="com.f1soft.esewa.user.sms.activity.payment.GhamPowerEMIPaymentAcitivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/title_credit_card_payment" android:name="com.f1soft.esewa.user.activity.CreditCardPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/wu_pickup_form_screen" android:name="com.f1soft.esewa.user.activity.WUPickupFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fonepay_form_screen" android:name="com.f1soft.esewa.user.sms.activity.payment.FonepayFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/khane_pani_payment_screen" android:name="com.f1soft.esewa.user.sms.activity.payment.KhanePaniPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/offline_khane_pani_service_list_screen" android:name="com.f1soft.esewa.user.sms.activity.payment.OfflineKhanePaniServiceListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/partner_bank_list_screen" android:name="com.f1soft.esewa.activity.help.PartnerBankListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nepal_general_marketing_emi_payment_screen" android:name="com.f1soft.esewa.user.sms.activity.payment.NepalGeneralMarketingEMIPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/united_finance_emi_payment_screen" android:name="com.f1soft.esewa.user.sms.activity.payment.UnitedFinanceEMIPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/offline_product_list_screen" android:name="com.f1soft.esewa.user.sms.activity.payment.OfflineProductListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/isp_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.ISPPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/subisu_payment_screen" android:name="com.f1soft.esewa.user.sms.activity.payment.SubisuPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/security_tips_screen" android:name="com.f1soft.esewa.activity.help.SecurityTips" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_registration_screen" android:name="com.f1soft.esewa.activity.help.EsewaRegistration" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nea_enquiry_screen" android:name="com.f1soft.esewa.refactor.mi.nea.enquiry.ui.NeaEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nea_second_step_screen" android:name="com.f1soft.esewa.refactor.mi.nea.secondstep.ui.NeaSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/old_direct_topup_screen" android:name="com.f1soft.esewa.user.activity.topup.ui.OldDirectTopupActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/direct_payment_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.directpayment.confirmation.DirectPaymentConfirmation" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/montessori_fee_payment_screen" android:name="com.f1soft.esewa.user.sms.activity.payment.MontessoriFeePaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/registration_screen" android:name="com.f1soft.esewa.mf.registration.RegistrationActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/password_screen" android:name="com.f1soft.esewa.activity.PasswordActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/token_registration_screen" android:name="com.f1soft.esewa.activity.token.ui.registration.TokenRegistrationActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/forgot_mpin_screen" android:name="com.f1soft.esewa.activity.forgotmpin.ui.ForgotMpinActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/otp_sms_message_screen" android:name="com.f1soft.esewa.refactor.commons.otpsms.ui.OtpSmsMessageActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/token_reset_mpin_screen" android:name="com.f1soft.esewa.activity.token.ui.resetmpin.TokenResetMpinActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/token_reset_mpin_new_screen" android:name="com.f1soft.esewa.activity.token.ui.resetmpinnew.TokenResetMpinNewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="Home Screen Page" android:launchMode="singleTask" android:name="com.f1soft.esewa.refactor.commons.landingpage.view.HomeScreenActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="Login Page" android:name="com.f1soft.esewa.refactor.commons.login.ui.BiometricLoginActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.refactor.commons.servicelandingpage.ui.ServiceLandingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/my_menu_screen" android:launchMode="singleTop" android:name="com.f1soft.esewa.refactor.mf.menu.ui.MyMenuActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/mpin_screen" android:name="com.f1soft.esewa.activity.mpin.ui.MpinActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/balance_zero_screen" android:name="com.f1soft.esewa.activity.BalanceZeroActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/onboarding_screen" android:launchMode="singleInstance" android:name="com.f1soft.esewa.activity.onboarding.OnboardingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/token_device_screen" android:name="com.f1soft.esewa.activity.token.ui.device.TokenDeviceActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/token_device_new_screen" android:name="com.f1soft.esewa.activity.token.ui.devicenew.TokenDeviceNewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/token_secondary_credential_screen" android:name="com.f1soft.esewa.activity.token.ui.secondarycredential.TokenSecondaryCredentialActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/commission_report_screen" android:name="com.f1soft.esewa.organization.activity.CommissionReportActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/additional_document_screen" android:name="com.f1soft.esewa.organization.activity.AdditionalDocumentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/customer_screen" android:name="com.f1soft.esewa.organization.zone.activity.customer.CustomerActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/customer_verification_screen" android:name="com.f1soft.esewa.organization.zone.activity.customer.CustomerVerificationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/customer_kyc_confirmation_screen" android:name="com.f1soft.esewa.organization.zone.activity.customer.CustomerKycConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/register_customer_screen" android:name="com.f1soft.esewa.organization.zone.customer.register.ui.RegisterCustomerActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/business_information_screen" android:name="com.f1soft.esewa.organization.zone.activity.point.BusinessInformationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/contract_document_screen" android:name="com.f1soft.esewa.organization.zone.activity.point.ContractDocumentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ownership_information_screen" android:name="com.f1soft.esewa.organization.zone.activity.point.OwnershipInformationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/points_screen" android:name="com.f1soft.esewa.organization.zone.activity.PointsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sim_screen" android:name="com.f1soft.esewa.organization.zone.activity.sim.SimActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/dispatch_to_point_screen" android:name="com.f1soft.esewa.organization.zone.activity.sim.DispatchToPointActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sim_list_screen" android:name="com.f1soft.esewa.organization.point.SimListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/service_transaction_report_screen" android:name="com.f1soft.esewa.organization.zone.activity.report.ServiceTransactionReportActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/business_information_screen" android:name="com.f1soft.esewa.organization.zone.activity.BusinessInformationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sim_activation_screen" android:name="com.f1soft.esewa.organization.point.SimActivationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/token_verification_customer_zone_screen" android:name="com.f1soft.esewa.organization.zone.customer.tokenverification.ui.TokenVerificationCustomerZoneActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ownership_information_screen" android:name="com.f1soft.esewa.organization.zone.activity.OwnershipInformationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/point_information_screen" android:name="com.f1soft.esewa.organization.zone.activity.PointInformationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/token_notification_screen" android:name="com.f1soft.esewa.activity.token.ui.notification.TokenNotificationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/online_search_screen" android:name="com.f1soft.esewa.refactor.mf.search.onlinesearch.ui.OnlineSearchActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/premier_insurance_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.PremierInsurancePaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/prudential_insurance_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.PrudentialInsurancePaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/siddhartha_insurance_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.SiddharthaInsurancePaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/hcc_segregate_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.HCCSegregatePaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/loop_network_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.LoopNetworkPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/college_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.CollegePaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ica_college_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.ICACollegePaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nccs_paknajol_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.NCCSPaknajolPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/st_xaviers_college_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.StXaviersCollegePaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/st_lawrence_college_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.StLawrenceCollegePaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sch_ems_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.SchEMSPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/search_for_drop_down_screen" android:name="com.f1soft.esewa.user.gprs.activity.SearchForDropDownActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/generic_search_for_drop_down_screen" android:name="com.f1soft.esewa.mf.search.ui.GenericSearchForDropDownActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/generic_filter_screen" android:name="com.f1soft.esewa.mf.filter.ui.GenericFilterActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/help_screen" android:name="com.f1soft.esewa.activity.help.HelpActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/load_esewa_screen" android:name="com.f1soft.esewa.activity.help.LoadEsewaActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/kyc_info_screen" android:name="com.f1soft.esewa.activity.help.KYCInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_load_faq_screen" android:name="com.f1soft.esewa.activity.help.EsewaLoadFAQActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/payment_help_screen" android:name="com.f1soft.esewa.activity.help.PaymentHelpActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cash_points_screen" android:name="com.f1soft.esewa.map.cashpoint.CashPointsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cash_points_faq_screen" android:name="com.f1soft.esewa.activity.help.CashPointsFAQActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/login_faq_screen" android:name="com.f1soft.esewa.activity.help.LoginFAQActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/payment_help_content_screen" android:name="com.f1soft.esewa.activity.help.PaymentHelpContentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/airlines_help_screen" android:name="com.f1soft.esewa.activity.help.AirlinesHelpActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/movie_ticket_help_screen" android:name="com.f1soft.esewa.activity.help.MovieTicketHelpActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fees_payment_help_screen" android:name="com.f1soft.esewa.activity.help.FeesPaymentHelpActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ecommerce_help_screen" android:name="com.f1soft.esewa.activity.help.EcommerceHelpActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/my_payment_screen" android:name="com.f1soft.esewa.mf.savepayment.mypayment.ui.MyPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/scheduling_permission_screen" android:name="com.f1soft.esewa.mf.savepayment.permission.ui.SchedulingPermissionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/save_payment_services_screen" android:name="com.f1soft.esewa.mf.savepayment.savepaymentservices.ui.SavePaymentServicesActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/khanepani_second_step_screen" android:name="com.f1soft.esewa.refactor.mi.khanepani.communitykhanepani.secondstep.ui.KhanepaniSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/khanepani_payment_enquiry_screen" android:name="com.f1soft.esewa.refactor.mi.khanepani.communitykhanepani.enquiry.ui.KhanepaniPaymentEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/qr_code_scanner_screen" android:name="com.f1soft.esewa.refactor.commons.qr.decode.ui.QRCodeScannerActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/liveness_validation_screen" android:name="com.f1soft.esewa.refactor.commons.liveness.ui.LivenessValidationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/scan_and_pay_screen" android:name="com.f1soft.esewa.user.gprs.activity.ScanAndPayActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/education_screen" android:name="com.f1soft.esewa.user.gprs.activity.EducationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/product_grid_screen" android:name="com.f1soft.esewa.refactor.commons.productlistv1.ui.ProductGridActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/my_devices_and_credentials_screen" android:name="com.f1soft.esewa.activity.MyDevicesAndCredentialsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/my_settings_screen" android:name="com.f1soft.esewa.activity.settings.ui.MySettingsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/midas_e_class_activation_screen" android:name="com.f1soft.esewa.user.gprs.activity.MidasEClassActivationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/clear_tv_payment_screen" android:name="com.f1soft.esewa.paymentforms.tv.cleartv.ui.ClearTvPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sky_payment_enquiry_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.SkyPaymentEnquiry" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/web_surfer_payment_enquiry_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.WebSurferPaymentEnquiry" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sky_second_step_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.SkySecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/web_surfer_second_step_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.WebSurferSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/darshan_tech_insurance_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.insurance.darshantechinsurance.ui.confirmation.DarshanTechInsuranceConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/darshan_tech_insurance_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.insurance.darshantechinsurance.ui.inquiry.DarshanTechInsuranceInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/darshantech_insurance_buy_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.insurance.darshantechinsurancebuy.ui.inquiry.DarshantechInsuranceBuyInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/darshantech_insurance_buy_second_step_screen" android:name="com.f1soft.esewa.paymentforms.insurance.darshantechinsurancebuy.ui.detail.DarshantechInsuranceBuySecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/darshan_tech_loan_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.loan.darshantechloan.ui.confirmation.DarshanTechLoanConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/darshantech_insurance_disclaimer_screen" android:name="com.f1soft.esewa.paymentforms.insurance.darshantechinsurancebuy.ui.disclaimer.DarshantechInsuranceDisclaimerActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/darshan_tech_loan_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.loan.darshantechloan.ui.inquiry.DarshanTechLoanInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/classic_tech_second_step_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.ClassicTechSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/airlines_reschedule_screen" android:name="com.f1soft.esewa.user.gprs.activity.airlines.AirlinesRescheduleActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/snow_land_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.SnowLandPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/online_pg_nepal_screen" android:name="com.f1soft.esewa.user.gprs.activity.OnlinePGNepalActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/iflix_payment_screen" android:name="com.f1soft.esewa.paymentforms.tv.iflix.ui.IflixPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nettv_second_step_screen" android:name="com.f1soft.esewa.user.gprs.activity.NettvSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/city_express_transaction_screen" android:name="com.f1soft.esewa.user.gprs.activity.cityexpress.CityExpressTransactionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/city_express_sender_screen" android:name="com.f1soft.esewa.user.gprs.activity.cityexpress.CityExpressSenderActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/city_express_receiver_screen" android:name="com.f1soft.esewa.user.gprs.activity.cityexpress.CityExpressReceiverActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/safal_education_confirmation_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.SafalEducationConfirmation" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/global_college_inquiry_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.GlobalCollegeInquiry" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/global_college_confirmation_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.GlobalCollegeConfirmation" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/notification_list_screen" android:name="com.f1soft.esewa.mf.notification.ui.NotificationListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/contact_sync_referral_screen" android:name="com.f1soft.esewa.activity.referral.ContactSyncReferralActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/referral_screen" android:name="com.f1soft.esewa.activity.referral.ReferralActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/individual_referral_detail_screen" android:name="com.f1soft.esewa.activity.referral.IndividualReferralDetailActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/search_referral_screen" android:name="com.f1soft.esewa.activity.referral.SearchReferralActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/accept_referral_screen" android:name="com.f1soft.esewa.activity.referral.AcceptReferralActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nt_internet_payment_screen" android:name="com.f1soft.esewa.user.gprs.activity.ntInternetPayment.ui.NtInternetPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nt_internet_confirmation_screen" android:name="com.f1soft.esewa.user.gprs.activity.ntInternetPayment.ui.NtInternetConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/tcp_second_step_screen" android:name="com.f1soft.esewa.user.gprs.activity.TcpSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/load_fund_banking_screen" android:name="com.f1soft.esewa.loadfund.activity.LoadFundBankingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/load_fund_list_screen" android:name="com.f1soft.esewa.loadfund.activity.LoadFundListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.refactor.commons.qr.esewadiaries.ui.WebViewEsewaEmployeeActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.mf.webview.ui.WebViewLoadUrlActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.mf.webview.ui.WebViewPostUrlActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.mf.webview.ui.WebViewLinkPostUrlActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.mf.webview.ui.WebViewServiceRedirectActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/load_fund_counter_deposit_screen" android:name="com.f1soft.esewa.loadfund.activity.LoadFundCounterDepositActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/my_referral_details_screen" android:name="com.f1soft.esewa.activity.referral.MyReferralDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nea_recruitment_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.nea.NeaRecruitmentConfirmation" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/jyoti_life_insurance_enquiry_screen" android:name="com.f1soft.esewa.paymentforms.insurance.jyotilifeinsurance.ui.JyotiLifeInsuranceEnquiry" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/jyoti_life_insurance_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.insurance.jyotilifeinsurance.ui.JyotiLifeInsuranceConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/intl_card_load_screen" android:name="com.f1soft.esewa.refactor.mf.cardload.international.ui.IntlCardLoadActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/card_load_statement_screen" android:name="com.f1soft.esewa.user.gprs.activity.CardLoadStatementActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nic_asia_remit_pickup_enquiry_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.NicAsiaRemitPickupEnquiry" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nic_asia_pickup_confirmation_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.NICAsiaPickupConfirmation" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ezone_enquiry_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.EzoneEnquiry" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ezone_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.ezone.EzoneConfirmation" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/loksewa_second_step_screen" android:name="com.f1soft.esewa.paymentforms.loksewa.LoksewaSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/property_on_ad_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.propertyonad.PropertyOnAdConfirmation" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/dashboard_customize_screen" android:name="com.f1soft.esewa.activity.DashboardCustomizeActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/offline_mode_info_screen" android:name="com.f1soft.esewa.activity.OfflineModeInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/about_us_screen" android:name="com.f1soft.esewa.activity.AboutUsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/lakshya_second_step_screen" android:name="com.f1soft.esewa.paymentforms.lakshya.LakshyaSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/device_registration_screen" android:name="com.f1soft.esewa.activity.deviceregistration.DeviceRegistrationActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/location_permission_screen" android:name="com.f1soft.esewa.mf.location.ui.LocationPermissionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/hgi_renewal_enquiry_screen" android:name="com.f1soft.esewa.paymentforms.hgi.renewal.HgiRenewalEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/hgi_renewal_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.hgi.renewal.confirmation.HgiRenewalConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/world_link_new_second_step_screen" android:name="com.f1soft.esewa.paymentforms.isp.worldlink.ui.WorldLinkNewSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/worldlink_second_step_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.WorldlinkSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/dofe_enquiry_screen" android:name="com.f1soft.esewa.paymentforms.dofe.dofe.dofeenquiry.ui.DOFEEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/dofe_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.dofe.dofe.dofeconfirmation.ui.DOFEConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ticket_list_screen" android:name="com.f1soft.esewa.sag.ui.TicketListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/comedy_champion_screen" android:name="com.f1soft.esewa.comedychampion.activity.ComedyChampionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/comedy_champion_contestant_detail_screen" android:name="com.f1soft.esewa.comedychampion.activity.ComedyChampionContestantDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/hgi_screen" android:name="com.f1soft.esewa.paymentforms.hgi.insurance.ui.HGIActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/hgi_micro_insurance_screen" android:name="com.f1soft.esewa.paymentforms.hgi.microinsurance.ui.enquiry.HGIMicroInsuranceActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/hgi_micro_insurance_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.hgi.microinsurance.ui.confirmation.HGIMicroInsuranceConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nepal_idol_screen" android:name="com.f1soft.esewa.nepalidol.activity.NepalIdolActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ni_voucher_code_screen" android:name="com.f1soft.esewa.paymentforms.nepalidolvoucher.ui.NIVoucherCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/search_flight_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.booking.ui.searchflight.SearchFlightActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/available_flight_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.booking.ui.availableflight.AvailableFlightActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/passenger_details_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.booking.ui.passengerdetails.PassengerDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/confirmation_airlines_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.booking.ui.confirmation.ConfirmationAirlinesActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/search_sector_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.booking.ui.search.SearchSectorActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/airlines_statement_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.booking.ui.statement.AirlinesStatementActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/manage_booking_base_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.myflights.ui.base.ManageBookingBaseActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/initiate_reschedule_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.myflights.ui.initiatereschedule.InitiateRescheduleActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/reschedule_flight_list_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.myflights.ui.reschedulelist.RescheduleFlightListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/confirm_reschedule_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.myflights.ui.confirmreschedule.ConfirmRescheduleActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/flight_statement_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.myflights.ui.statement.FlightStatementActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/flight_ticket_summary_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.myflights.ui.ticketsummary.FlightTicketSummaryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/flight_status_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.flightstatus.ui.FlightStatusActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/my_flight_list_screen" android:name="com.f1soft.esewa.paymentforms.domesticairlines.myflights.ui.myflightlist.MyFlightListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/central_zoo_inquiry_screen" android:name="com.f1soft.esewa.refactor.mi.centralZoo.view.CentralZooInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sukraraj_hospital_enquiry_screen" android:name="com.f1soft.esewa.refactor.mi.sukrarajHospital.view.SukrarajHospitalEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sukraraj_hospital_second_step_screen" android:name="com.f1soft.esewa.refactor.mi.sukrarajHospital.view.SukrarajHospitalSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/business_qr_info_screen" android:name="com.f1soft.esewa.mf.businessqr.ui.businessQrInfo.BusinessQRInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/merchant_info_screen" android:name="com.f1soft.esewa.mf.businessqr.ui.merchantInfo.MerchantInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/contact_info_screen" android:name="com.f1soft.esewa.mf.businessqr.ui.contactInfo.ContactInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/business_person_info_screen" android:name="com.f1soft.esewa.mf.businessqr.ui.businessPersonInfo.BusinessPersonInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/document_detail_screen" android:name="com.f1soft.esewa.mf.businessqr.ui.documentInfo.DocumentDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/max_tv_second_step_screen" android:name="com.f1soft.esewa.paymentforms.tv.maxtv.ui.MaxTvSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/dish_home_payment_screen" android:name="com.f1soft.esewa.paymentforms.tv.dishhome.ui.DishHomePaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/dish_home_ppv_screen" android:name="com.f1soft.esewa.paymentforms.tv.dishhome.ppv.ui.DishHomePpvActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/mero_tv_payment_screen" android:name="com.f1soft.esewa.paymentforms.tv.merotv.ui.MeroTVPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/vianet_second_step_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.VianetSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/arrownet_second_step_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.ArrownetSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/techminds_second_step_screen" android:name="com.f1soft.esewa.user.gprs.activity.inbuiltpayments.TechmindsSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sim_tv_second_step_screen" android:name="com.f1soft.esewa.paymentforms.tv.simtv.ui.SimTVSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/bank_account_screen" android:name="com.f1soft.esewa.mf.accountlink.ui.bankaccount.BankAccountActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/bank_list_screen" android:name="com.f1soft.esewa.mf.accountlink.ui.banklist.BankListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/bank_account_form_link_screen" android:name="com.f1soft.esewa.mf.accountlink.ui.form.BankAccountFormLinkActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/otp_verification_screen" android:name="com.f1soft.esewa.mf.accountlink.ui.otp.OtpVerificationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/load_fund_otp_verification_screen" android:name="com.f1soft.esewa.mf.loadmoney.ui.otp.LoadFundOtpVerificationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/common_inquiry_mi_screen" android:name="com.f1soft.esewa.paymentforms.insurance.commoninquiry.ui.CommonInquiryMI" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ime_insurance_loan_inquiry_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.ime.ui.ImeInsuranceLoanInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ime_insurance_loan_second_step_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.ime.ui.ImeInsuranceLoanSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sanima_life_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.insurance.sanimalifeinsurance.ui.SanimaLifeConfirmation" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_receive_user_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.remittance.user.receive.inquiry.ui.RemitReceiveUserInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_agents_screen" android:name="com.f1soft.esewa.map.agentmap.RemitAgentsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_receive_user_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.remittance.user.receive.confirmation.ui.RemitReceiveUserConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_service_list_screen" android:name="com.f1soft.esewa.paymentforms.remittance.list.ui.RemitServiceListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_report_detail_screen" android:name="com.f1soft.esewa.paymentforms.remittance.agent.report.ui.RemitReportDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_beneficiary_document_screen" android:name="com.f1soft.esewa.paymentforms.remittance.agent.document.ui.RemitBeneficiaryDocumentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cogent_health_screen" android:name="com.f1soft.esewa.paymentforms.cogent.ui.cogenthealth.CogentHealthActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cogent_service_screen" android:name="com.f1soft.esewa.paymentforms.cogent.ui.services.CogentServiceActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cogent_doctor_screen" android:name="com.f1soft.esewa.paymentforms.cogent.ui.doctors.CogentDoctorActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cogent_department_screen" android:name="com.f1soft.esewa.paymentforms.cogent.ui.department.CogentDepartmentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cogent_patient_detail_screen" android:name="com.f1soft.esewa.paymentforms.cogent.ui.patient.CogentPatientDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cogent_other_patient_screen" android:name="com.f1soft.esewa.paymentforms.cogent.ui.otherpatient.CogentOtherPatientActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cogent_new_patient_form_screen" android:name="com.f1soft.esewa.paymentforms.cogent.ui.newpatient.CogentNewPatientFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/prabhu_tv_second_step_screen" android:name="com.f1soft.esewa.paymentforms.tv.prabhutv.ui.PrabhuTvSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ottish_second_step_screen" android:name="com.f1soft.esewa.paymentforms.education.ottish.ui.OttishSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_send_user_transaction_screen" android:name="com.f1soft.esewa.paymentforms.remittance.user.send.transaction.ui.RemitSendUserTransactionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_send_user_sender_screen" android:name="com.f1soft.esewa.paymentforms.remittance.user.send.sender.ui.RemitSendUserSenderActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_send_user_receiver_screen" android:name="com.f1soft.esewa.paymentforms.remittance.user.send.receiver.ui.RemitSendUserReceiverActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/hgi_covid_insurance_screen" android:name="com.f1soft.esewa.paymentforms.hgi.covid19.ui.insuranceform.HgiCovidInsuranceActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/hgi_covid_insurance_form_screen" android:name="com.f1soft.esewa.paymentforms.hgi.covid19.ui.familydetail.HgiCovidInsuranceFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/data_pack_screen" android:name="com.f1soft.esewa.paymentforms.datapack.ui.list.DataPackActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/data_pack_form_screen" android:name="com.f1soft.esewa.paymentforms.datapack.ui.form.DataPackFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/local_gov_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.localgov.inquiry.ui.LocalGovInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/shangrila_second_step_screen" android:name="com.f1soft.esewa.paymentforms.localgov.shangrila.ui.ShangrilaSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/offers_screen" android:name="com.f1soft.esewa.mf.offers.ui.OffersActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sahakari_withdraw_screen" android:name="com.f1soft.esewa.mf.sahakariwithdraw.ui.SahakariWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/prime_life_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.insurance.primelifeinsurance.ui.PrimeLifeConfirmation" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/txn_velocity_screen" android:name="com.f1soft.esewa.mf.transactionvelocity.ui.TxnVelocityActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/theme_change_screen" android:name="com.f1soft.esewa.mf.theme.ui.ThemeChangeActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/chhimek_laghubitta_second_step_screen" android:name="com.f1soft.esewa.paymentforms.laghubitta.chhimek.ui.ChhimekLaghubittaSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/tootle_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.ridesharing.tootle.ui.inquiry.TootleInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/tootle_second_step_screen" android:name="com.f1soft.esewa.paymentforms.ridesharing.tootle.ui.secondstep.TootleSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/watermark_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.watermark.ui.inquiry.WatermarkInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/watermark_second_step_screen" android:name="com.f1soft.esewa.paymentforms.watermark.ui.secondstep.WatermarkSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/common_isp_input_amount_screen" android:name="com.f1soft.esewa.paymentforms.isp.commonispvariation.ui.CommonIspInputAmountActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/common_isp_second_step_screen" android:name="com.f1soft.esewa.paymentforms.isp.commonisp.ui.CommonIspSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nmc_token_screen" android:name="com.f1soft.esewa.paymentforms.nmctoken.ui.NMCTokenActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/dofe_new_enquiry_screen" android:name="com.f1soft.esewa.paymentforms.dofe.dofenew.ui.inquiry.DOFENewEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/dofe_new_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.dofe.dofenew.ui.confirmation.DOFENewConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/dofe_new_new_enquiry_screen" android:name="com.f1soft.esewa.paymentforms.dofe.dofenewnew.ui.inquiry.DOFENewNewEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/dofe_new_new_second_step_screen" android:name="com.f1soft.esewa.paymentforms.dofe.dofenewnew.ui.secondstep.DOFENewNewSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ultra_net_second_step_screen" android:name="com.f1soft.esewa.paymentforms.isp.ultranet.ui.UltraNetSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/broad_band_nepal_second_screen" android:name="com.f1soft.esewa.paymentforms.isp.bbn.BroadBandNepalSecondActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/systematic_schooling_enquiry_screen" android:name="com.f1soft.esewa.paymentforms.education.systemticschooling.ui.enquiry.SystematicSchoolingEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/systematic_schooling_second_step_screen" android:name="com.f1soft.esewa.paymentforms.education.systemticschooling.ui.secondstep.SystematicSchoolingSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/award_voting_screen" android:name="com.f1soft.esewa.paymentforms.voting.ui.award.AwardVotingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/award_voting_contestant_screen" android:name="com.f1soft.esewa.paymentforms.voting.ui.nominee.AwardVotingContestantActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/award_voting_detail_screen" android:name="com.f1soft.esewa.paymentforms.voting.ui.detail.AwardVotingDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/generic_enquiry_screen" android:name="com.f1soft.esewa.refactor.mi.genericinquiry.ui.GenericEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ssf_remit_second_step_screen" android:name="com.f1soft.esewa.refactor.mi.governmentpayment.ssfremit.ui.secondStep.SsfRemitSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ssf_remit_inquiry_screen" android:name="com.f1soft.esewa.refactor.mi.governmentpayment.ssfremit.ui.inquiry.SsfRemitInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/ssf_remit_review_screen" android:name="com.f1soft.esewa.refactor.mi.governmentpayment.ssfremit.ui.review.SsfRemitReviewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nmb_credit_card_inquiry_screen" android:name="com.f1soft.esewa.refactor.mi.creditcard.nmbcreditcard.ui.inquiry.NmbCreditCardInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nmb_credit_card_second_screen" android:name="com.f1soft.esewa.refactor.mi.creditcard.nmbcreditcard.ui.secondStep.NmbCreditCardSecondActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/gov_payment_enquiry_screen" android:launchMode="singleInstance" android:name="com.f1soft.esewa.paymentforms.gov.rmis.enquiry.ui.GovPaymentEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/notification_detail_screen" android:launchMode="singleInstance" android:name="com.f1soft.esewa.mf.notification.ui.NotificationDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/award_voting_screen" android:name="com.f1soft.esewa.awardvoting.activity.AwardVotingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/award_voting_contestant_detail_screen" android:name="com.f1soft.esewa.awardvoting.activity.AwardVotingContestantDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/product_list_screen" android:name="com.f1soft.esewa.refactor.commons.productlist.ui.ProductListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/tvrs_payment_enquiry_screen" android:launchMode="singleInstance" android:name="com.f1soft.esewa.paymentforms.gov.tvrs.enquiry.ui.TVRSPaymentEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/tvrs_second_step_screen" android:launchMode="singleInstance" android:name="com.f1soft.esewa.paymentforms.gov.tvrs.secondstep.ui.TVRSSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cash_in_screen" android:name="com.f1soft.esewa.mf.p2p.cashin.ui.CashInActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cash_out_screen" android:name="com.f1soft.esewa.mf.p2p.cashout.ui.CashOutActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cash_out_summery_screen" android:name="com.f1soft.esewa.mf.p2p.cashout.ui.CashOutSummeryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cash_out_complete_screen" android:name="com.f1soft.esewa.mf.p2p.cashoutcomplete.ui.CashOutCompleteActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/intl_airlines_statement_screen" android:name="com.f1soft.esewa.paymentforms.intlairlines.statement.ui.IntlAirlinesStatementActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/payment_screen" android:name="com.f1soft.esewa.paymentforms.payment.ui.PaymentActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Transparent"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/nepal_life_insurance_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.insurance.nepallifeinsurance.ui.NepalLifeInsuranceConfirmation" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_send_money_agent_screen" android:name="com.f1soft.esewa.paymentforms.remittance.agent.send.ui.RemitSendMoneyAgentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_receive_money_mtcn_screen" android:name="com.f1soft.esewa.paymentforms.remittance.agent.receive.ui.mtcn.RemitReceiveMoneyMtcnActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_receive_money_transaction_detail_screen" android:name="com.f1soft.esewa.paymentforms.remittance.agent.receive.ui.transactiondetail.RemitReceiveMoneyTransactionDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_receive_money_receiver_detail_screen" android:name="com.f1soft.esewa.paymentforms.remittance.agent.receive.ui.receiverdetail.RemitReceiveMoneyReceiverDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/remit_receive_money_confirmation_screen" android:name="com.f1soft.esewa.paymentforms.remittance.agent.receive.ui.confirmation.RemitReceiveMoneyConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/subisu_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.isp.subisu.inquiry.SubisuInquiry" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/subisu_second_step_screen" android:name="com.f1soft.esewa.paymentforms.isp.subisu.secondstep.SubisuSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cit_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.cit.ui.inquiry.CitInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/cit_second_step_screen" android:name="com.f1soft.esewa.paymentforms.cit.ui.secondstep.CitSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/vrs_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.gov.vrs.ui.inquiry.VRSInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/vrs_second_step_screen" android:name="com.f1soft.esewa.paymentforms.gov.vrs.ui.secondstep.VRSSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/vehicle_insurance_second_step_screen" android:name="com.f1soft.esewa.paymentforms.gov.vi.ui.secondstep.VehicleInsuranceSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/dynamic_form_screen" android:name="com.f1soft.esewa.dynamicform.ui.firststep.DynamicFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/second_step_screen" android:name="com.f1soft.esewa.dynamicform.ui.secondstep.SecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/kyc_main_screen" android:name="com.f1soft.esewa.mf.kyc.ui.KycMainActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/jeevan_bikash_second_step_screen" android:name="com.f1soft.esewa.paymentforms.laghubitta.jeevanbikash.JeevanBikashSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/butwal_power_com_enquiry_screen" android:name="com.f1soft.esewa.paymentforms.electricity.butwalpowercom.ui.enquiry.ButwalPowerComEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/butwal_power_com_second_step_screen" android:name="com.f1soft.esewa.paymentforms.electricity.butwalpowercom.ui.secondstep.ButwalPowerComSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/bright_it_school_enquiry_screen" android:name="com.f1soft.esewa.paymentforms.education.brightit.ui.enquiry.BrightItSchoolEnquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/bright_it_school_second_step_screen" android:name="com.f1soft.esewa.paymentforms.education.brightit.ui.secondstep.BrightItSchoolSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/gime_laghubitta_ssl_second_step_screen" android:name="com.f1soft.esewa.paymentforms.laghubitta.gime.ui.GIMELaghubittaSSLSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/linked_account_screen" android:name="com.f1soft.esewa.mf.directdebit.ui.LinkedAccountActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/complain_confirmation_screen" android:name="com.f1soft.esewa.mf.p2p.securedfundtransferhistory.ui.activity.ComplainConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fund_release_mini_statement_screen" android:name="com.f1soft.esewa.mf.p2p.securedfundtransferhistory.ui.activity.FundReleaseMiniStatementActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/merchant_payment_failure_screen" android:name="com.f1soft.esewa.mf.directdebit.ui.MerchantPaymentFailureActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/vehicle_registration_screen" android:name="com.f1soft.esewa.paymentforms.gov.vrs.ui.registration.VehicleRegistrationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/load_via_card_screen" android:name="com.f1soft.esewa.mf.cardload.ui.LoadViaCardActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/train_loader_screen" android:name="com.f1soft.esewa.paymentforms.train.ui.TrainLoaderActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/second_step_softech_screen" android:name="com.f1soft.esewa.paymentforms.localgov.softech.ui.SecondStepSoftechActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/agent_withdraw_new_screen" android:name="com.f1soft.esewa.banktransfer.ui.AgentWithdrawNewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/common_loan_subscription_screen" android:name="com.f1soft.esewa.paymentforms.insurance.loansubscription.ui.inquiry.CommonLoanSubscriptionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/second_step_loan_subscription_screen" android:name="com.f1soft.esewa.paymentforms.insurance.loansubscription.ui.secondstep.SecondStepLoanSubscriptionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/confirmation_loan_subscription_screen" android:name="com.f1soft.esewa.paymentforms.insurance.loansubscription.ui.confirmation.ConfirmationLoanSubscriptionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/request_money_screen" android:name="com.f1soft.esewa.mf.p2p.requestmoney.ui.requestamount.RequestMoneyActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/request_money_confirmation_screen" android:name="com.f1soft.esewa.mf.p2p.requestmoney.ui.requestmoneyconfirmation.RequestMoneyConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/request_money_history_screen" android:name="com.f1soft.esewa.mf.p2p.requestmoney.ui.requestmoneyhistory.RequestMoneyHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/request_money_transaction_summary_screen" android:name="com.f1soft.esewa.mf.p2p.requestmoney.ui.requestmoneytrasactionsummary.RequestMoneyTransactionSummary" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/accept_request_money_screen" android:name="com.f1soft.esewa.mf.p2p.requestmoney.ui.acceptrequestmoney.AcceptRequestMoneyActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/reject_request_money_screen" android:name="com.f1soft.esewa.mf.p2p.requestmoney.ui.declinerequestmoney.RejectRequestMoneyActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/common_isp_input_spinner_screen" android:name="com.f1soft.esewa.paymentforms.isp.commonispvariation.ui.CommonIspInputSpinnerActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_care_self_inquiry_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewahealthcare.esewacare.self.ui.EsewaCareSelfInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_care_confirmation_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewahealthcare.confirmation.ui.EsewaCareConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_life_care_self_inquiry_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewahealthcare.esewalifecare.inquiry.self.ui.EsewaLifeCareSelfInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_life_care_others_inquiry_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewahealthcare.esewalifecare.inquiry.others.ui.EsewaLifeCareOthersInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_life_care_second_step_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewahealthcare.esewalifecare.secondstep.EsewaLifeCareSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/support_issue_create_screen" android:name="com.f1soft.esewa.refactor.esewasupport.view.SupportIssueCreateActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/support_issue_history_screen" android:name="com.f1soft.esewa.refactor.esewasupport.view.SupportIssueHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/support_issue_details_screen" android:name="com.f1soft.esewa.refactor.esewasupport.view.SupportIssueDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/help_faq_detail_screen" android:name="com.f1soft.esewa.refactor.esewasupport.view.HelpFaqDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/support_create_issue_error_screen" android:name="com.f1soft.esewa.refactor.esewasupport.view.SupportCreateIssueErrorActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/support_create_issue_success_screen" android:name="com.f1soft.esewa.refactor.esewasupport.view.SupportCreateIssueSuccessActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/token_support_issue_screen" android:name="com.f1soft.esewa.refactor.esewasupport.view.TokenSupportIssueActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/subisu_internet_tv_second_step_screen" android:name="com.f1soft.esewa.paymentforms.isp.subisuinternetandtv.ui.SubisuInternetTvSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/support_issue_dashboard_screen" android:name="com.f1soft.esewa.refactor.esewasupport.view.SupportIssueDashboardActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/support_issue_service_faq_screen" android:name="com.f1soft.esewa.refactor.esewasupport.view.SupportIssueServiceFaqActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/finhub_dashboard_screen" android:name="com.f1soft.esewa.refactor.mf.finhub.view.FinhubDashboardActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/finhub_loan_amount_entry_screen" android:name="com.f1soft.esewa.refactor.mf.finhub.view.FinhubLoanAmountEntryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/finhub_emi_list_specification_screen" android:name="com.f1soft.esewa.refactor.mf.finhub.view.FinhubEmiListSpecificationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/finhub_confirmation_screen" android:name="com.f1soft.esewa.refactor.mf.finhub.view.FinhubConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/finhub_bank_search_screen" android:name="com.f1soft.esewa.refactor.mf.finhub.view.FinhubBankSearchActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/finhub_terms_and_condition_screen" android:name="com.f1soft.esewa.refactor.mf.finhub.view.FinhubTermsAndConditionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/finhub_otp_verification_screen" android:name="com.f1soft.esewa.refactor.mf.finhub.view.FinhubOtpVerificationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/finhub_loan_payment_confirm_screen" android:name="com.f1soft.esewa.refactor.mf.finhub.view.FinhubLoanPaymentConfirmActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/finhub_active_loan_settlement_screen" android:name="com.f1soft.esewa.refactor.mf.finhub.view.FinhubActiveLoanSettlementActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/finhub_emi_schedule_list_screen" android:name="com.f1soft.esewa.refactor.mf.finhub.view.FinhubEmiScheduleListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/search_atm_withdraw_screen" android:name="com.f1soft.esewa.refactor.paymentforms.atm.view.SearchAtmWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/otp_success_screen" android:name="com.f1soft.esewa.refactor.paymentforms.atm.view.OtpSuccessActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/atm_withdraw_screen" android:name="com.f1soft.esewa.refactor.paymentforms.atm.view.AtmWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/history_atm_withdraw_screen" android:name="com.f1soft.esewa.refactor.paymentforms.atm.view.HistoryAtmWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/bank_atm_withdraw_screen" android:name="com.f1soft.esewa.refactor.paymentforms.atm.view.BankAtmWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/rr_vendor_life_loan_repayment_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.loan.rrlifeloan.ui.RrVendorLifeLoanRepaymentInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/rr_vendor_life_loan_second_step_screen" android:name="com.f1soft.esewa.paymentforms.loan.rrlifeloan.ui.RrVendorLifeLoanSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/search_bank_transfer_screen" android:name="com.f1soft.esewa.banktransfer.ui.SearchBankTransferActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/digital_dakshina_screen" android:name="com.f1soft.esewa.refactor.paymentforms.p2p.digitaldakshina.ui.DigitalDakshinaActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="Top up &amp; data" android:name="com.f1soft.esewa.refactor.paymentforms.topup.view.DirectTopUpActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/property_insurance_base_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.tayarnepal.common.ui.PropertyInsuranceBaseActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/beema_samiti_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.insurance.beemasamiti.ui.BeemaSamitiInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/beema_samiti_second_step_screen" android:name="com.f1soft.esewa.paymentforms.insurance.beemasamiti.secondstep.BeemaSamitiSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/property_insurance_review_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.tayarnepal.review.view.PropertyInsuranceReviewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/unit_purchase_second_step_screen" android:name="com.f1soft.esewa.paymentforms.mutualfund.unitpurchase.ui.UnitPurchaseSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sip_second_step_screen" android:name="com.f1soft.esewa.paymentforms.mutualfund.sip.ui.SipSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/mutual_fund_inquiry_screen" android:name="com.f1soft.esewa.paymentforms.mutualfund.inquiry.MutualFundInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/generic_search_v2_for_drop_down_screen" android:name="com.f1soft.esewa.mf.search.ui.GenericSearchV2ForDropDownActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/micro_life_insurance_second_step_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.microlife.ui.MicroLifeInsuranceSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/recent_education_payments_screen" android:name="com.f1soft.esewa.mf.education.recentpayments.view.RecentEducationPaymentsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/bank_transfer_screen" android:name="com.f1soft.esewa.refactor.paymentforms.transfer.view.BankTransferActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/vehicle_insurance_inquiry_screen" android:name="com.f1soft.esewa.refactor.mi.gov.vehicleinsurance.ui.inquiry.VehicleInsuranceInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/vehicle_insurance_second_step_screen" android:name="com.f1soft.esewa.refactor.mi.gov.vehicleinsurance.ui.secondstep.VehicleInsuranceSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/vehicle_insurance_third_step_screen" android:name="com.f1soft.esewa.refactor.mi.gov.vehicleinsurance.ui.thirdstep.VehicleInsuranceThirdStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fonepoint_onboarding_screen" android:name="com.f1soft.esewa.refactor.mf.fonepoints.ui.FonepointOnboardingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface.Cutout"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fonepoint_terms_and_conditions_screen" android:name="com.f1soft.esewa.refactor.mf.fonepoints.ui.FonepointTermsAndConditionsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/search_subscriptions_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewahealthcare.subscriptions.ui.search.SearchSubscriptionsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/subscription_details_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewahealthcare.subscriptions.ui.details.SubscriptionDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_care_others_inquiry_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewahealthcare.esewacare.others.inquiry.ui.EsewaCareOthersInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_care_second_step_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewahealthcare.esewacare.others.secondstep.ui.EsewaCareSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_assistant_screen" android:name="com.f1soft.esewa.refactor.esewaassistant.view.EsewaAssistantActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/new_nepal_idol_screen" android:name="com.f1soft.esewa.refactor.awardVoting.nepalIdol.view.aboutScreen.NewNepalIdolActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/contestants_screen" android:name="com.f1soft.esewa.refactor.awardVoting.nepalIdol.view.contestantScreen.ContestantsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/contestant_voting_detail_screen" android:name="com.f1soft.esewa.refactor.awardVoting.nepalIdol.view.contestantVoting.ContestantVotingDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hotels_v2_coordinator_screen" android:name="com.f1soft.esewa.refactor.hotels.v2.EsewaHotelsV2CoordinatorActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Transparent"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_merchant_link_screen" android:name="com.f1soft.esewa.refactor.esewamerchant.view.EsewaMerchantLinkActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_merchant_initialize_screen" android:name="com.f1soft.esewa.refactor.esewamerchant.view.EsewaMerchantInitializeActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_merchant_link_otp_screen" android:name="com.f1soft.esewa.refactor.esewamerchant.view.EsewaMerchantLinkOtpActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_merchant_link_success_failure_screen" android:name="com.f1soft.esewa.refactor.esewamerchant.view.EsewaMerchantLinkSuccessFailureActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_merchant_linked_account_screen" android:name="com.f1soft.esewa.refactor.esewamerchant.view.EsewaMerchantLinkedAccountActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/auto_withdraw_screen" android:name="com.f1soft.esewa.refactor.autowithdraw.ui.AutoWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/auto_withdraw_success_screen" android:name="com.f1soft.esewa.refactor.autowithdraw.ui.AutoWithdrawSuccessActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fm_dashboard_screen" android:name="com.f1soft.esewa.refactor.mf.financemanager.dashboard.ui.FmDashboardActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fm_onboarding_screen" android:name="com.f1soft.esewa.refactor.mf.financemanager.onboarding.ui.FmOnboardingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fm_category_expense_list_screen" android:name="com.f1soft.esewa.refactor.mf.financemanager.categoryexpense.ui.FmCategoryExpenseListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fm_category_screen" android:name="com.f1soft.esewa.refactor.mf.financemanager.category.ui.FmCategoryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fm_budget_screen" android:name="com.f1soft.esewa.refactor.mf.financemanager.budget.ui.FmBudgetActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fm_income_list_screen" android:name="com.f1soft.esewa.refactor.mf.financemanager.income.ui.FmIncomeListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fm_entry_form_screen" android:name="com.f1soft.esewa.refactor.mf.financemanager.entryForm.ui.FmEntryFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fm_entry_list_filter_screen" android:name="com.f1soft.esewa.refactor.mf.financemanager.entryListFilter.ui.FmEntryListFilterActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/fm_statement_screen" android:name="com.f1soft.esewa.refactor.mf.financemanager.statement.ui.FmStatementActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/spending_transactions_screen" android:name="com.f1soft.esewa.refactor.mf.financemanager.spendingtransactions.ui.SpendingTransactionsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/saving_plans_screen" android:name="com.f1soft.esewa.refactor.mf.savings.ui.registration.SavingPlansActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/savings_statement_screen" android:name="com.f1soft.esewa.refactor.mf.savings.ui.dashboard.statements.SavingsStatementActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/saving_subscription_screen" android:name="com.f1soft.esewa.refactor.mf.savings.ui.subscription.SavingSubscriptionActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/saving_onboarding_screen" android:name="com.f1soft.esewa.refactor.mf.savings.ui.onboarding.SavingOnboardingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface.Cutout"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/saving_sayp_form_screen" android:name="com.f1soft.esewa.refactor.mf.savings.ui.registration.sayp.SavingSAYPFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/saving_gs_form_screen" android:name="com.f1soft.esewa.refactor.mf.savings.ui.registration.gs.SavingGSFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/saving_dashboard_screen" android:name="com.f1soft.esewa.refactor.mf.savings.ui.dashboard.SavingDashboardActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/saving_term_condition_screen" android:name="com.f1soft.esewa.refactor.mf.savings.ui.registration.SavingTermConditionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/saving_confirmation_screen" android:name="com.f1soft.esewa.refactor.mf.savings.ui.registration.SavingConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/saving_details_screen" android:name="com.f1soft.esewa.refactor.mf.savings.ui.dashboard.SavingDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/saving_multi_bank_screen" android:name="com.f1soft.esewa.refactor.mf.savings.ui.registration.SavingMultiBankActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_base_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.base.EsewaHiBaseActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_faq_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.faq.EsewaHiFaqActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_e_card_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.ecard.EsewaHiECardActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_plans_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.plans.EsewaHiPlansActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_others_inquiry_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.others.EsewaHiOthersInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_self_inquiry_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.self.EsewaHiSelfInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_claim_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.claim.EsewaHiClaimActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_claim_confirmation_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.claim.confirmation.EsewaHiClaimConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_claim_detail_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.claim.details.EsewaHiClaimDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_claim_status_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.claim.status.EsewaHiClaimStatusActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_common_list_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.commonList.EsewaHiCommonListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_claim_history_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.claim.history.EsewaHiClaimHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/esewa_hi_others_inquiry_second_screen" android:name="com.f1soft.esewa.refactor.mi.insurance.esewaHealthInsurance.ui.activities.others.EsewaHiOthersInquirySecondActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/category_list_filter_screen" android:name="com.f1soft.esewa.refactor.commons.category.CategoryListFilterActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/promocode_qr_screen" android:name="com.f1soft.esewa.refactor.commons.promocodeqr.ui.PromocodeQrActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/wifi_nepal_v2_second_step_screen" android:name="com.f1soft.esewa.refactor.paymentforms.isp.wifinepalv2.ui.WifiNepalV2SecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/park_integration_dashboard_screen" android:name="com.f1soft.esewa.refactor.mi.parkintegration.ui.ParkIntegrationDashboardActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/park_integration_inquiry_screen" android:name="com.f1soft.esewa.refactor.mi.parkintegration.ui.ParkIntegrationInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/park_ticket_selection_screen" android:name="com.f1soft.esewa.refactor.mi.parkintegration.ui.ParkTicketSelectionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/post_transaction_screen" android:name="com.f1soft.esewa.refactor.postTransaction.viewmodel.PostTransactionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/inter_wallet_dashboard_screen" android:name="com.f1soft.esewa.refactor.mi.interwalletfundtransfer.ui.InterWalletDashboardActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/inter_wallet_fund_transfer_screen" android:name="com.f1soft.esewa.refactor.mi.interwalletfundtransfer.ui.InterWalletFundTransferActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/scan_and_pay_v2_screen" android:name="com.f1soft.esewa.refactor.mf.scanandpay.ui.ScanAndPayActivityV2" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/kumari_sip_inquiry_screen" android:name="com.f1soft.esewa.refactor.mf.kumarisip.ui.inquiry.KumariSipInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/kumari_sip_registration_screen" android:name="com.f1soft.esewa.refactor.mf.kumarisip.ui.registration.KumariSipRegistrationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/kumari_sip_payment_screen" android:name="com.f1soft.esewa.refactor.mf.kumarisip.ui.payment.KumariSipPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/mpin_to_login_buffer_page_screen" android:name="com.f1soft.esewa.refactor.commons.bufferpage.MpinToLoginBufferPageActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/mini_app_web_view_screen" android:name="com.f1soft.esewa.refactor.miniAppWebView.MiniAppWebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/token_loan_subscription_screen" android:name="com.f1soft.esewa.paymentforms.insurance.loansubscription.ui.otp.TokenLoanSubscriptionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/offline_payment_activate_screen" android:name="com.f1soft.esewa.refactor.mf.offlinepayment.ui.activateofflinepayment.activatescreen.OfflinePaymentActivateActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/offline_payment_token_verification_screen" android:name="com.f1soft.esewa.refactor.mf.offlinepayment.ui.activateofflinepayment.offlinepaymentverification.OfflinePaymentTokenVerificationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/offline_payment_success_screen_screen" android:name="com.f1soft.esewa.refactor.mf.offlinepayment.ui.activateofflinepayment.successscreen.OfflinePaymentSuccessScreenActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/offline_pay_screen" android:name="com.f1soft.esewa.refactor.mf.offlinepayment.ui.offlinepay.OfflinePayActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/intent_payment_detail_loading" android:name="com.f1soft.esewa.refactor.mf.intentpayment.ui.intentPaymentBufferActivity.IntentPaymentBufferActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/intent_payment_confirmation" android:name="com.f1soft.esewa.refactor.mf.intentpayment.ui.confirmation.IntentPaymentConfirmation" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/notification_menu_screen" android:name="com.f1soft.esewa.refactor.mf.notification.ui.notificationmenu.NotificationMenuActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/sos_activity" android:name="com.f1soft.esewa.refactor.mf.sos.ui.SosActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.refactor.mf.minorapproval.ui.request.MinLinkParentActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.refactor.mf.minorapproval.ui.approval.MinLinkMinorActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.refactor.mf.minorapproval.ui.childlist.MinMinorListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.refactor.mf.minorapproval.ui.guardianlist.MinGuardianListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/toll_recharge_topup_screen" android:name="com.f1soft.esewa.refactor.mi.ntagtollrecharge.ui.NTagInquiryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/toll_recharge_topup_screen" android:name="com.f1soft.esewa.refactor.mi.ntagtollrecharge.ui.NTagDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/mental_hospital_screen_content_description" android:name="com.f1soft.esewa.refactor.mi.mentalHospital.ui.MentalHospitalActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/mental_hospital_screen_content_description" android:name="com.f1soft.esewa.refactor.mi.mentalHospital.ui.MentalHospitalSecondStepActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/refer_and_earn_video_screen" android:name="com.f1soft.esewa.activity.referral.ReferAndEarnVideoActivity" android:theme="@style/Theme.Uikit.VideoDialog"/>
+        <activity android:exported="false" android:label="@string/international_airlines_loader_screen" android:name="com.f1soft.esewa.paymentforms.intlairlines.loader.ui.InternationalAirlinesLoaderActivity" android:theme="@style/Theme.Uikit.Transparent"/>
+        <activity android:configChanges="orientation" android:exported="false" android:label="@string/duplicate_id_correction_main_screen" android:name="com.f1soft.esewa.refactor.mf.duplicateIdCorrection.view.DuplicateIdCorrectionMainActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:label="@string/flutter_movies_sdk_loader_screen" android:launchMode="singleTop" android:name="com.f1soft.esewa.refactor.fluttersdkloader.lifestyle.ui.FlutterLifestyleSdkLoaderActivity" android:theme="@style/Theme.Uikit.Transparent"/>
+        <activity android:exported="false" android:label="@string/flutter_fonepoints_loader_screen" android:launchMode="singleTop" android:name="com.f1soft.esewa.refactor.fluttersdkloader.lifestyle.ui.FlutterFonepointsSdkLoaderActivity" android:theme="@style/Theme.Uikit.Transparent">
+            <intent-filter>
+                <action android:name="com.f1soft.esewa.intent.action.FONEPOINTS_SDK_LOADER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.f1soft.esewa.refactor.sdk.bussewa.ui.BusSewaSdkLoaderActivity" android:theme="@style/Theme.Uikit.Transparent"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:label="@string/app_name" android:name="com.facebook.FacebookActivity" android:theme="@style/com_facebook_activity_theme"/>
+        <activity android:exported="true" android:label="@string/custom_tab_screen" android:name="com.facebook.CustomTabActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="@string/fb_login_protocol_scheme"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="cct.com.f1soft.esewa" android:scheme="fbconnect"/>
+            </intent-filter>
+        </activity>
+        <receiver android:enabled="true" android:exported="true" android:name="com.f1soft.esewa.refactor.mf.calendarevent.background.receivers.AlarmReceiver">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="com.f1soft.esewa.refactor.mf.calendarevent.background.receivers.DeviceBootupReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="false" android:name="com.f1soft.esewa.refactor.widget.balance.EsewaBalanceWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/balance_appwidget_provider"/>
+        </receiver>
+        <receiver android:enabled="false" android:exported="false" android:name="com.f1soft.esewa.refactor.widget.onlinesearch.OnlineSearchWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/appwidget_online_search_provider"/>
+        </receiver>
+        <receiver android:enabled="@bool/enableFromApiSOrAbove" android:exported="false" android:name="com.f1soft.esewa.refactor.widget.calander.provider.resizable.CalendarSmallResizableWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/appwidget_small_calendar_provider"/>
+        </receiver>
+        <receiver android:enabled="@bool/enableFromApiSOrAbove" android:exported="false" android:name="com.f1soft.esewa.refactor.widget.calander.provider.resizable.CalendarMidResizeableWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/appwidget_mid_calendar_provider"/>
+        </receiver>
+        <receiver android:enabled="@bool/enableFromApiSOrAbove" android:exported="false" android:name="com.f1soft.esewa.refactor.widget.calander.CalendarWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/appwidget_wide_calendar_provider"/>
+        </receiver>
+        <receiver android:enabled="@bool/diableBelowApiS" android:exported="false" android:name="com.f1soft.esewa.refactor.widget.calander.provider.CalendarWideWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/appwidget_wide_calendar_provider"/>
+        </receiver>
+        <receiver android:enabled="@bool/diableBelowApiS" android:exported="false" android:name="com.f1soft.esewa.refactor.widget.calander.provider.CalendarMidWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/appwidget_mid_calendar_provider"/>
+        </receiver>
+        <receiver android:enabled="@bool/diableBelowApiS" android:exported="false" android:name="com.f1soft.esewa.refactor.widget.calander.provider.CalendarSmallWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/appwidget_small_calendar_provider"/>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="com.f1soft.esewa.refactor.widget.calander.provider.CalendarLargeWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/appwidget_large_calendar_provider"/>
+        </receiver>
+        <service android:exported="false" android:name="com.f1soft.esewa.firebase.messaging.AndroidFirebaseMsgService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.f1soft.esewa.refactor.widget.calander.service.CalendarEventGridWidgetService" android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <service android:name="com.f1soft.esewa.refactor.widget.calander.service.CalendarEventLargeGridWidgetService" android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <service android:name="com.f1soft.esewa.refactor.widget.calander.service.CalendarEventListWidgetService" android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <service android:name="com.f1soft.esewa.refactor.widget.calander.service.CalendarMonthViewWidgetService" android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <service android:enabled="false" android:exported="false" android:name="com.google.android.gms.metadata.ModuleDependencies">
+            <intent-filter>
+                <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES"/>
+            </intent-filter>
+            <meta-data android:name="photopicker_activity:0:required" android:value=""/>
+        </service>
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="AIzaSyDWqRzgFmR-0mYl4kvyzxPhkZxyoJ53qd0"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/img_system_notification_esewa_logo_e_white"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_color" android:resource="@color/uikit_ec_color_primary"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="@string/default_notification_channel_id"/>
+        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/facebook_app_id"/>
+        <meta-data android:name="com.facebook.sdk.ClientToken" android:value="@string/facebook_client_token"/>
+        <meta-data android:name="com.facebook.sdk.AutoLogAppEventsEnabled" android:value="true"/>
+        <meta-data android:name="com.facebook.sdk.AutoInitEnabled" android:value="true"/>
+        <meta-data android:name="com.facebook.sdk.AdvertiserIDCollectionEnabled" android:value="false"/>
+        <meta-data android:name="firebase_performance_logcat_enabled" android:value="true"/>
+        <provider android:authorities="@string/file_provider_authority" android:exported="false" android:grantUriPermissions="true" android:name="com.f1soft.esewa.utility.EsewaFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_provider_paths"/>
+        </provider>
+        <service android:exported="true" android:name="com.fonepay.offlinepayment.sdk.service.HCECardService" android:permission="android.permission.BIND_NFC_SERVICE">
+            <intent-filter>
+                <action android:name="android.nfc.cardemulation.action.HOST_APDU_SERVICE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="android.nfc.cardemulation.host_apdu_service" android:resource="@xml/apdu_service"/>
+        </service>
+        <activity android:exported="false" android:name="com.esewa.uikit.UikitActivity" android:theme="@style/Theme.Uikit"/>
+        <activity android:exported="false" android:name="com.esewa.uikit.chromecustomtab.ChromeTabActivity" android:theme="@style/Theme.Uikit.Transparent"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.uikit.chromecustomtab.RedirectWebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.esewa.uikit.permissions.QuickPermissionsActivity" android:theme="@style/Theme.Uikit.Transparent"/>
+        <activity android:configChanges="orientation" android:name="com.esewa.serviceprovider.flutter.sdk.FlutterLifestyleSdkHostActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar"/>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|orientation|screenLayout|screenSize|uiMode" android:name="com.esewa.serviceprovider.flutter.sdk.fonepoints.FonepointsSdkHostActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="density|fontScale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:exported="false" android:name="com.diyalotech.kmpbussewasdk.BusSewaActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <provider android:authorities="com.f1soft.esewa.bussewa_init_provider" android:exported="false" android:initOrder="100" android:name="com.diyalotech.kmpbussewasdk.BusSewaInitProvider"/>
+        <provider android:authorities="com.f1soft.esewa.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <activity android:name="com.esewa.ett.ticketingSdk.TicketingActivity" android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+        <provider android:authorities="com.f1soft.esewa.imagepickerkmp.photo.provider" android:exported="false" android:grantUriPermissions="true" android:name="io.github.ismoy.imagepickerkmp.camera.ImagePickerFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <receiver android:exported="false" android:name="so.plotline.insights.ProgressUpdateReceiver" android:permission="android.permission.SCHEDULE_EXACT_ALARM"/>
+        <receiver android:exported="false" android:name="so.plotline.insights.PlotlinePushDismissReceiver"/>
+        <activity android:label="Flow Activity" android:launchMode="singleTop" android:name="so.plotline.insights.FlowViews.FullPageDialog.FlowActivity"/>
+        <activity android:label="@string/chucker_name" android:launchMode="singleTask" android:name="com.chuckerteam.chucker.internal.ui.MainActivity" android:taskAffinity="com.chuckerteam.chucker.task" android:theme="@style/Chucker.Theme"/>
+        <activity android:name="com.chuckerteam.chucker.internal.ui.transaction.TransactionActivity" android:parentActivityName="com.chuckerteam.chucker.internal.ui.MainActivity" android:theme="@style/Chucker.Theme"/>
+        <service android:exported="false" android:name="com.chuckerteam.chucker.internal.support.ClearDatabaseService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.chuckerteam.chucker.internal.support.ClearDatabaseJobIntentServiceReceiver"/>
+        <provider android:authorities="com.f1soft.esewa.com.chuckerteam.chucker.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.chuckerteam.chucker.internal.support.ChuckerFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/chucker_provider_paths"/>
+        </provider>
+        <provider android:authorities="com.f1soft.esewa.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="com.google.maps.android.utils.attribution.AttributionIdInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="dev.tmapps.konnection.KonnectionConfigInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="okhttp3.internal.platform.PlatformInitializer" android:value="androidx.startup"/>
+        </provider>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <uses-library android:name="androidx.camera.extensions.impl" android:required="false"/>
+        <meta-data android:name="flutterProjectType" android:value="module"/>
+        <meta-data android:name="flutterEmbedding" android:value="2"/>
+        <activity android:exported="false" android:name="com.google.mlkit.vision.documentscanner.internal.GmsDocumentScanningDelegateActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.face.internal.FaceRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="com.f1soft.esewa.mlkitinitprovider" android:exported="false" android:initOrder="99" android:name="com.google.mlkit.common.internal.MlKitInitProvider"/>
+        <activity android:name="com.facebook.CustomTabMainActivity"/>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|orientation|screenLayout|screenSize" android:exported="false" android:name="com.pichillilorenzo.flutter_inappwebview_android.in_app_browser.InAppBrowserActivity" android:theme="@style/AppTheme"/>
+        <activity android:exported="false" android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ChromeCustomTabsActivity" android:theme="@style/ThemeTransparent"/>
+        <activity android:exported="false" android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.TrustedWebActivity" android:theme="@style/ThemeTransparent"/>
+        <activity android:exported="false" android:launchMode="singleInstance" android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ChromeCustomTabsActivitySingleInstance" android:theme="@style/ThemeTransparent"/>
+        <activity android:exported="false" android:launchMode="singleInstance" android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.TrustedWebActivitySingleInstance" android:theme="@style/ThemeTransparent"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ActionBroadcastReceiver"/>
+        <meta-data android:name="io.flutter.embedded_views_preview" android:value="true"/>
+        <provider android:authorities="com.f1soft.esewa.fileProvider.com.crazecoder.openfile" android:exported="false" android:grantUriPermissions="true" android:name="com.crazecoder.openfile.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/filepaths"/>
+        </provider>
+        <service android:name="org.eclipse.paho.android.service.MqttService"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:io.flutter.plugins.firebase.firebaseremoteconfig.FlutterFirebaseAppRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:io.flutter.plugins.firebase.core.FlutterFirebaseCoreRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.appcheck.playintegrity.FirebaseAppCheckPlayIntegrityRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="location" android:name="com.baseflow.geolocator.GeolocatorLocationService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <activity android:exported="false" android:name="io.flutter.plugins.urllauncher.WebViewActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <provider android:authorities="com.f1soft.esewa.resources.AndroidContextProvider" android:enabled="true" android:exported="false" android:name="org.jetbrains.compose.resources.AndroidContextProvider"/>
+        <activity android:exported="true" android:name="androidx.compose.ui.tooling.PreviewActivity"/>
+        <provider android:authorities="com.f1soft.esewa.flutter.share_provider" android:exported="false" android:grantUriPermissions="true" android:name="dev.fluttercommunity.plus.share.ShareFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/flutter_share_file_paths"/>
+        </provider>
+        <receiver android:exported="false" android:name="dev.fluttercommunity.plus.share.SharePlusPendingIntent">
+            <intent-filter>
+                <action android:name="EXTRA_CHOSEN_COMPONENT"/>
+            </intent-filter>
+        </receiver>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <service android:name="androidx.core.widget.RemoteViewsCompatService" android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.f1soft.esewa.FacebookInitProvider" android:exported="false" android:name="com.facebook.internal.FacebookInitProvider"/>
+        <receiver android:exported="false" android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:exported="true" android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity" android:theme="@style/WhiteBackgroundTheme">
+            <intent-filter android:priority="-100">
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity" android:theme="@style/WhiteBackgroundTheme">
+            <intent-filter android:priority="-100">
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity" android:theme="@style/WhiteBackgroundDialogTheme">
+            <intent-filter android:priority="-100">
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <service android:enabled="false" android:exported="false" android:name="com.google.firebase.sessions.SessionLifecycleService"/>
+        <provider android:authorities="com.f1soft.esewa.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.f1soft.esewa.imagepicker_core_initializer" android:exported="false" android:initOrder="100" android:name="io.github.ismoy.imagepickerkmp.core.CoreInitializer"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicintlairlinesenhanced.ui.flightsearch.FlightSearchActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicintlairlinesenhanced.ui.flightsearch.SearchAirportActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicintlairlinesenhanced.ui.flightlist.FlightListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicintlairlinesenhanced.ui.flightsearch.SelectFlightDateActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicintlairlinesenhanced.ui.flightreview.FlightReviewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicintlairlinesenhanced.ui.passenger.PassengerActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicintlairlinesenhanced.ui.confirmation.FlightConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicmerchant.ui.dashboard.MerchantDashboardActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicmerchant.ui.transactions.MerchantTransactionsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicmerchant.ui.withdraw.init.base.MerchantInitWithdrawBaseActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicmerchant.ui.withdraw.init.esewawallet.MerchantWalletWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicmerchant.ui.withdraw.init.bank.MerchantBankWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicmerchant.ui.withdraw.init.sahakari.MerchantSahakariWithdrawActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicmerchant.ui.withdraw.form.esewawallet.MerchantWalletWithdrawFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicmerchant.ui.withdraw.form.bank.MerchantBankWithdrawFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicmerchant.ui.withdraw.form.sahakari.MerchantSahakariWithdrawFormActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicmerchant.ui.confirmation.MerchantWithdrawConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.dynamicmerchant.ui.txnsummary.MerchantTxnSummaryActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.onboarding.activity.PcOnboardingActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.dashboard.activity.PcDashboardActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.frienddetail.activity.PcFriendDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.qr.activity.PcQrActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.payrequest.activity.PayRequestActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.createnewgroup.activity.PcCreateNewGroupActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.createnewgroup.activity.PcSelectGroupMembersActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.groupdetail.activity.PcGroupDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.groupsetting.activity.PcGroupSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.billsplit.amountinput.PcBillSplitAmountInputActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.billsplit.main.PcBillSplitMainActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.billsplit.requestconfirmation.PcBillSplitRequestConfirmationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.billsplit.eventdetail.PcBillSplitEventDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.gift.activity.PcGiftSendAnimationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.gift.activity.PcPostTransactionSendGiftActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.gift.activity.PcSendGiftMessageActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.gift.activity.PcGiftActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Uikit.Surface"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.payrequest.activity.PcPostPayRequestActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.username.activity.PcChangeUsernameActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation" android:exported="false" android:name="com.esewa.paycircle.termsAndCondition.ui.PcTermsAndConditionsActivity" android:screenOrientation="portrait"/>
+        <meta-data android:name="com.android.dynamic.apk.fused.modules" android:value="base,dynamicmerchant,payCircle,dynamicIntlAirlinesEnhanced"/>
+    </application>
+</manifest>

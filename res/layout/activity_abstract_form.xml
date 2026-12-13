@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.NoClip">
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollViewBodyLayout" style="@style/Widget.Uikit.ScrollView.WrapContent">
+            <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+                <include android:id="@id/animatedPlaceholderView" android:visibility="gone" layout="@layout/layout_animated_placeholder" />
+                <FrameLayout android:id="@id/formRootView" style="@style/Widget.Uikit.NoClip">
+                    <View android:id="@id/backgroundCurveView" android:visibility="gone" style="@style/Widget.Uikit.Toolbar.Overhang" />
+                    <LinearLayout android:id="@id/formLL" android:paddingBottom="@dimen/peek_height_bottomsheet_padding" android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <include android:id="@id/alertCard" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" layout="@layout/uikit_layout_alert_card_activity" />
+                        <com.google.android.material.card.MaterialCardView android:id="@id/recentPaymentCard" android:visibility="gone" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/Widget.Uikit.CardView.NoPadding">
+                            <LinearLayout android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" android:layout_marginVertical="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:text="@string/recent_payment" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Body2.Medium" />
+                                <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/recentPaymentRv" android:paddingLeft="@dimen/_8sdp" android:paddingRight="@dimen/_8sdp" android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/_8sdp" android:paddingHorizontal="@dimen/_8sdp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+                        <com.google.android.material.card.MaterialCardView android:id="@id/savePaymentNameCard" android:visibility="gone" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:id="@id/formFillLabel" android:text="@string/please_fill_the_details_below" style="@style/TextAppearance.Uikit.Caption" />
+                                <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/txnNameET" android:digits="@string/digits_alphanumeric_whitespace" app:mat_floatingLabelText="@string/payment_name" style="@style/Widget.Uikit.MaterialEditText" />
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+                        <LinearLayout android:clipChildren="false" android:clipToPadding="false" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <ViewStub android:id="@id/viewStub" android:inflatedId="@id/form" style="@style/match_parent_wrap_content" />
+                        </LinearLayout>
+                        <com.google.android.material.card.MaterialCardView android:id="@id/scheduleReminderContent" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                                <com.esewa.uikit.checkbox.CustomCheckbox android:textColor="@drawable/selectable_text_color_enable_disable" android:id="@id/scheduleCheckbox" android:text="@string/schedule_checkbox_label" style="@style/Widget.Uikit.CheckBox" />
+                                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/scheduleNoticeTV" android:layout_marginTop="@dimen/_minus4sdp" android:text="@string/schedule_checkbox_description" android:layout_marginStart="@dimen/_36sdp" style="@style/TextAppearance.Uikit.Caption" />
+                                <com.esewa.uikit.checkbox.CustomCheckbox android:textColor="@drawable/selectable_text_color_enable_disable" android:id="@id/reminderCheckbox" android:layout_marginTop="@dimen/_8sdp" android:minHeight="0.0dip" android:text="@string/reminder_checkbox_label" style="@style/Widget.Uikit.CheckBox" />
+                                <androidx.appcompat.widget.AppCompatTextView android:textColor="@drawable/selectable_text_color_enable_disable_caption" android:id="@id/reminderNoticeTV" android:layout_marginTop="@dimen/_minus4sdp" android:text="@string/reminder_checkbox_description" android:layout_marginStart="@dimen/_36sdp" style="@style/TextAppearance.Uikit.Caption" />
+                                <include android:id="@id/schedulingLayout" android:visibility="gone" layout="@layout/layout_save_payment_schedule_block" />
+                                <include android:id="@id/reminderLayout" android:visibility="gone" layout="@layout/layout_save_payment_reminder_block" />
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+                        <com.google.android.material.button.MaterialButton android:id="@id/promoCodeButton" android:visibility="gone" android:layout_marginLeft="@dimen/uikit_margin_medium" android:layout_marginTop="@dimen/uikit_margin_medium" android:layout_marginRight="@dimen/uikit_margin_medium" android:text="@string/have_promo_code_label" android:layout_marginHorizontal="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.Buttons.Primary.Outlined.Small" />
+                        <include android:id="@id/promoCodeSuccess" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/uikit_margin_medium" android:layout_marginTop="@dimen/uikit_margin_medium" android:layout_marginRight="@dimen/uikit_margin_medium" android:layout_marginHorizontal="@dimen/uikit_margin_medium" layout="@layout/custom_view_promo_code_applied" />
+                        <include android:id="@id/promoCodeCommission" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/uikit_margin_medium" android:layout_marginTop="@dimen/uikit_margin_medium" android:layout_marginRight="@dimen/uikit_margin_medium" android:layout_marginHorizontal="@dimen/uikit_margin_medium" layout="@layout/custom_view_promo_code_commission" />
+                        <include android:id="@id/layoutCommissionCalculationView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/uikit_margin_medium" android:layout_marginTop="@dimen/uikit_margin_medium" android:layout_marginRight="@dimen/uikit_margin_medium" android:layout_marginHorizontal="@dimen/uikit_margin_medium" layout="@layout/layout_commission_view" />
+                        <include android:id="@id/formButtons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/uikit_margin_medium" android:layout_marginTop="@dimen/uikit_margin_medium" android:layout_marginRight="@dimen/uikit_margin_medium" android:layout_marginHorizontal="@dimen/uikit_margin_medium" layout="@layout/proceed_clear_button_layout" />
+                        <LinearLayout android:id="@id/footerLl" android:visibility="gone" android:layout_marginTop="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <ViewStub android:id="@id/viewStubFooter" android:inflatedId="@id/viewStubFooter" style="@style/match_parent_wrap_content" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </FrameLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <include android:id="@id/bsCustom" android:visibility="gone" layout="@layout/bottom_sheet_abstract_form_custom" />
+    <include android:id="@id/savePaymentLayout" android:visibility="gone" layout="@layout/persistent_bottomsheet_save_payment" />
+    <FrameLayout android:id="@id/progressDialogLayout" android:background="@color/uikit_color_screen" android:visibility="gone" android:elevation="@dimen/_40sdp" style="@style/match_parent">
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" style="@style/wrap_content" />
+    </FrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

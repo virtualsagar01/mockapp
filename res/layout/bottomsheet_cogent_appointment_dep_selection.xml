@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:layout_above="@id/dialogButtons" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <RelativeLayout android:id="@id/codeLayout" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/kycOfTv" android:text="@string/appointment_selection" android:layout_centerVertical="true" android:layout_toStartOf="@id/iconClose" android:layout_alignParentStart="true" style="@style/TextAppearance.Uikit.Headline4" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconClose" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+            </RelativeLayout>
+            <com.google.android.material.card.MaterialCardView android:id="@id/departmentCard" style="@style/match_parent_wrap_content">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon" android:padding="@dimen/_8sdp" android:layout_width="@dimen/icon_size_x_large" android:layout_height="@dimen/icon_size_x_large" android:scaleType="centerCrop" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_ic_placeholder_square" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_13ssp" android:textStyle="bold" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/itemNameTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="2" android:layout_marginStart="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/icon" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEt" android:visibility="gone" app:cet_floatingLabelText="Reason for reschedule" app:cet_hint="@string/remarks_label_text" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/billingModeLabel" android:visibility="gone" app:lv_label="@string/billing_mode" app:lv_label_style="bold" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/billingModeSpinner" android:visibility="gone" app:cs_floatingLabelText="@string/billing_mode" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/dateSpinner" app:cs_floatingLabelText="@string/appointment_date_label" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.google.android.material.card.MaterialCardView android:id="@id/doctorImageCard" android:visibility="gone" android:layout_marginTop="@dimen/_10sdp" app:contentPadding="0.0dip" style="@style/match_parent_wrap_content">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/leftArrow" android:background="?selectableItemBackground" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_30sdp" android:layout_height="@dimen/_30sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_left_grey" />
+                    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/recyclerViewDoctor" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/leftArrow" app:layout_constraintRight_toLeftOf="@id/rightArrow" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent_wrap_content" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/rightArrow" android:background="?selectableItemBackground" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_30sdp" android:layout_height="@dimen/_30sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_right_grey" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/roomSpinner" app:cs_floatingLabelText="@string/room_number" style="@style/Widget.Uikit.CustomSpinner" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/appointmentTimeRange" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Headline6" />
+            <com.google.android.material.card.MaterialCardView app:contentPadding="0.0dip" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_8sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/available_time_slots" style="@style/TextAppearance.Uikit.Headline5" />
+                    <LinearLayout android:id="@id/datePlaceholderView" style="@style/Widget.App.EmptyState.Container">
+                        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/uikit_ic_es_save_payment" style="@style/Widget.App.EmptyState.Image" />
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_time_slot_title" style="@style/Widget.App.EmptyState.Title" />
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_time_slot_body" style="@style/Widget.App.EmptyState.Body" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/emptyStateLL" style="@style/Widget.App.EmptyState.Container">
+                        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_es_statement" style="@style/Widget.App.EmptyState.Image" />
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/empty_time_slot_title" style="@style/Widget.App.EmptyState.Title" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/dateTextEmpty" android:text="@string/empty_time_slot_body" style="@style/Widget.App.EmptyState.Body" />
+                    </LinearLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:visibility="gone" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include android:id="@id/dialogButtons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_alignParentBottom="true" layout="@layout/proceed_clear_button_layout" />
+</RelativeLayout>

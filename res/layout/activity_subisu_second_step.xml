@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecylerview" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/serviceTypeSpinner" app:ms_floatingLabelText="@string/subisu_service_type_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountTv" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/total_paying_amount_npr" app:lv_label_maxLines="2" app:lv_label_text_size="@dimen/_12ssp" app:lv_value_maxLines="4" app:lv_value_text_size="@dimen/_13ssp" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/uikit_color_screen" style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.esewa.uikit.zoomlayout.ZoomLayout style="@style/match_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/fullSizeImageView" style="@style/match_parent" />
+    </com.esewa.uikit.zoomlayout.ZoomLayout>
+    <LinearLayout android:background="@color/uikit_color_screen" android:layout_alignParentBottom="true" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_white" android:ellipsize="end" android:id="@id/offerTitleTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:maxLines="1" android:minLines="1" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_white" android:ellipsize="end" android:id="@id/offerDescriptionTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_2sdp" android:layout_marginRight="@dimen/_8sdp" android:maxLines="2" android:minLines="2" style="@style/TextAppearance.Uikit.Body2" />
+        <com.google.android.material.button.MaterialButton android:layout_gravity="end" android:id="@id/viewMoreButton" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/view_more_text" android:layout_marginEnd="@dimen/_8sdp" style="@style/Widget.Uikit.Buttons.White.Outlined.Small" />
+    </LinearLayout>
+</RelativeLayout>

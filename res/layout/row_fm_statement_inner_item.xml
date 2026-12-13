@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.esewa.uikit.swipereveallayout.SwipeRevealLayout android:id="@id/swipeLayout" android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" app:srl_dragFromEdge="right" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout style="@style/wrap_content_match_parent">
+        <LinearLayout android:layout_gravity="end|center" android:id="@id/menuItemLayout" android:layout_marginTop="@dimen/_4sdp" android:layout_marginStart="@dimen/_8sdp" style="@style/wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:id="@id/editButton" android:layout_width="@dimen/_40sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/editIcon" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" app:srcCompat="@drawable/uikit_28dp_multi_ic_edit_filled_circle" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/editLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4sdp" android:text="@string/edit_text" style="@style/TextAppearance.Uikit.Caption" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:focusable="true" android:clickable="true" android:clipChildren="false" android:clipToPadding="false" style="@style/match_parent_wrap_content">
+        <com.google.android.material.card.MaterialCardView android:id="@id/cardView" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.CardView.Medium">
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+                <FrameLayout android:id="@id/iconContainer" android:background="@drawable/uikit_vd_oval" android:padding="@dimen/_2sdp" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:backgroundTint="@color/uikit_ec_color_secondary_bg_light" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                    <com.google.android.material.imageview.ShapeableImageView android:id="@id/icon" style="@style/Widget.Uikit.ShapeableImageView" />
+                </FrameLayout>
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/title" android:layout_width="0.0dip" android:layout_marginStart="@dimen/_8sdp" android:layout_marginEnd="@dimen/_4sdp" app:layout_constraintBottom_toTopOf="@id/description" app:layout_constraintEnd_toStartOf="@id/barrier" app:layout_constraintStart_toEndOf="@id/iconContainer" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/description" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_2sdp" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/barrier" app:layout_constraintStart_toEndOf="@id/iconContainer" app:layout_constraintTop_toBottomOf="@id/title" style="@style/TextAppearance.Uikit.SubCaption" />
+                <androidx.constraintlayout.widget.Barrier android:id="@id/barrier" android:layout_width="wrap_content" android:layout_height="fill_parent" app:barrierDirection="start" app:constraint_referenced_ids="iconCaret,amount,statusTv" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconCaret" android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="@id/amount" app:layout_constraintEnd_toStartOf="@id/amount" app:layout_constraintTop_toTopOf="@id/amount" app:srcCompat="@drawable/uikit_28dp_ic_caret_down_danger" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_danger_text" android:id="@id/amount" app:layout_constraintEnd_toStartOf="@id/more" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2.Medium" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/more" android:background="@color/uikit_color_transparent" android:visibility="gone" android:layout_width="@dimen/_20sdp" android:layout_height="@dimen/_20sdp" android:contentDescription="@string/app_content_description_view_more" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.MoreMenu" />
+                <com.esewa.uikit.tag.TagView android:id="@id/statusTv" android:visibility="gone" android:layout_marginTop="@dimen/_5sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/amount" app:tag_backgroundColor="@color/uikit_ec_color_info_bg_light" app:tag_foregroundColor="@color/uikit_ec_color_info_text" app:tag_text="@string/refund_adjusted" style="@style/wrap_content" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </FrameLayout>
+</com.esewa.uikit.swipereveallayout.SwipeRevealLayout>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView style="@style/Widget.Uikit.ScrollView.Surface.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:padding="@dimen/uikit_margin_large" style="@style/Widget.Uikit.NoClip">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/cancelButton" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/headerTV" android:text="@string/registration_text" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/cancelButton" style="@style/TextAppearance.Uikit.Headline2" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/infoTV" android:layout_marginTop="@dimen/_8sdp" android:text="@string/registration_info_modified" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/headerTV" style="@style/TextAppearance.Uikit.Body2" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/foreignInfoTextCard" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" app:cardBackgroundColor="@color/uikit_ec_color_info_bg_light" app:cardElevation="@dimen/_1sdp" app:layout_constraintTop_toBottomOf="@id/infoTV" style="@style/Widget.Uikit.CardView">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_20sdp" android:layout_height="@dimen/_20sdp" android:tint="@color/uikit_ec_color_info" app:srcCompat="@drawable/uikit_ic_info" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/foreignInfoTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/foreign_registration_info_text" android:layout_marginStart="@dimen/_8sdp" style="@style/TextAppearance.Uikit.SubCaption" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout android:id="@id/parentLL" android:layout_marginTop="@dimen/_24sdp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/foreignInfoTextCard" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.textfield.custom.CountryCodeCustomEditText android:id="@id/mobileNumber" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cccet_floatingLabelText="@string/mobile_number_label_text" app:cccet_hint="@string/mobile_number_label_text" app:cccet_isRequired="true" style="@style/Widget.Uikit.CountryCodeCustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/fullNameET" style="@style/Widget.Uikit.CustomEditText.FullName" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/genderSpinner" app:cs_floatingLabelText="@string/gender_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.google.android.material.button.MaterialButton android:id="@id/promoCodeButton" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:text="@string/have_promo_code_label" style="@style/Widget.Uikit.Buttons.Primary.Outlined.Small" />
+            <include android:id="@id/promoCodeSuccess" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layout_default_padding" layout="@layout/custom_view_promo_code_applied" />
+            <include android:id="@id/promoCodeCommission" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layout_default_padding" layout="@layout/custom_view_promo_code_commission" />
+            <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/termsCB" android:layout_marginTop="@dimen/_24sdp" android:text="@string/terms_conditions_registration_with_sms" app:check_required="true" style="@style/Widget.Uikit.CheckBox" />
+            <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_marginTop="@dimen/_24sdp" android:layout_marginBottom="@dimen/_24sdp" android:text="@string/proceed_button_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@id/goBackTV" android:text="@string/go_back_label" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/parentLL" style="@style/Widget.Uikit.Buttons.Primary.Text" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

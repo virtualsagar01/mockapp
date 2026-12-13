@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.esewa.uikit.zoomlayout.ZoomLayout style="@style/match_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/fullSizeImageView" style="@style/match_parent" />
+    </com.esewa.uikit.zoomlayout.ZoomLayout>
+</RelativeLayout>

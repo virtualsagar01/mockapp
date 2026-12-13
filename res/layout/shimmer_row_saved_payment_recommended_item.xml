@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:paddingTop="@dimen/_10sdp" android:paddingBottom="@dimen/_5sdp" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/icon_size_xx_large" android:layout_height="@dimen/icon_size_xx_large" />
+        <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/icon_size_xx_large" android:layout_height="@dimen/_16sdp" android:layout_marginTop="@dimen/_8sdp" />
+    </LinearLayout>
+</merge>

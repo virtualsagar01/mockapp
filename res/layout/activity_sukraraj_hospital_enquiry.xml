@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/msBookingType" app:ms_floatingLabelText="@string/app_sukraraj_label_booking_type" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/tvPatientId" android:visibility="gone" android:hint="@string/app_sukraraj_hint_patient_id" app:mat_floatingLabelText="@string/app_sukraraj_label_patient_id" style="@style/Widget.Uikit.MaterialEditText" />
+        <LinearLayout android:id="@id/llNewAppointment" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/msTicketType" app:ms_floatingLabelText="@string/app_sukraraj_label_ticket_type" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/msDepartment" app:ms_floatingLabelText="@string/app_sukraraj_label_department" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/tvFullName" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/tvMobileNumber" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/tvEmailAddress" style="@style/Widget.Uikit.MaterialEditText.Email" />
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/msAge" android:layout_width="0.0dip" android:layout_marginTop="0.0dip" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" app:ms_floatingLabelText="Age" style="@style/Widget.Uikit.MaterialSpinner" />
+                <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/tvAge" android:layout_width="0.0dip" android:layout_marginTop="0.0dip" android:maxLength="5" android:layout_weight="1.4" android:inputType="number" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.MaterialEditText" />
+            </LinearLayout>
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/msGender" app:ms_floatingLabelText="@string/gender_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/msDistrict" app:ms_floatingLabelText="@string/district_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/msMunicipality" app:ms_floatingLabelText="@string/label_municipality" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/tvAddress" style="@style/Widget.Uikit.MaterialEditText.Address" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/tvWard" style="@style/Widget.Uikit.MaterialEditText.Ward" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/appointmentDate" android:visibility="gone" style="@style/Widget.Uikit.MaterialEditText.Calendar" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:enabled="false" android:id="@id/tvAmount" android:visibility="gone" style="@style/Widget.Uikit.MaterialEditText.Amount" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_info_text" android:id="@id/tvInstruction" android:visibility="gone" android:text="@string/app_sukraraj_body_follow_up_info" style="@style/TextAppearance.Uikit.Body" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

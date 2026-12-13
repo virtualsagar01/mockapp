@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView.Outlined"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/serviceImage" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" />
+        <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/serviceTitleText" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_8sdp" android:maxLines="2" style="@style/TextAppearance.Uikit.Body2" />
+        <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/serviceDescriptionText" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_4sdp" android:maxLines="2" style="@style/TextAppearance.Uikit.Caption" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

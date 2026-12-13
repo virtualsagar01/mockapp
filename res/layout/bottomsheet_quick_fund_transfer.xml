@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/quick_p2p_text" style="@style/TextAppearance.Uikit.Headline4" />
+        <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/esewaIdTv" app:cet_floatingLabelText="@string/esewa_id" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEt" style="@style/Widget.Uikit.CustomEditText.Amount" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEt" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+        <include android:id="@id/submitClearButton" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/customToolbar" layout="@layout/custom_toolbar_new" />
+    <View android:id="@id/viewMain" android:background="@color/uikit_ec_color_appbar_bg_top" android:layout_width="fill_parent" android:layout_height="@dimen/_44sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/customToolbar" />
+    <androidx.core.widget.NestedScrollView android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginBottom="@dimen/_8sdp" app:layout_constraintBottom_toTopOf="@id/btnConfirm" app:layout_constraintEnd_toEndOf="@id/guidelineEnd" app:layout_constraintStart_toStartOf="@id/guidelineStart" app:layout_constraintTop_toTopOf="@id/viewMain" style="@style/Widget.Uikit.ScrollView">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent">
+            <com.google.android.material.card.MaterialCardView android:id="@id/cvMain" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/tvConfirmationTitle" android:text="@string/details_label" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvUpperInfo" android:layout_marginTop="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvConfirmationTitle" style="@style/Widget.Uikit.RecyclerView" />
+                    <com.google.android.material.divider.MaterialDivider android:id="@id/divider" android:layout_marginTop="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/rvUpperInfo" style="@style/Widget.Uikit.Divider" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvLowerInfo" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/divider" style="@style/Widget.Uikit.RecyclerView" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <include android:id="@id/layoutPaymentMethod" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_12sdp" android:layout_marginBottom="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/cvMain" layout="@layout/layout_saving_general_payment_method" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineStart" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_begin="@dimen/_16sdp" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineEnd" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_end="@dimen/_16sdp" />
+    <com.google.android.material.button.MaterialButton android:id="@id/btnConfirm" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" android:text="@string/confirm" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="@id/guidelineEnd" app:layout_constraintStart_toStartOf="@id/guidelineStart" style="@style/TextAppearance.Uikit.Button.Medium" />
+</androidx.constraintlayout.widget.ConstraintLayout>

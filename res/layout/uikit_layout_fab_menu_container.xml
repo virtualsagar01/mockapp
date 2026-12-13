@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/Widget.Uikit.NoClip.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/dimOverlay" android:background="#80000000" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.esewa.uikit.fabmenu.FabMenuView android:id="@id/fabMenuView" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_margin="@dimen/_16sdp" app:layout_constraintBottom_toTopOf="@id/fab" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="1.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="1.0" />
+    <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@id/fab" android:layout_marginBottom="@dimen/_16sdp" android:contentDescription="@string/uikit_menu" android:layout_marginEnd="@dimen/_16sdp" app:backgroundTint="@color/uikit_ec_color_primary" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_plus" style="@style/Widget.Uikit.FloatingActionButton.Circle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

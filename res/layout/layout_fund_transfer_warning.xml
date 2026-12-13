@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView app:cardBackgroundColor="@color/uikit_ec_color_info_bg_light" style="@style/Widget.Uikit.CardView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_info_text" android:gravity="center_vertical" android:id="@id/title" android:text="@string/notice" android:drawablePadding="@dimen/_8sdp" app:drawableStartCompat="@drawable/uikit_28dp_ic_info" app:drawableTint="@color/uikit_ec_color_info_text" style="@style/TextAppearance.Uikit.Headline5.SemiBold" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/body" android:layout_marginTop="@dimen/_10sdp" android:text="@string/send_money_warning_message" style="@style/TextAppearance.Uikit.Body2" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_info_text" android:id="@id/footer" android:background="@drawable/uikit_vd_rectangle_shape_medium" android:padding="@dimen/_8sdp" android:visibility="gone" android:layout_width="fill_parent" android:layout_marginTop="@dimen/uikit_margin_small" android:text="@string/send_money_warning_message_2" android:backgroundTint="@color/uikit_ec_color_secondary_bg_light" style="@style/TextAppearance.Uikit.Headline6.Italic" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

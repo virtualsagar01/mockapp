@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_marginTop="@dimen/_4sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/uploadContainer" android:background="@drawable/background_grey_bg_dotted_border" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toTopOf="@id/selectedContainer" app:layout_constraintDimensionRatio="H,13:4" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <androidx.appcompat.widget.AppCompatImageView android:padding="@dimen/_10sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/img_doc_placeholder" style="@style/wrap_content_match_parent" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:id="@id/placeholderMessageTv" android:padding="@dimen/_8sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/please_upload_a_photo_of_evidence_of_your_transaction" style="@style/TextAppearance.Uikit.Body2" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/selectedContainer" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="H,13:4" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/uploadContainer">
+        <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer1" app:shimmer_auto_start="false" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent">
+            <View android:background="@drawable/uikit_vd_shimmer_rectangle_medium_rounded_corner" style="@style/match_parent" />
+        </com.facebook.shimmer.ShimmerFrameLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/imageView" android:layout_margin="@dimen/_4sdp" android:adjustViewBounds="true" android:elevation="@dimen/_16sdp" android:outlineProvider="bounds" style="@style/wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:gravity="center_vertical" android:layout_gravity="end|center" android:id="@id/removeImageIv" android:text="@string/remove" android:drawablePadding="@dimen/_4sdp" android:layout_marginEnd="@dimen/_10sdp" app:drawableLeftCompat="@drawable/uikit_16dp_ic_cancel" app:drawableTint="@color/uikit_ec_color_text_dark" style="@style/TextAppearance.Uikit.Caption" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" style="@style/match_parent">
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollview" style="@style/match_parent">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+                <com.google.android.material.card.MaterialCardView android:id="@id/timerCard" android:visibility="gone" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <LinearLayout android:gravity="center_vertical" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                            <androidx.appcompat.widget.AppCompatImageView android:id="@id/infoIcon" android:visibility="gone" android:layout_width="@dimen/icon_size_small" android:layout_height="@dimen/icon_size_small" android:layout_marginEnd="@dimen/_8sdp" app:srcCompat="@drawable/uikit_28dp_ic_info" />
+                            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_16ssp" android:id="@id/counterLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Headline4" />
+                        </LinearLayout>
+                        <com.esewa.uikit.timer.Counter android:id="@id/counter" style="@style/match_parent_wrap_content" />
+                        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/voteButton" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" android:text="@string/vote_now_label" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/bannerCard" android:layout_marginTop="@dimen/layout_default_padding" app:contentPadding="0.0dip" style="@style/match_parent_wrap_content">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/bannerIV" android:adjustViewBounds="true" style="@style/match_parent_wrap_content" />
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/infoCard" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_16ssp" android:id="@id/aboutLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/about_label" style="@style/TextAppearance.Uikit.Headline4" />
+                        <LinearLayout android:id="@id/contentLayout" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <androidx.appcompat.widget.AppCompatTextView android:id="@id/descriptionTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Body" />
+                            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/contactItem" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/contact_label" style="@style/match_parent_wrap_content" />
+                            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/emailItem" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/email_label_text" style="@style/match_parent_wrap_content" />
+                            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/websiteItem" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/website" style="@style/match_parent_wrap_content" />
+                        </LinearLayout>
+                        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/expandCollapseButtonLayout" android:text="@string/view_more_text" app:icon="@drawable/uikit_28dp_ic_down_view_more" app:iconGravity="end" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/judgeCard" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/judges_title" style="@style/TextAppearance.Uikit.Headline5" />
+                        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/judgeRV" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/episodeCard" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <RelativeLayout android:layout_marginBottom="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+                            <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/episode_label" android:layout_centerVertical="true" android:layout_toStartOf="@id/viewAllButton" android:layout_alignParentStart="true" style="@style/TextAppearance.Uikit.Headline5" />
+                            <com.google.android.material.button.MaterialButton android:id="@id/viewAllButton" android:text="@string/view_all_text" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+                        </RelativeLayout>
+                        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/episodeRV" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/aboutProgressbar" android:visibility="gone" android:layout_margin="@dimen/_50sdp" style="@style/wrap_content" />
+                <LinearLayout android:id="@id/emptyStateLL" style="@style/Widget.App.EmptyState.Container">
+                    <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyMessage" android:text="@string/no_info_message" style="@style/Widget.App.EmptyState.Title" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</LinearLayout>

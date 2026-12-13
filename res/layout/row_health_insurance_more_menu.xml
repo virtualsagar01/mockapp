@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/uikit_ec_color_surface_bg" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_12sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_12sdp" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_12sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivIcon" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintBottom_toBottomOf="@id/llMoreMenuContent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/llMoreMenuContent" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivArrowRight" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_16dp_ic_right_grey" />
+    <LinearLayout android:id="@id/llMoreMenuContent" android:layout_width="@dimen/_0sdp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_16sdp" android:layout_marginEnd="@dimen/_4sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/ivArrowRight" app:layout_constraintStart_toEndOf="@id/ivIcon" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/tvTitle" style="@style/TextAppearance.Uikit.Body2" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:ellipsize="end" android:id="@id/tvSubTitle" android:maxLines="1" style="@style/TextAppearance.Uikit.SubCaption" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

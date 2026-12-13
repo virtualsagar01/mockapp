@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/messageTV" android:visibility="gone" android:layout_marginBottom="@dimen/layout_default_padding" android:text="@string/payment_already_done_msg" style="@style/match_parent_wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:nestedScrollingEnabled="false" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

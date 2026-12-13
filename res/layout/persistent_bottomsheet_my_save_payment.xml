@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/uikit_vd_surface_background_top_large_corner" android:paddingBottom="@dimen/_50sdp" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_height="fill_parent" android:elevation="@dimen/_8sdp" app:behavior_hideable="false" app:behavior_peekHeight="@dimen/peek_height_bottomsheet" app:gestureInsetBottomIgnored="true" app:layout_behavior="@string/bottom_sheet_behavior" app:layout_insetEdge="bottom" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/persistentViewStubFrame" android:clipChildren="false" android:clipToPadding="false" style="@style/match_parent">
+        <ViewStub android:id="@id/persistentViewStub" android:inflatedId="@id/persistentView" style="@style/match_parent_wrap_content" />
+    </FrameLayout>
+</FrameLayout>

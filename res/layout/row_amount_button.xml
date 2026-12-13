@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.button.MaterialButton android:id="@id/buttonAmountUnselected" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/uikit_margin_x_small" android:layout_marginRight="@dimen/uikit_margin_x_small" android:layout_marginHorizontal="@dimen/uikit_margin_x_small" style="@style/Widget.Uikit.Buttons.Primary.Outlined.Small" />
+    <com.google.android.material.button.MaterialButton android:id="@id/buttonAmountSelected" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/uikit_margin_x_small" android:layout_marginRight="@dimen/uikit_margin_x_small" android:layout_marginHorizontal="@dimen/uikit_margin_x_small" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small" />
+</FrameLayout>

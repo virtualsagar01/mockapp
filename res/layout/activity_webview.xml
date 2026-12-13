@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <com.google.android.material.card.MaterialCardView android:id="@id/warningMsgCV" android:visibility="gone" android:layout_margin="@dimen/_10sdp" style="@style/match_parent_wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconIV1" android:layout_width="@dimen/icon_size_small" android:layout_height="@dimen/icon_size_small" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/title" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_info" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/notice_title" app:layout_constraintLeft_toRightOf="@id/iconIV1" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/infoTV" android:layout_marginTop="@dimen/_8sdp" android:text="@string/warning_msg_cardload" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/title" style="@style/match_parent_wrap_content" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <FrameLayout style="@style/match_parent">
+        <WebView android:id="@id/webView" android:overScrollMode="never" style="@style/match_parent" />
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/progressBar" style="@style/wrap_content" />
+    </FrameLayout>
+</LinearLayout>

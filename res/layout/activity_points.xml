@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+        <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+        <com.google.android.material.tabs.TabLayout android:id="@id/navigationTabBar" style="@style/Widget.App.Tab.Vertical" />
+        <androidx.viewpager.widget.ViewPager android:id="@id/viewPager" style="@style/Widget.Uikit.ScrollView" />
+    </LinearLayout>
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:id="@id/addButton" android:visibility="gone" android:layout_margin="@dimen/_16sdp" android:text="@string/add_user_text" app:icon="@drawable/uikit_16dp_ic_plus" app:layout_anchor="@id/parentLL" app:layout_anchorGravity="end|bottom|center" style="@style/wrap_content" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

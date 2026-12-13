@@ -1,0 +1,71 @@
+.class public Lcom/bumptech/glide/load/model/ByteArrayLoader$StreamFactory;
+.super Ljava/lang/Object;
+.source "r8-map-id-af440316e7b988c2b9fd3d29947eb8fa88a0db4c59afb4eb31a48241ee927a4d"
+
+# interfaces
+.implements Lcom/bumptech/glide/load/model/ModelLoaderFactory;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/bumptech/glide/load/model/ByteArrayLoader;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "StreamFactory"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/bumptech/glide/load/model/ModelLoaderFactory<",
+        "[B",
+        "Ljava/io/InputStream;",
+        ">;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public final c(Lcom/bumptech/glide/load/model/MultiModelLoaderFactory;)Lcom/bumptech/glide/load/model/ModelLoader;
+    .locals 0
+
+    .line 1
+    new-instance p0, Lcom/bumptech/glide/load/model/ByteArrayLoader;
+
+    .line 2
+    .line 3
+    new-instance p1, Lcom/bumptech/glide/load/model/ByteArrayLoader$StreamFactory$1;
+
+    .line 4
+    .line 5
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-direct {p0, p1}, Lcom/bumptech/glide/load/model/ByteArrayLoader;-><init>(Lcom/bumptech/glide/load/model/ByteArrayLoader$Converter;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+.end method

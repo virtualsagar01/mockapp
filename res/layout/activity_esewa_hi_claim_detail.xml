@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolBar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" style="@style/match_parent_wrap_content" />
+    <include android:id="@id/policyDetail" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolBar" layout="@layout/layout_esewa_hi_policy_detail" style="@style/match_parent_wrap_content" />
+    <com.google.android.material.card.MaterialCardView android:layout_margin="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/policyDetail" style="@style/Widget.Uikit.CardView">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvClaimDetail" android:nestedScrollingEnabled="false" style="@style/Widget.Uikit.RecyclerView" />
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout android:orientation="vertical" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/usernameTv" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="visible" android:layout_marginTop="@dimen/_8sdp" app:lv_label="@string/title_username" app:lv_value="-" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/stbSpinner" android:visibility="visible" app:ms_floatingLabelText="@string/stb_number_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/packagesSpinner" android:visibility="gone" app:ms_floatingLabelText="@string/label_text_packages" style="@style/Widget.Uikit.MaterialSpinner" />
+            <LinearLayout android:orientation="vertical" android:id="@id/packageDetailsLayout" android:visibility="gone" style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:textAppearance="@style/TextAppearance.Uikit.Headline6" android:textStyle="bold" android:id="@id/packageDetailsRvTitle" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/label_text_package_details" style="@style/wrap_content_match_parent" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/packageDetailsRv" android:layout_marginBottom="@dimen/_16sdp" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="visible" android:layout_marginTop="@dimen/_8sdp" app:lv_label="@string/package_price_label" app:lv_value="0.0" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/emptyStateLL" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <LinearLayout android:gravity="start" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/nettv_worldcup_payment_message" style="@style/TextAppearance.Uikit.Body" />
+            <com.google.android.material.button.MaterialButton android:layout_gravity="center" android:id="@id/renewButton" android:layout_marginTop="@dimen/_8sdp" android:text="@string/proceed_button_text" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

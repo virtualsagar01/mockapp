@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_height="fill_parent" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <FrameLayout style="@style/match_parent">
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:padding="@dimen/_32sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/appCompatImageView3" android:layout_width="@dimen/_200sdp" android:layout_height="wrap_content" android:adjustViewBounds="true" app:srcCompat="@drawable/ic_img_router_no_net" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/appCompatTextView" android:layout_marginTop="@dimen/_32sdp" android:text="@string/you_are_currently_offline" style="@style/wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/appCompatTextView2" android:layout_marginTop="@dimen/_8sdp" android:text="@string/please_connect_to_network_and_try_again" style="@style/wrap_content" />
+                <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_width="wrap_content" android:layout_marginTop="@dimen/_40sdp" android:text="@string/connect_to_internet" style="@style/wrap_content" />
+            </LinearLayout>
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

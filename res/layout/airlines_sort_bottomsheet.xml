@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/titleTV" android:text="@string/sort_by_label" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/cancelButton" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline4.Bold" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/cancelButton" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.Icon.Cancel" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/lowestPriceTV" android:text="@string/lowest_price_label" style="@style/Widget.App.List.Clickable.TextView" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/highestPriceTV" android:text="@string/highest_price_label" style="@style/Widget.App.List.Clickable.TextView" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/shortestDurationTV" android:text="@string/shortest_duration_label" style="@style/Widget.App.List.Clickable.TextView" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/ascOrderTV" android:text="@string/ascending_order_label" style="@style/Widget.App.List.Clickable.TextView" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/descOrderTV" android:text="@string/descending_order_label" style="@style/Widget.App.List.Clickable.TextView" />
+</LinearLayout>

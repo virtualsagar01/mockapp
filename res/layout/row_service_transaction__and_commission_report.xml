@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/parentLL" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/shortNameTV" android:background="@drawable/background_shadow_round" android:layout_width="@dimen/_35sdp" android:layout_height="@dimen/_35sdp" android:layout_marginEnd="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Headline6" />
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/nameTV" style="@style/TextAppearance.Uikit.Headline6" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/esewaIdTV" style="@style/TextAppearance.Uikit.Body" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:background="@drawable/background_grey_rectangle_rounded_corner" android:padding="@dimen/_4sdp" android:layout_marginTop="@dimen/_10sdp" android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <LinearLayout android:gravity="center" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_marginEnd="@dimen/_16sdp" app:srcCompat="@drawable/uikit_28dp_ic_wallet" />
+                <LinearLayout android:gravity="bottom" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_9ssp" android:text="@string/txn_amt_text" style="@style/wrap_content" />
+                    <LinearLayout android:baselineAligned="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/npr_text" android:layout_marginEnd="@dimen/_2sdp" style="@style/TextAppearance.Uikit.Label" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/txnAmountTV" android:layout_width="fill_parent" style="@style/TextAppearance.Uikit.Headline4" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_marginEnd="@dimen/_16sdp" app:srcCompat="@drawable/uikit_28dp_ic_reward" />
+                <LinearLayout android:gravity="bottom" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_9ssp" android:id="@id/labelTV" android:text="@string/reward_text" style="@style/wrap_content" />
+                    <LinearLayout android:baselineAligned="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/npr_text" android:layout_marginEnd="@dimen/_2sdp" style="@style/TextAppearance.Uikit.Label" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/cashbackCollectibleAmtTV" style="@style/TextAppearance.Uikit.Headline6" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

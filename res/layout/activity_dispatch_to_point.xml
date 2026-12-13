@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <ScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/pointSpinner" app:cs_floatingLabelText="@string/point_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/startMobileNoEt" app:cet_floatingLabelText="@string/start_mobile_no_label_text" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/endMobileNoEt" app:cet_floatingLabelText="@string/end_mobile_no_label_text" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/totalSimEt" app:cet_floatingLabelText="@string/total_sim_label_text" style="@style/Widget.Uikit.CustomEditText.Number" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEt" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+            <include android:id="@id/buttons" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

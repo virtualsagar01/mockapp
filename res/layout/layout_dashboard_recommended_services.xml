@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_marginLeft="@dimen/uikit_margin_small" android:layout_marginTop="@dimen/uikit_margin_medium" android:layout_marginRight="@dimen/uikit_margin_small" android:layout_marginHorizontal="@dimen/uikit_margin_small" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvTitleRecommendedServices" android:layout_width="0.0dip" android:maxLines="1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvRecommendedServices" android:layout_marginTop="@dimen/uikit_margin_small" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvTitleRecommendedServices" style="@style/Widget.Uikit.RecyclerView.Horizontal" />
+</androidx.constraintlayout.widget.ConstraintLayout>

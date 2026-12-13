@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_4sdp" android:layout_marginBottom="@dimen/_2sdp" style="@style/Widget.Uikit.Divider" />
+    <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/tVDetail" app:lv_label_maxLines="2" app:lv_label_text_size="@dimen/_11sdp" app:lv_value_maxLines="4" app:lv_value_text_size="@dimen/_11sdp" style="@style/match_parent_wrap_content" />
+</LinearLayout>

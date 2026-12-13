@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/cardView" style="@style/Widget.Uikit.CardView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/depositoryParticipantsACTV" app:mat_floatingLabelText="@string/app_sip_depository_participants_label" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/clientIdET" android:hint="@string/app_sip_client_id_hint_label" android:maxLength="8" app:mat_floatingLabelText="@string/app_sip_client_id_label" style="@style/Widget.Uikit.MaterialEditText.Number" />
+            <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/schemeACTV" app:mat_floatingLabelText="@string/app_sip_scheme_label" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

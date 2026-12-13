@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/customerDetailsTV" android:visibility="gone" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/customer_details_title" style="@style/wrap_content_match_parent" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/displayRv" android:layout_marginBottom="@dimen/_8sdp" style="@style/match_parent_wrap_content" />
+        <com.google.android.material.divider.MaterialDivider android:id="@id/line" android:visibility="gone" style="@style/Widget.Uikit.Divider" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textStyle="bold" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/billDetailsTV" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" android:text="@string/bill_details_title" style="@style/wrap_content_match_parent" />
+        <LinearLayout android:background="@drawable/background_with_border" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <LinearLayout android:gravity="center_vertical" android:background="@color/uikit_ec_color_body_bg" android:padding="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/due_date_text" android:layout_weight="1.2" style="@style/table_layout_header_label_style" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/customFontTextView8" android:text="@string/bill_amount" style="@style/table_layout_header_label_style" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/rebateTH" android:text="@string/rebate_fine" style="@style/table_layout_header_label_style" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/customFontTextView12" android:text="@string/payable_amount" android:layout_weight="1.0" style="@style/table_layout_header_label_style" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/payableDetailRecView" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+        <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/advancePaymentCb" android:layout_marginTop="@dimen/_8sdp" android:text="@string/advance_payment_text" style="@style/Widget.Uikit.CheckBox" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountET" android:visibility="gone" style="@style/Widget.Uikit.CustomEditText.Amount" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalAmountTv" android:layout_marginTop="@dimen/_16sdp" app:lv_label="@string/amount_npr_text" app:lv_label_text_color="@color/uikit_ec_color_text_dark" app:lv_value_text_color="@color/uikit_ec_color_text_dark" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

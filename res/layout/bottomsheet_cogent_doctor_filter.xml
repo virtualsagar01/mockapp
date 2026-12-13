@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <RelativeLayout android:id="@id/codeLayout" style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/kycOfTv" android:text="@string/filter_by_label" android:layout_centerVertical="true" android:layout_toStartOf="@id/iconClose" android:layout_alignParentStart="true" style="@style/TextAppearance.Uikit.Headline4" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconClose" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        </RelativeLayout>
+        <LinearLayout android:id="@id/dialogParentLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/specializationAutocomplete" app:catv_floatingLabelText="@string/specialization_label" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/doctorAutocomplete" app:catv_floatingLabelText="@string/doctor_label" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/labelTV" android:text="@string/appointment_date_label" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/fromDate" android:layout_width="0.0dip" android:layout_marginTop="0.0dip" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" app:catv_hint="@string/from_text" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Calendar" />
+                <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/toDate" android:layout_width="0.0dip" android:layout_marginTop="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" app:catv_hint="@string/to_text" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Calendar" />
+            </LinearLayout>
+        </LinearLayout>
+        <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@color/uikit_ec_color_body_bg" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/detailCardView" android:visibility="gone" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/detailRecyclerView" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/chooseAmtCard" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp">
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="fill_parent" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/choose_amount_to_pay_label" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+            <com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup android:id="@id/rGroupCoverageChip" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_12sdp" app:dividerDrawable="@drawable/uikit_vd_divider_blank_space_medium" app:fbrg_checkedButton="@id/rBtnTotalAmount" app:flexWrap="nowrap" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/llCoverageLimitation" app:showDivider="middle" style="@style/match_parent_wrap_content">
+                <com.google.android.material.card.MaterialCardView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" android:layout_marginVertical="@dimen/_4sdp" app:cardBackgroundColor="@color/uikit_ec_color_secondary_bg_light" app:cardElevation="0.0dip" app:layout_flexGrow="1.0" app:layout_flexShrink="0.0" style="@style/Widget.Uikit.CardView.Small.NoPadding">
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:ellipsize="none" android:id="@id/rBtnTotalAmount" android:text="@string/total_amount_label" android:maxLines="1" style="@style/Widget.Uikit.RadioButton" />
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_4sdp" app:cardBackgroundColor="@color/uikit_ec_color_secondary_bg_light" app:cardElevation="0.0dip" app:layout_flexGrow="1.0" app:layout_flexShrink="0.0" style="@style/Widget.Uikit.CardView.Small.NoPadding">
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:ellipsize="none" android:id="@id/rBtnInterest" android:text="@string/interest_amount_label" android:maxLines="2" style="@style/Widget.Uikit.RadioButton" />
+                </com.google.android.material.card.MaterialCardView>
+            </com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup>
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/totalAmountET" android:visibility="gone" app:mat_minimum="5000" style="@style/Widget.Uikit.MaterialEditText.Amount.Decimal" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_16sdp" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecylerview" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountET" android:visibility="gone" app:cet_minimum="1" style="@style/Widget.Uikit.CustomEditText.Amount" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountToPayET" android:visibility="gone" style="@style/Widget.Uikit.MaterialEditText.Amount.Decimal" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" app:lv_value="@string/amount_default_text" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/rewardPoint" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/reward_point_label" app:lv_label_text_color="@color/uikit_ec_color_primary" app:lv_value="@string/default_amount_zero" app:lv_value_text_color="@color/uikit_ec_color_primary" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/appCompatTextView10" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/choose_depositor_type_label" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.google.android.material.tabs.TabLayout android:id="@id/tabIconSurfaceScrollableIndicator" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/appCompatTextView10" app:tabGravity="fill" app:tabMode="fixed" style="@style/Widget.Uikit.Tab.Icon.Surface.Scrollable.Indicator" />
+            <LinearLayout android:orientation="vertical" android:id="@id/tabContentLayout" android:padding="@dimen/_16sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tabIconSurfaceScrollableIndicator">
+                <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/checkRB" android:text="@string/self_depositor_label" style="@style/Widget.Uikit.CheckBox" />
+                <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/depositorEditText" android:hint="@string/enter_depositors_name_hint" android:imeOptions="actionNext" app:mat_floatingLabelText="@string/depositor_name_text" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+                <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/mobileNumberEditText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/hint_enter_mobile_number" android:imeOptions="actionNext" app:mat_floatingLabelText="@string/mobile_number_label_text" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+                <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/emailEditText" android:hint="@string/uikit_enter_email_hint_text" android:imeOptions="actionNext" app:mat_floatingLabelText="@string/email_label_text" style="@style/Widget.Uikit.MaterialEditText.Email" />
+                <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/relationEditText" android:hint="@string/enter_relation_hint" android:imeOptions="actionDone" app:mat_floatingLabelText="@string/relation_text" style="@style/Widget.Uikit.MaterialEditText" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

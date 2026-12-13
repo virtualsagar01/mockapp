@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" />
+    <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center_horizontal" android:id="@id/progressBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_30sdp" android:indeterminate="true" />
+    <FrameLayout android:id="@id/container" android:visibility="gone" style="@style/Widget.Uikit.NoClip">
+        <View android:id="@id/bg_toolbar" style="@style/Widget.Uikit.Toolbar.Overhang" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/declineCard" android:visibility="gone" android:layout_marginLeft="@dimen/uikit_margin_medium" android:layout_marginRight="@dimen/uikit_margin_medium" android:layout_marginHorizontal="@dimen/uikit_margin_medium" app:layout_anchor="@id/bg_toolbar" app:layout_anchorGravity="bottom" style="@style/match_parent_wrap_content">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <RelativeLayout android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/fundTypeIcon" android:layout_width="@dimen/icon_size_small" android:layout_height="@dimen/icon_size_small" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/_8sdp" app:srcCompat="@drawable/uikit_28dp_multi_ic_info_filled" />
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center" android:id="@id/fundTypeText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/decline_request_title_text" android:layout_centerVertical="true" android:layout_toEndOf="@id/fundTypeIcon" style="@style/TextAppearance.Uikit.Headline5" />
+                </RelativeLayout>
+                <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center" android:id="@id/bodyMessage" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/decline_request_body_text" style="@style/TextAppearance.Uikit.Body" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEditText" android:layout_marginTop="@dimen/_10sdp" app:cet_hint="@string/enter_remark_hint_text" app:cet_maxLength="150" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+                <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:id="@id/errorMessageCard" android:visibility="gone" android:layout_marginLeft="@dimen/_10sdp" android:layout_marginTop="@dimen/_2sdp" android:layout_marginRight="@dimen/_10sdp" android:layout_marginBottom="@dimen/_2sdp" app:contentPaddingBottom="@dimen/_16sdp" app:layout_anchor="@id/bg_toolbar" app:layout_anchorGravity="bottom" style="@style/match_parent">
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/errorMsgImage" app:srcCompat="@drawable/ic_es_statement" style="@style/Widget.App.EmptyState.Image" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/errorText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Headline5" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/subErrorText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/use_request_money_msg" style="@style/TextAppearance.Uikit.Caption" />
+                <com.google.android.material.button.MaterialButton android:id="@id/stRedirectButton" android:layout_marginTop="@dimen/_8sdp" android:text="@string/request_now_btn_text" style="@style/Widget.Uikit.Buttons.Primary.Contained.Light" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </FrameLayout>
+</LinearLayout>

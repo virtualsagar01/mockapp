@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:padding="@dimen/layout_default_padding" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/referral_details_filter_label" style="@style/TextAppearance.Uikit.Headline4" />
+    <com.google.android.material.divider.MaterialDivider android:layout_marginBottom="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+    <include android:id="@id/calendar" layout="@layout/from_to_date_layout" />
+    <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+</LinearLayout>

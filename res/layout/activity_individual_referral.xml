@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/uikit_ec_color_card_bg" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_above="@id/buttonsLL" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/_150sdp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/ic_confirmation_invite_bg" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_15ssp" android:textStyle="bold" android:layout_gravity="center_horizontal" android:layout_marginTop="@dimen/_8sdp" android:text="@string/invite" style="@style/wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_17ssp" android:layout_gravity="center_horizontal" android:id="@id/inviteeNameTV" style="@style/wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:gravity="center_horizontal" android:id="@id/someTV" android:layout_marginLeft="@dimen/_10sdp" android:layout_marginTop="@dimen/_7sdp" android:layout_marginRight="@dimen/_10sdp" style="@style/match_parent_wrap_content" />
+        <View android:layout_gravity="center_horizontal" android:id="@id/line" android:background="@color/uikit_ec_color_primary" android:visibility="gone" android:layout_width="@dimen/_8sdp" android:layout_height="@dimen/_2sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:gravity="center_horizontal" android:id="@id/additionalTV" android:visibility="gone" android:layout_marginLeft="@dimen/_10sdp" android:layout_marginTop="@dimen/_7sdp" android:layout_marginRight="@dimen/_10sdp" style="@style/match_parent_wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/referStagesRV" android:layout_marginTop="@dimen/_8sdp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/buttonsLL" android:layout_alignParentBottom="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <com.google.android.material.button.MaterialButton android:id="@id/negButton" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:text="@string/cancel_placeholder" android:layout_weight="1.0" android:layout_marginHorizontal="@dimen/_4sdp" style="@style/Widget.Uikit.Buttons.White.Contained" />
+        <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:text="@string/send_invitation" android:layout_weight="1.0" android:backgroundTint="@color/uikit_color_referral_status_available" android:layout_marginHorizontal="@dimen/_4sdp" style="@style/Widget.Uikit.Buttons.Secondary.Contained" />
+    </LinearLayout>
+</RelativeLayout>

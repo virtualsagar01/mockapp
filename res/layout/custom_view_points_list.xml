@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/parentLL" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/_5sdp" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/_5sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/shortNameTV" android:background="@drawable/background_shadow_round" android:layout_width="@dimen/_35sdp" android:layout_height="@dimen/_35sdp" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Headline6" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/esewaIdTV" android:layout_centerInParent="true" android:layout_toStartOf="@id/statusTag" android:layout_toEndOf="@id/shortNameTV" style="@style/TextAppearance.Uikit.Headline6" />
+            <com.esewa.uikit.tag.TagView android:id="@id/statusTag" android:layout_alignBaseline="@id/esewaIdTV" android:layout_centerInParent="true" android:layout_alignParentEnd="true" style="@style/Widget.Uikit.TagView" />
+        </RelativeLayout>
+        <LinearLayout android:layout_marginStart="@dimen/_35sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/requestedDate" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:lv_label="@string/requested_date_text" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/expiryDate" android:padding="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_weight="1.0" app:lv_label="@string/expiry_date_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingTop="@dimen/uikit_margin_medium" android:paddingBottom="@dimen/uikit_margin_medium" android:paddingVertical="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/optionCashPoint" style="@style/Widget.App.List.Clickable.Background">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:srcCompat="@drawable/uikit_28dp_ic_cash_points" />
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/cashpoint_title" android:layout_marginStart="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Body2" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/optionEsewaRemit" style="@style/Widget.App.List.Clickable.Background">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:srcCompat="@drawable/uikit_28dp_ic_remit_agent" />
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/esewa_remit_agents_label" android:layout_marginStart="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Body2" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/optionHelp" style="@style/Widget.App.List.Clickable.Background">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:srcCompat="@drawable/uikit_28dp_ic_help" />
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/help_amp_faq" android:layout_marginStart="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Body2" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/optionTariff" style="@style/Widget.App.List.Clickable.Background">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:srcCompat="@drawable/uikit_28dp_ic_esewa_tarrifs" />
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/title_esewa_tariff" android:layout_marginStart="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Body2" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/optionSettings" style="@style/Widget.App.List.Clickable.Background">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:srcCompat="@drawable/uikit_28dp_ic_settings" />
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/title_settings" android:layout_marginStart="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Body2" />
+    </LinearLayout>
+    <com.google.android.material.divider.MaterialDivider android:id="@id/line" android:visibility="gone" android:elevation="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+    <LinearLayout android:id="@id/logOut" android:visibility="gone" style="@style/Widget.App.List.Clickable.Background">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:srcCompat="@drawable/uikit_28dp_ic_logout" />
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/item_title_logout" android:layout_marginStart="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Body2" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/developerOptionsSettings" android:visibility="gone" style="@style/Widget.App.List.Clickable.Background">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/developerOptionsSettingsIcon" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:lottie_autoPlay="true" app:lottie_loop="true" app:lottie_rawRes="@raw/lottie_android_mascot" />
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/developer_options" android:layout_marginStart="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Body2" />
+    </LinearLayout>
+</LinearLayout>

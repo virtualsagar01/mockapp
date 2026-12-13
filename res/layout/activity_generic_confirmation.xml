@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecylerview" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerPackage" app:cs_floatingLabelText="@string/package_gham_power_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerSubPackage" android:visibility="gone" app:cs_floatingLabelText="@string/tarrif_label" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountET" android:visibility="gone" app:cet_floatingLabelText="@string/amount_label_text" app:cet_text="@string/zero_text" style="@style/Widget.Uikit.CustomEditText.Amount" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" app:lv_value="@string/amount_default_text" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

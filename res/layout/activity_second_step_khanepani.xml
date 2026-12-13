@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecylerview" style="@style/match_parent_wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/billDetailsTV" android:layout_marginTop="@dimen/_16sdp" android:text="@string/bill_details_title" style="@style/TextAppearance.Uikit.Headline6.SemiBold" />
+        <LinearLayout android:id="@id/table" android:background="@drawable/background_with_border" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <LinearLayout android:id="@id/headerStatement" android:background="@color/uikit_ec_color_body_bg" android:paddingLeft="@dimen/_4sdp" android:paddingRight="@dimen/_4sdp" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/description_text" android:layout_weight="2.0" style="@style/Widget.Uikit.Table.Header.Small" />
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/amount_label" android:textAlignment="center" style="@style/Widget.Uikit.Table.Header.Small" />
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/date" android:layout_weight="1.3" android:textAlignment="textEnd" style="@style/Widget.Uikit.Table.Header.Small" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/headerMonthlyDetail" android:background="@color/uikit_ec_color_body_bg" android:paddingLeft="@dimen/_4sdp" android:paddingRight="@dimen/_4sdp" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/date" android:layout_weight="2.0" style="@style/Widget.Uikit.Table.Header.Small" />
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/amt_label" android:textAlignment="textEnd" style="@style/Widget.Uikit.Table.Header.Small" />
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/rebate_or_fine" android:layout_weight="1.2" android:textAlignment="textEnd" style="@style/Widget.Uikit.Table.Header.Small" />
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/total_amt" android:textAlignment="textEnd" style="@style/Widget.Uikit.Table.Header.Small" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/statementRecyclerView" style="@style/Widget.Uikit.RecyclerView" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/form" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/advancePaymentCb" android:visibility="gone" android:text="@string/advance_payment_text" style="@style/Widget.Uikit.CheckBox" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/spinnerPackage" android:visibility="gone" app:ms_floatingLabelText="@string/pay_upto_label" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountET" android:visibility="gone" style="@style/Widget.Uikit.CustomEditText.Amount.Decimal" />
+        </LinearLayout>
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalAmountTv" android:layout_marginTop="@dimen/_16sdp" app:lv_label="@string/amount_npr_text" app:lv_label_style="bold" app:lv_label_text_color="@color/uikit_ec_color_text_dark" app:lv_value_style="bold" app:lv_value_text_color="@color/uikit_ec_color_text_dark" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

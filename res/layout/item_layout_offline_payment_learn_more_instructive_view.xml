@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/learnMoreInstructiveTitleTV" android:layout_width="fill_parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline4" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/learnMoreInstructiveRV" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintTop_toBottomOf="@id/learnMoreInstructiveTitleTV" style="@style/Widget.Uikit.RecyclerView" />
+</androidx.constraintlayout.widget.ConstraintLayout>

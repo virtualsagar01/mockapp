@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.flexbox.FlexboxLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:flexWrap="wrap"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/linearLayoutOne" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <com.esewa.uikit.checkbox.CustomCheckbox android:gravity="start" android:id="@id/earlyMorningCB" android:layout_width="0.0dip" android:text="@string/early_morning_label" android:layout_weight="1.0" android:drawableStart="@drawable/uikit_28dp_ic_early_morning" android:layout_marginEnd="@dimen/_8sdp" style="@style/Widget.Uikit.CheckBox.Button.Icon" />
+        <com.esewa.uikit.checkbox.CustomCheckbox android:gravity="start" android:id="@id/morningCB" android:layout_width="0.0dip" android:text="@string/morning_label" android:layout_weight="1.0" android:drawableStart="@drawable/uikit_28dp_ic_morning" style="@style/Widget.Uikit.CheckBox.Button.Icon" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/linearLayoutTwo" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <com.esewa.uikit.checkbox.CustomCheckbox android:gravity="start" android:id="@id/afternoonCB" android:layout_width="0.0dip" android:text="@string/afternoon_label" android:layout_weight="1.0" android:drawableStart="@drawable/uikit_28dp_ic_afternoon" android:layout_marginEnd="@dimen/_8sdp" style="@style/Widget.Uikit.CheckBox.Button.Icon" />
+        <com.esewa.uikit.checkbox.CustomCheckbox android:gravity="start" android:id="@id/eveningCB" android:layout_width="0.0dip" android:text="@string/evening_label" android:layout_weight="1.0" android:drawableStart="@drawable/uikit_28dp_ic_evening" style="@style/Widget.Uikit.CheckBox.Button.Icon" />
+    </LinearLayout>
+</com.google.android.flexbox.FlexboxLayout>

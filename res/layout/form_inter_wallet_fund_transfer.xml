@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/infoCard" style="@style/Widget.Uikit.NoClip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CountryCodeCustomEditText android:id="@id/walletIdEditText" android:nextFocusLeft="@id/esewaId" android:nextFocusUp="@id/esewaId" app:cccet_floatingLabelText="@string/mobile_number_label_text" app:cccet_hint="@string/mobile_number_label_text" app:cccet_isRequired="true" app:cccet_maxLength="10" style="@style/Widget.Uikit.CountryCodeCustomEditText.ContactPicker" />
+        <LinearLayout android:gravity="center_vertical" android:id="@id/productChip" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_success_bg_light" android:paddingLeft="@dimen/_8sdp" android:paddingTop="@dimen/_4sdp" android:paddingRight="@dimen/_8sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" android:layout_width="wrap_content" android:layout_marginTop="@dimen/_minus10sdp" android:paddingHorizontal="@dimen/_8sdp" android:paddingVertical="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.google.android.material.imageview.ShapeableImageView android:id="@id/productChipIcon" android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" app:srcCompat="@drawable/uikit_ic_placeholder_square_transparent" style="@style/Widget.Uikit.ShapeableImageView.CornerSmall" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_success_text" android:id="@id/productChipText" android:layout_marginStart="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Caption" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountEditText" android:hint="@string/enter_amount_hint" style="@style/Widget.Uikit.MaterialEditText.Amount.Decimal" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/purposeAtv" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/purpose_label_text" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/purposeProgress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/productRv" app:layoutManager="androidx.recyclerview.widget.StaggeredGridLayoutManager" app:spanCount="2" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/purposeSpinner" android:visibility="gone" app:cs_floatingLabelText="@string/purpose_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEdittext" android:focusable="true" android:focusableInTouchMode="true" android:inputType="text" android:imeOptions="actionDone" app:cet_maxLength="100" app:cet_regex="@string/regex_characters_3_100" style="@style/Widget.Uikit.CustomEditText.Remarks.Alphanumeric.Multiline" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <com.google.android.material.card.MaterialCardView android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_13ssp" android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/tvAirlinesBody" android:text="@string/airlines_help_body" style="@style/match_parent_wrap_content" />
+            </com.google.android.material.card.MaterialCardView>
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvAirlinesHeading" android:paddingTop="@dimen/_10sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerViewPreBook" style="@style/match_parent_wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvAirlinesMidHeading" android:paddingTop="@dimen/_10sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerViewPostBook" style="@style/match_parent_wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvAirlinesChanges" android:paddingTop="@dimen/_10sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerViewChanges" style="@style/match_parent_wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvAirlinesCashback" android:paddingTop="@dimen/_10sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerViewCashback" style="@style/match_parent_wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvAirlinesRefund" android:paddingTop="@dimen/_10sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerViewRefund" android:layout_marginBottom="@dimen/_5sdp" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

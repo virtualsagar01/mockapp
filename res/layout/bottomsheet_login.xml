@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <RelativeLayout android:gravity="center_vertical" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/headerText" android:paddingLeft="@dimen/_4sdp" android:paddingRight="@dimen/_4sdp" android:layout_width="fill_parent" android:text="@string/login_to_continue_text" android:layout_centerVertical="true" android:paddingHorizontal="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Headline4" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/closeButton" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        </RelativeLayout>
+        <include android:id="@id/tabLayoutInclude" layout="@layout/layout_login_tab" />
+        <View android:id="@id/divider" android:background="@color/uikit_ec_color_body_bg" android:layout_width="fill_parent" android:layout_height="@dimen/_1sdp" android:layout_marginBottom="@dimen/_14sdp" />
+        <LinearLayout android:id="@id/relative_layout1" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/emailId" android:visibility="gone" android:nextFocusLeft="@id/esewaId" android:nextFocusUp="@id/esewaId" app:cet_floatingLabelText="@string/email_address_text" style="@style/Widget.Uikit.CustomEditText.Email" />
+            <com.esewa.uikit.textfield.custom.CountryCodeCustomEditText android:id="@id/esewaId" android:nextFocusLeft="@id/esewaId" android:nextFocusUp="@id/esewaId" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cccet_floatingLabelText="@string/mobile_number_text" app:cccet_hint="Mobile Number" app:cccet_isRequired="true" style="@style/Widget.Uikit.CountryCodeCustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/edittextPassword" style="@style/Widget.Uikit.CustomEditText.MpinPassword" />
+            <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/rememberEsewaId" android:checked="true" android:text="@string/remember_esewa_id_text" style="@style/Widget.Uikit.CheckBox" />
+            <include android:id="@id/buttons" layout="@layout/proceed_clear_button_layout" />
+            <LinearLayout android:gravity="center_horizontal" android:id="@id/biometricLl" android:paddingBottom="@dimen/_8sdp" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/biometricIcon" android:layout_width="@dimen/_35sdp" android:layout_height="@dimen/_35sdp" android:contentDescription="@string/description_biometric_icon" app:srcCompat="@drawable/uikit_28dp_ic_finger_print" />
+                <androidx.appcompat.widget.AppCompatTextView android:textAppearance="?android:textAppearanceSmall" android:layout_gravity="center_vertical" android:id="@id/biometric_status" android:text="@string/biometric_touch_hint" android:layout_marginStart="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Body" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center_horizontal" android:layout_marginTop="@dimen/_10sdp" android:text="@string/no_esewa_account_label" style="@style/TextAppearance.Uikit.Body" />
+            <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/registerTv" android:text="@string/register_text" style="@style/Widget.Uikit.Buttons.Primary.Text" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

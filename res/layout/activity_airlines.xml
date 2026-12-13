@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/textView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="setTabSelection" />
+    <include android:id="@id/layoutCustomToolbarNew" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_manage_booking" />
+    <androidx.core.widget.NestedScrollView android:layout_height="0.0dip" app:layout_constraintBottom_toTopOf="@id/bottomAppBar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layoutCustomToolbarNew" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip">
+            <FrameLayout style="@style/Widget.Uikit.NoClip">
+                <View android:id="@id/bg_toolbar" style="@style/Widget.Uikit.Toolbar.Overhang" />
+                <com.google.android.material.card.MaterialCardView android:id="@id/detailsCard" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/layout_default_padding" android:backgroundTint="@color/uikit_ec_color_card_bg" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/Widget.Uikit.CardView">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <LinearLayout android:id="@id/tabNew" android:background="@drawable/uikit_background_grey_round_medium_corner" android:padding="@dimen/_4sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_card_bg" android:gravity="center" android:id="@id/oneWayTab" android:background="@drawable/uikit_background_green_color_medium_corner" android:paddingLeft="@dimen/_12sdp" android:paddingTop="@dimen/_10sdp" android:paddingRight="@dimen/_12sdp" android:paddingBottom="@dimen/_10sdp" android:text="@string/flight_one_way_label" android:layout_weight="1.0" android:paddingHorizontal="@dimen/_12sdp" android:paddingVertical="@dimen/_10sdp" style="@style/TextAppearance.Uikit.Body2.Medium" />
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/roundTripTab" android:paddingLeft="@dimen/_12sdp" android:paddingTop="@dimen/_10sdp" android:paddingRight="@dimen/_12sdp" android:paddingBottom="@dimen/_10sdp" android:text="@string/flight_two_way_label" android:layout_weight="1.0" android:paddingHorizontal="@dimen/_12sdp" android:paddingVertical="@dimen/_10sdp" style="@style/TextAppearance.Uikit.Body2.Medium" />
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/mountainTab" android:paddingLeft="@dimen/_12sdp" android:paddingTop="@dimen/_10sdp" android:paddingRight="@dimen/_12sdp" android:paddingBottom="@dimen/_10sdp" android:text="@string/label_mountain" android:layout_weight="1.0" android:paddingHorizontal="@dimen/_12sdp" android:paddingVertical="@dimen/_10sdp" style="@style/TextAppearance.Uikit.Body2.Medium" />
+                        </LinearLayout>
+                        <androidx.fragment.app.FragmentContainerView android:id="@id/frameLayout" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </FrameLayout>
+            <com.google.android.material.button.MaterialButton android:id="@id/searchButton" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:text="Find Flights" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/Widget.Uikit.NoClip">
+                <com.google.android.material.card.MaterialCardView android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="W,4:2" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView.NoPadding">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/sastoTicketsIV" app:srcCompat="@drawable/uikit_ic_placeholder_landscape" style="@style/match_parent" />
+                </com.google.android.material.card.MaterialCardView>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <FrameLayout android:id="@id/plotlineWidgetContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.google.android.material.bottomappbar.BottomAppBar android:layout_gravity="bottom" android:id="@id/bottomAppBar" android:layout_alignParentBottom="true" android:contentInsetStart="0.0dip" android:contentInsetEnd="0.0dip" android:contentInsetLeft="0.0dip" android:contentInsetRight="0.0dip" android:backgroundTint="@color/uikit_ec_color_card_bg" app:contentInsetEnd="0.0dip" app:contentInsetLeft="0.0dip" app:contentInsetRight="0.0dip" app:contentInsetStart="0.0dip" app:hideOnScroll="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/match_parent_wrap_content">
+        <LinearLayout android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <LinearLayout android:gravity="center" android:id="@id/searchFlightIcon" android:background="?android:selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <LinearLayout android:gravity="center" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/icon_size" android:layout_height="@dimen/icon_size" android:layout_marginTop="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" android:layout_marginVertical="@dimen/_4sdp" app:srcCompat="@drawable/ic_flight_search_bottom_nav_item" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_search_flight" style="@style/TextAppearance.Uikit.Caption.Medium" />
+                </LinearLayout>
+                <View android:background="@drawable/selected_tab_indicator" android:layout_width="fill_parent" android:layout_height="@dimen/_4sdp" android:layout_marginTop="@dimen/_4sdp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:id="@id/myTicketIcon" android:background="?android:selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <LinearLayout android:gravity="center" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/icon_size" android:layout_height="@dimen/icon_size" android:layout_marginTop="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" android:layout_marginVertical="@dimen/_4sdp" app:srcCompat="@drawable/uikit_28dp_ic_ticket" style="@style/Widget.ProductImageView" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/my_flights_title" style="@style/TextAppearance.Uikit.Caption.Medium" />
+                </LinearLayout>
+                <Space android:layout_width="fill_parent" android:layout_height="@dimen/_8sdp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:id="@id/flightStatusIcon" android:background="?android:selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <LinearLayout android:gravity="center" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/icon_size" android:layout_height="@dimen/icon_size" android:layout_marginTop="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" android:layout_marginVertical="@dimen/_4sdp" app:srcCompat="@drawable/uikit_28dp_ic_domestic_airline" style="@style/Widget.ProductImageView" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_flight_status" style="@style/TextAppearance.Uikit.Caption.Medium" />
+                </LinearLayout>
+                <Space android:layout_width="fill_parent" android:layout_height="@dimen/_8sdp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:id="@id/moreMenuIcon" android:background="?android:selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <LinearLayout android:gravity="center" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/icon_size" android:layout_height="@dimen/icon_size" android:layout_marginTop="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" android:layout_marginVertical="@dimen/_4sdp" app:srcCompat="@drawable/uikit_28dp_ic_airline_more" style="@style/Widget.ProductImageView" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_more" style="@style/TextAppearance.Uikit.Caption.Medium" />
+                </LinearLayout>
+                <Space android:layout_width="fill_parent" android:layout_height="@dimen/_8sdp" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.bottomappbar.BottomAppBar>
+</androidx.constraintlayout.widget.ConstraintLayout>

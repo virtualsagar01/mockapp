@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView app:contentPadding="0.0dip" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/parentLayout" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.pageheader.title.TitlePageHeader android:enabled="true" android:id="@id/titleInsuredDetails" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/insured_details" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/insurance" app:mat_floatingLabelText="@string/insurance_label_text" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+            <androidx.appcompat.widget.LinearLayoutCompat style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/isInsurerCb" android:text="@string/is_insurer_text" style="@style/Widget.Uikit.CheckBox" />
+                <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@id/insurerProgressBar" android:visibility="gone" android:indeterminate="true" app:indicatorInset="@dimen/_10sdp" app:indicatorSize="@dimen/_16sdp" app:trackCornerRadius="@dimen/_1sdp" app:trackThickness="@dimen/_2sdp" style="@style/wrap_content" />
+            </androidx.appcompat.widget.LinearLayoutCompat>
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/vehicleOwnerName" android:hint="@string/owner_name_placeholder" app:mat_floatingLabelText="@string/vehicle_owner_name_label" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/mobileNumber" android:hint="@string/mobile_number_placeholder" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/emailET" android:hint="@string/email_address_placeholder" style="@style/Widget.Uikit.MaterialEditText.Email" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/ownerAddress" android:hint="@string/address_placeholder" app:mat_floatingLabelText="@string/address_label" style="@style/Widget.Uikit.MaterialEditText.Address" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/fatherName" android:hint="@string/father_name_placeholder" app:mat_floatingLabelText="@string/father_name_text" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/motherName" android:hint="@string/mother_name_placeholder" app:mat_floatingLabelText="@string/mother_name_label" app:mat_isRequired="false" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/grandFatherName" android:hint="@string/grandfather_name_placeholder" app:mat_floatingLabelText="@string/grandfather_name_text" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/panNumber" android:hint="@string/pan_number_placeholder" android:digits="@string/digits_numbers" app:mat_isRequired="false" style="@style/Widget.Uikit.MaterialEditText.Pan" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/documentTypeSpinner" app:ms_floatingLabelText="@string/document_type_text" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/documentNoEt" android:visibility="gone" android:hint="@string/number_placeholder" style="@style/Widget.Uikit.MaterialEditText.Document" />
+        </LinearLayout>
+        <com.google.android.material.divider.MaterialDivider android:layout_marginBottom="@dimen/_12sdp" style="@style/Widget.Uikit.Divider" />
+        <com.esewa.uikit.pageheader.title.TitlePageHeader android:enabled="true" android:id="@id/titleVehicleDetials" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/vehicle_details" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/vehicleCategorySpinner" app:ms_floatingLabelText="@string/category_label" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/vehicleManufacturerSpinner" app:ms_floatingLabelText="@string/manufacturer_label" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/vehicleModelSpinner" app:ms_floatingLabelText="@string/model_label" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/registrationTypeSpinner" app:ms_floatingLabelText="@string/registration_type" style="@style/Widget.Uikit.MaterialSpinner" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTv" android:paddingTop="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

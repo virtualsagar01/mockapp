@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolBar" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/layout_saving_custom_toolbar" />
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolBar">
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:layout_width="0.0dip" android:layout_height="0.0dip" style="@style/Widget.Uikit.ScrollView">
+            <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent">
+                <LinearLayout android:id="@id/llSchemes" android:background="@color/uikit_ec_color_surface_bg" android:paddingLeft="@dimen/_10sdp" android:paddingRight="@dimen/_10sdp" android:paddingBottom="@dimen/_16sdp" android:paddingHorizontal="@dimen/_10sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <include android:id="@id/layoutSavingOverview" android:visibility="gone" layout="@layout/layout_saving_graphical_overview" />
+                    <include android:id="@id/layoutMultipleScheme" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" layout="@layout/layout_saving_multiple_scheme" />
+                    <LinearLayout android:id="@id/singleSchemeLayout" android:visibility="gone" android:layout_marginLeft="@dimen/_6sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginRight="@dimen/_6sdp" android:layout_marginHorizontal="@dimen/_6sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvTitleSavingScheme" android:layout_marginBottom="@dimen/_12sdp" android:text="@string/app_saving_title_choose_scheme" style="@style/TextAppearance.Uikit.Headline5.SemiBold" />
+                        <include android:id="@id/rowIndividualScheme" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/row_saving_saving_plans" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:background="@color/uikit_ec_color_surface_bg" android:padding="@dimen/_16sdp" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_12sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/llSchemes" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <androidx.appcompat.widget.AppCompatTextView android:layout_width="0.0dip" android:text="@string/app_saving_saving_history_label" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Body2.Medium" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_success_text" android:gravity="end" android:id="@id/viewMoreBtn" android:visibility="gone" android:text="@string/app_saving_tv_view_all" style="@style/TextAppearance.Uikit.Body2.Medium" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:id="@id/llEmptyView" android:visibility="gone" android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/uikit_ic_es_empty_box" style="@style/Widget.App.EmptyState.Image" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_marginTop="@dimen/_16sdp" android:text="@string/app_saving_sub_title_empty_view" style="@style/TextAppearance.Uikit.Body2.Medium" />
+                    </LinearLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/statementOuterRecyclerView" android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.RecyclerView" />
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,47 @@
+.class public final synthetic Lcom/google/mlkit/common/internal/zzd;
+.super Ljava/lang/Object;
+.source "r8-map-id-af440316e7b988c2b9fd3d29947eb8fa88a0db4c59afb4eb31a48241ee927a4d"
+
+# interfaces
+.implements Lcom/google/firebase/components/ComponentFactory;
+
+
+# virtual methods
+.method public final create(Lcom/google/firebase/components/ComponentContainer;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    new-instance p0, Lcom/google/mlkit/common/sdkinternal/ExecutorSelector;
+
+    .line 2
+    .line 3
+    const-class v0, Lcom/google/mlkit/common/sdkinternal/MlKitThreadPool;
+
+    .line 4
+    .line 5
+    invoke-interface {p1, v0}, Lcom/google/firebase/components/ComponentContainer;->getProvider(Ljava/lang/Class;)Lcom/google/firebase/inject/Provider;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    invoke-direct {p0, p1}, Lcom/google/mlkit/common/sdkinternal/ExecutorSelector;-><init>(Lcom/google/firebase/inject/Provider;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-object p0
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+.end method

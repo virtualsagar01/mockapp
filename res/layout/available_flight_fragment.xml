@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:padding="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.NoClip">
+        <LinearLayout android:id="@id/emptyStateLL" android:layout_marginTop="@dimen/_7sdp" style="@style/Widget.App.EmptyState.Container">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/image" android:layout_marginTop="@dimen/_60sdp" app:srcCompat="@drawable/ic_es_airlines" style="@style/Widget.App.EmptyState.Image" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/title" android:text="@string/no_flight_found_title" style="@style/Widget.App.EmptyState.Title" />
+            <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_flight_found_body" style="@style/Widget.App.EmptyState.Body" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/searchRV" style="@style/Widget.Uikit.RecyclerView" />
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/progressbar" android:visibility="gone" android:layout_margin="@dimen/_50sdp" style="@style/wrap_content" />
+    </FrameLayout>
+</androidx.core.widget.NestedScrollView>

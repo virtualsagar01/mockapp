@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/custom_toolbar_new" />
+    <LinearLayout app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+        <com.google.android.material.card.MaterialCardView app:cardElevation="0.0dip" app:contentPaddingBottom="@dimen/_8sdp" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+            <LinearLayout android:layout_marginLeft="@dimen/uikit_margin_medium" android:layout_marginRight="@dimen/uikit_margin_medium" android:layout_marginHorizontal="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                    <com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup android:id="@id/rGroupStatusChip" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_8sdp" app:dividerDrawable="@drawable/uikit_vd_divider_blank_space_medium" app:fbrg_checkedButton="@id/rBtnAll" app:flexWrap="wrap" app:layout_constraintEnd_toStartOf="@id/quickTrxnDivider" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:showDivider="middle" style="@style/match_parent_wrap_content">
+                        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/rBtnAll" android:text="@string/all" style="@style/Widget.Uikit.RadioButton.Button" />
+                        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/rBtnActive" android:text="@string/title_active" style="@style/Widget.Uikit.RadioButton.Button" />
+                        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/rBtnExpired" android:text="@string/expired_label" style="@style/Widget.Uikit.RadioButton.Button" />
+                    </com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup>
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivFilter" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_slider" />
+                    <com.google.android.material.divider.MaterialDivider android:id="@id/quickTrxnDivider" android:layout_width="@dimen/_1sdp" android:layout_height="@dimen/_16sdp" android:layout_marginEnd="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/ivFilter" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Divider" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <LinearLayout android:id="@id/filterChipView" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filters_colon_label" android:layout_marginEnd="@dimen/_8sdp" style="@style/TextAppearance.Uikit.SubCaption.Medium" />
+                    <com.google.android.material.chip.Chip android:id="@id/dateFilterChip" android:checked="false" android:checkable="false" android:layout_marginEnd="@dimen/_8sdp" app:chipCornerRadius="@dimen/_4sdp" style="@style/Widget.Uikit.ChipInput" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <FrameLayout android:padding="@dimen/uikit_margin_medium" style="@style/match_parent">
+            <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.Shimmer">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <include layout="@layout/shimmer_row_healthcare_subscription_item_vertical" />
+                    <include layout="@layout/shimmer_row_healthcare_subscription_item_vertical" />
+                    <include layout="@layout/shimmer_row_healthcare_subscription_item_vertical" />
+                    <include layout="@layout/shimmer_row_healthcare_subscription_item_vertical" />
+                    <include layout="@layout/shimmer_row_healthcare_subscription_item_vertical" />
+                    <include layout="@layout/shimmer_row_healthcare_subscription_item_vertical" />
+                    <include layout="@layout/shimmer_row_healthcare_subscription_item_vertical" />
+                    <include layout="@layout/shimmer_row_healthcare_subscription_item_vertical" />
+                    <include layout="@layout/shimmer_row_healthcare_subscription_item_vertical" />
+                    <include layout="@layout/shimmer_row_healthcare_subscription_item_vertical" />
+                </LinearLayout>
+            </com.facebook.shimmer.ShimmerFrameLayout>
+            <com.google.android.material.card.MaterialCardView android:id="@id/emptyStateView" android:visibility="gone" android:layout_margin="@dimen/_16sdp" app:contentPaddingBottom="@dimen/_54sdp" app:contentPaddingTop="@dimen/_54sdp" style="@style/Widget.Uikit.CardView">
+                <LinearLayout android:gravity="center_horizontal" android:paddingTop="@dimen/_30sdp" android:paddingBottom="@dimen/_30sdp" android:paddingVertical="@dimen/_30sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_200sdp" android:layout_height="@dimen/_200sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/no_search_result" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvErrorTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:text="@string/no_results_found" android:textAlignment="center" android:layout_marginStart="@dimen/_30sdp" android:layout_marginEnd="@dimen/_30sdp" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvErrorMsg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/no_results_found_msg" android:textAlignment="center" android:layout_marginStart="@dimen/_30sdp" android:layout_marginEnd="@dimen/_30sdp" style="@style/TextAppearance.Uikit.Body2" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rvSubscriptions" style="@style/Widget.Uikit.RecyclerView.NoClip" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

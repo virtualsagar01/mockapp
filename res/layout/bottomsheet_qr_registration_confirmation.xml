@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/continue_question_label" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/confirm_message_label" style="@style/TextAppearance.Uikit.Body" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:text="@string/merchant_info_heading" style="@style/TextAppearance.Uikit.Headline6" />
+        <LinearLayout android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/merchantNameLabel" android:text="@string/merchant_name_placeholder" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/merchantNameTV" style="@style/TextAppearance.Uikit.Body" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/businessTypeLabel" android:layout_marginTop="@dimen/_8sdp" android:text="@string/business_type_label_text" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/businessTypeTV" style="@style/TextAppearance.Uikit.Body" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/merchantTypeLabel" android:layout_marginTop="@dimen/_8sdp" android:text="@string/merchant_type_label" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/merchantTypeTV" style="@style/TextAppearance.Uikit.Body" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/doingBusinessAsLabel" android:text="@string/doing_business_as_label" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/doingBusinessAsTV" style="@style/TextAppearance.Uikit.Body" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/panNoLabel" android:layout_marginTop="@dimen/_8sdp" android:text="@string/pan_no_text" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/panNoTV" style="@style/TextAppearance.Uikit.Body" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/businessRegLabel" android:layout_marginTop="@dimen/_8sdp" android:text="@string/business_registered_label" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/businessRegTV" style="@style/TextAppearance.Uikit.Body" />
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:text="@string/contact_info_heading" style="@style/TextAppearance.Uikit.Headline6" />
+        <LinearLayout android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/toleLabel" android:text="@string/tole_placeholder" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/toleTV" style="@style/TextAppearance.Uikit.Body" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/mobileNoLabel" android:layout_marginTop="@dimen/_8sdp" android:text="@string/mobile_number_label_text" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/mobileNoTV" style="@style/TextAppearance.Uikit.Body" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/emailLabel" android:text="@string/username_label" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/emailTV" style="@style/TextAppearance.Uikit.Body" />
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:text="@string/business_personnel_info_heading" style="@style/TextAppearance.Uikit.Headline6" />
+        <LinearLayout android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/personneNameLabel" android:text="@string/personnel_name_label" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/personnelNameTV" style="@style/TextAppearance.Uikit.Body" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/mobileLabel" android:text="@string/mobile_text" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/personnelMobileTV" style="@style/TextAppearance.Uikit.Body" />
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:text="@string/document_details_info_heading" style="@style/TextAppearance.Uikit.Headline6" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/documentIV" android:layout_height="@dimen/_125sdp" android:layout_marginTop="@dimen/_4sdp" style="@style/match_parent_wrap_content" />
+        <include android:id="@id/confirmButtons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

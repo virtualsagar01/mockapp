@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/schoolListSpinner" app:ms_floatingLabelText="@string/label_school_list" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/studentIdET" android:maxLength="20" android:digits="@string/digits_alphanumeric" android:inputType="text" app:mat_floatingLabelText="@string/student_id_label" style="@style/Widget.Uikit.MaterialEditText" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:layout_marginBottom="@dimen/_8sdp" android:text="@string/license_type_label" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+        <RadioGroup android:id="@id/provinceZoneGroup" android:layout_width="wrap_content" style="@style/Widget.Uikit.RadioGroup">
+            <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/provinceRb" android:text="@string/province_label" android:layout_marginEnd="@dimen/_2sdp" style="@style/Widget.App.RadioButton.Tab" />
+            <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/zoneRb" android:text="@string/zone_label_text" android:layout_marginStart="@dimen/_2sdp" style="@style/Widget.App.RadioButton.Tab.White" />
+        </RadioGroup>
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/provinceSpinner" android:layout_marginTop="@dimen/_12sdp" app:ms_floatingLabelText="@string/province_label" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/vehicleType" app:mat_floatingLabelText="@string/vehicle_type" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:layout_marginTop="@dimen/_8sdp" android:text="@string/vehicle_details" style="@style/TextAppearance.Uikit.Body.Medium" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/districtZonalCode" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/lotNoVn" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:hint="@string/lot_no_label" android:maxLength="5" android:layout_weight="0.6" style="@style/Widget.Uikit.MaterialEditText.AlphaNumeric" />
+            <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/symbols" android:layout_width="0.0dip" android:hint="@string/symbol_label" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/vehicleNumber" android:hint="@string/vehicle_number_label" android:maxLength="10" android:inputType="number" app:mat_floatingLabelText="@string/vehicle_number_label" app:mat_maximum="\ 9999999999" app:mat_minimum="1" style="@style/Widget.Uikit.MaterialEditText.Number" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/taxPayingToSpinner" app:ms_floatingLabelText="@string/tax_paying_office_label" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/mobileNumber" android:hint="@string/mobile_number_text" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

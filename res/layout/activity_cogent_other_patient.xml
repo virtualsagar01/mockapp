@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent">
+        <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" style="@style/Widget.Uikit.ScrollView">
+            <RelativeLayout style="@style/match_parent_wrap_content">
+                <View android:id="@id/curveBg" style="@style/Widget.Uikit.Toolbar.Overhang" />
+                <com.google.android.material.card.MaterialCardView android:id="@id/infoCard" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/hospitalNameTv" app:lv_label_style="bold" app:lv_label_text_color="@color/uikit_ec_color_text_dark" app:lv_label_text_size="@dimen/_14ssp" app:lv_value_text_color="@color/uikit_ec_color_text_tertiary" style="@style/match_parent_wrap_content" />
+                </com.google.android.material.card.MaterialCardView>
+                <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" android:visibility="gone" android:layout_below="@id/infoCard" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <View android:id="@id/layout0" android:background="@drawable/uikit_vd_shimmer_rectangle_medium_rounded_corner_surface_color" android:layout_width="@dimen/_150sdp" android:layout_height="@dimen/_16sdp" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/_16sdp" android:layout_marginRight="@dimen/layout_default_padding" />
+                        <include layout="@layout/shimmer_row_cogent_other_patient" />
+                        <include layout="@layout/shimmer_row_cogent_other_patient" />
+                        <include layout="@layout/shimmer_row_cogent_other_patient" />
+                        <include layout="@layout/shimmer_row_cogent_other_patient" />
+                        <include layout="@layout/shimmer_row_cogent_other_patient" />
+                        <include layout="@layout/shimmer_row_cogent_other_patient" />
+                    </LinearLayout>
+                </com.facebook.shimmer.ShimmerFrameLayout>
+                <LinearLayout android:id="@id/patientLayout" android:visibility="gone" android:layout_below="@id/infoCard" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/countView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" style="@style/TextAppearance.Uikit.Headline6" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:clipToPadding="false" android:layout_height="fill_parent" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+                <com.google.android.material.card.MaterialCardView android:id="@id/noPatientCard" android:visibility="gone" android:layout_margin="@dimen/_10sdp" android:layout_below="@id/infoCard" style="@style/match_parent_wrap_content">
+                    <LinearLayout android:id="@id/datePlaceholderView" android:visibility="visible" style="@style/Widget.App.EmptyState.Container">
+                        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_es_no_patient" style="@style/Widget.App.EmptyState.Image" />
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_patient_title" style="@style/Widget.App.EmptyState.Title" />
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_patient_body" style="@style/Widget.App.EmptyState.Body" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </RelativeLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:id="@id/addFab" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_16sdp" android:text="@string/add_new_label" app:icon="@drawable/uikit_16dp_ic_plus" app:layout_anchor="@id/pullToRefresh" app:layout_anchorGravity="end|bottom|center" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

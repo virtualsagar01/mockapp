@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/policyTypeSpinner" app:ms_floatingLabelText="@string/policy_type_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/branchSpinner" android:visibility="gone" app:ms_floatingLabelText="@string/branch_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/insuranceTypeSpinner" app:ms_floatingLabelText="@string/insurance_type_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/nameET" app:mat_floatingLabelText="@string/policy_holder_name_label" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/addressET" app:mat_floatingLabelText="@string/policy_holder_address_label" style="@style/Widget.Uikit.MaterialEditText" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/mobileET" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/emailET" style="@style/Widget.Uikit.MaterialEditText.Email" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/policyNoET" android:maxLines="1" android:maxLength="24" app:mat_floatingLabelText="@string/policy_number_label_text" app:mat_regex="@string/regex_hgi" style="@style/Widget.Uikit.MaterialEditText" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountET" style="@style/Widget.Uikit.MaterialEditText.Amount" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/policyDescET" app:mat_floatingLabelText="@string/policy_description_label_text" style="@style/Widget.Uikit.MaterialEditText.Remarks" />
+        <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/termsCB" android:text="@string/terms_conditions_common" app:check_required="true" style="@style/Widget.Uikit.CheckBox" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

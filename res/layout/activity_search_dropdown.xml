@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <include android:id="@id/searchLayout" layout="@layout/search_layout" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/listRV" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.RecyclerView" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

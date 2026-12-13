@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/subisuServiceTypeSpinner" android:layout_marginTop="0.0dip" app:cs_floatingLabelText="@string/subisu_service_type_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/subisuUsernameEditText" android:visibility="gone" app:cet_floatingLabelText="@string/username_label" app:cet_maxLength="50" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/subisuCustomerIDEditText" android:visibility="gone" app:cet_floatingLabelText="@string/customer_Id_label_text" app:cet_maxLength="30" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/subisuMobileNumberEditText" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/subisuAmountEditText" app:cet_maximum="30000" app:cet_minimum="200" style="@style/Widget.Uikit.CustomEditText.Amount" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

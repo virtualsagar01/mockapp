@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.card.MaterialCardView android:id="@id/webViewCard" android:layout_marginBottom="@dimen/_44sdp" style="@style/Widget.Uikit.CardView.NoPadding">
+        <WebView android:id="@id/webView" android:scrollbars="none" android:overScrollMode="never" style="@style/match_parent_wrap_content" />
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

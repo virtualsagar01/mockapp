@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_12sdp" style="@style/Widget.Uikit.CardView.NoPadding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/expenseCat" style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip">
+        <androidx.appcompat.widget.AppCompatTextView android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/_16sdp" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/expense_by_categories" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+        <include android:id="@id/dateFilter" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" layout="@layout/layout_fm_date_filter" />
+        <include android:id="@id/loadingState" android:visibility="visible" layout="@layout/layout_fm_loading_state" />
+        <include android:id="@id/emptyState" android:visibility="gone" layout="@layout/layout_fm_empty_state" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/categoriesRv" style="@style/Widget.Uikit.RecyclerView" />
+        <com.google.android.material.divider.MaterialDivider android:id="@id/divider" android:visibility="gone" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/Widget.Uikit.Divider" />
+        <com.google.android.material.button.MaterialButton android:id="@id/viewAllButton" android:visibility="gone" android:layout_width="fill_parent" android:layout_margin="@dimen/_8sdp" android:text="@string/view_more_text" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

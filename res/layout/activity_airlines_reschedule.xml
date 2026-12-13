@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <com.google.android.material.tabs.TabLayout android:id="@id/navigationTabBar" style="@style/Widget.App.Tab.Vertical" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/viewpager" style="@style/Widget.Uikit.ScrollView" />
+</LinearLayout>

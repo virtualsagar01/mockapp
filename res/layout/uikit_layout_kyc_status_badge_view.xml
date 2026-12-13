@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/badgeBackground" android:padding="@dimen/_4sdp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/badgeIcon" android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" app:srcCompat="@drawable/uikit_28dp_multi_ic_pending_filled" app:tint="@color/uikit_ec_color_success_text" style="@style/match_parent" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_success_text" android:id="@id/badgeText" android:includeFontPadding="false" android:layout_marginStart="@dimen/_4sdp" android:layout_marginEnd="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Body" />
+    </LinearLayout>
+</merge>

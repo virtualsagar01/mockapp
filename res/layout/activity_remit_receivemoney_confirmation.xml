@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <RelativeLayout android:clipChildren="false" android:clipToPadding="false" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent">
+        <View style="@style/Widget.Uikit.Toolbar.Overhang" />
+        <androidx.core.widget.NestedScrollView android:layout_alignParentBottom="true" style="@style/Widget.Uikit.ScrollView">
+            <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.google.android.material.card.MaterialCardView android:clipChildren="false" android:clipToPadding="false" android:layout_margin="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                    <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.constraintlayout.widget.ConstraintLayout android:layout_marginBottom="@dimen/_16sdp" style="@style/match_parent_wrap_content">
+                            <LinearLayout android:id="@id/stepNoLayout" android:background="@drawable/circle_background_green" app:layout_constraintBaseline_toBaselineOf="@id/pageLabel" app:layout_constraintLeft_toLeftOf="parent" style="@style/wrap_content">
+                                <androidx.appcompat.widget.AppCompatTextView android:id="@id/stepNo" android:layout_width="@dimen/icon_size_x_small" android:layout_height="@dimen/icon_size_x_small" android:text="@string/number_four_label" style="@style/Widget.Circle_Info_Text.NoBGGreen" />
+                            </LinearLayout>
+                            <androidx.appcompat.widget.AppCompatTextView android:id="@id/pageLabel" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:text="@string/confirmation_text" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintLeft_toRightOf="@id/stepNoLayout" app:layout_constraintRight_toLeftOf="@id/stepArc" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" style="@style/TextAppearance.Uikit.Headline5" />
+                            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/stepArc" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+                                <androidx.appcompat.widget.AppCompatTextView android:id="@id/stepLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_step" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                                <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:textColor="@color/uikit_ec_color_primary" android:id="@id/numberLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/number_four_label" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/ofLabel" app:layout_constraintTop_toBottomOf="@id/stepLabel" />
+                                <androidx.appcompat.widget.AppCompatTextView android:id="@id/ofLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/of_4_label" android:layout_marginStart="@dimen/_2sdp" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintLeft_toRightOf="@id/numberLabel" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/stepLabel" />
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                        <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/please_confirm_the_details_below" style="@style/TextAppearance.Uikit.Caption" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/detailRv" android:layout_marginTop="@dimen/_10sdp" android:nestedScrollingEnabled="false" style="@style/match_parent_wrap_content" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:id="@id/frontDocumentLabel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/label_document_photo_front" style="@style/TextAppearance.Uikit.Headline5" />
+                        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/fromtDocumentLayout" android:layout_marginBottom="@dimen/_16sdp" style="@style/match_parent_wrap_content">
+                            <FrameLayout android:id="@id/frontDocumentContainer" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintDimensionRatio="H,13:4" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+                                <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/frontDocumentShimmer" app:shimmer_auto_start="false" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent">
+                                    <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" style="@style/match_parent" />
+                                </com.facebook.shimmer.ShimmerFrameLayout>
+                                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/frontDocumentImageView" android:layout_margin="@dimen/_4sdp" android:adjustViewBounds="true" android:elevation="@dimen/_16sdp" android:outlineProvider="bounds" style="@style/wrap_content" />
+                            </FrameLayout>
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:id="@id/backDocumentLabel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/label_document_photo_back" style="@style/TextAppearance.Uikit.Headline5" />
+                        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/backDocumentLayout" android:layout_marginTop="@dimen/_4sdp" style="@style/match_parent_wrap_content">
+                            <FrameLayout android:id="@id/backDocumentContainer" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintDimensionRatio="H,13:4" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+                                <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/backDocumentShimmer" app:shimmer_auto_start="false" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent">
+                                    <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" style="@style/match_parent" />
+                                </com.facebook.shimmer.ShimmerFrameLayout>
+                                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/backDocumentImageView" android:layout_margin="@dimen/_4sdp" android:adjustViewBounds="true" android:elevation="@dimen/_16sdp" android:outlineProvider="bounds" style="@style/wrap_content" />
+                            </FrameLayout>
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/paymentDetailRv" android:layout_marginTop="@dimen/_10sdp" android:nestedScrollingEnabled="false" style="@style/match_parent_wrap_content" />
+                        <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/termsCB" android:text="@string/by_proceeding_you_agree_to_our_terms_amp_conditions_and_privacy" app:check_required="true" style="@style/Widget.Uikit.CheckBox" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <include android:id="@id/formButtons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" layout="@layout/proceed_clear_button_layout" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </RelativeLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@color/uikit_ec_color_secondary_bg_light" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:background="@color/uikit_ec_color_appbar_bg_top" android:padding="@dimen/_16sdp" android:layout_width="fill_parent" android:layout_height="@dimen/toolbar_height">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_white" android:id="@id/sideTitle" android:layout_width="0.0dip" android:text="@string/eva_chat_history" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/startNewChat" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline4.Medium" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/startNewChat" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:src="@drawable/uikit_24dp_ic_edit" android:tint="@color/uikit_ec_color_icon_bg" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/chatHistoryRecyclerView" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_20sdp" android:paddingRight="@dimen/_16sdp" android:scrollbars="none" android:clipToPadding="false" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/_16sdp" style="@style/Widget.Uikit.RecyclerView" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/clDate" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingEnd="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/todayDateLayout" android:background="@drawable/uikit_vd_appwidget_rectangle_shape_corner_tiny_surface" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="26.0dip" android:layout_height="22.0dip" android:layout_marginTop="2.0dip" android:backgroundTint="@color/uikit_ec_color_primary">
+        <TextView android:textColor="@color/uikit_ec_color_white" android:gravity="center" android:id="@id/tvNepaliDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="22.0dip" android:layout_centerHorizontal="true" style="@style/TextAppearance.Uikit.Body2.Widget.Medium" />
+        <TextView android:textSize="5.0dip" android:textColor="@color/uikit_ec_color_white" android:gravity="center" android:id="@id/tvTodayEnglishDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_alignParentBottom="true" android:layout_marginEnd="1.0dip" android:layout_alignParentEnd="true" style="@style/TextAppearance.Uikit.SubCaption.Widget" />
+    </RelativeLayout>
+</RelativeLayout>

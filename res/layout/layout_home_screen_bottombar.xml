@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.bottomappbar.BottomAppBar style="@style/Widget.Uikit.BottomAppBar"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="bottom" android:weightSum="5.0" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <LinearLayout android:id="@id/homeIcon" style="@style/Widget.Uikit.BottomAppBar.Container">
+            <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/app_selector_vd_icon_home" style="@style/Widget.Uikit.BottomAppBar.Icon" />
+            <androidx.appcompat.widget.AppCompatTextView android:text="@string/home" style="@style/Widget.Uikit.BottomAppBar.Label" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/statementIcon" style="@style/Widget.Uikit.BottomAppBar.Container">
+            <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/app_selector_vd_icon_statement" style="@style/Widget.Uikit.BottomAppBar.Icon" />
+            <androidx.appcompat.widget.AppCompatTextView android:text="@string/statement" style="@style/Widget.Uikit.BottomAppBar.Label" />
+        </LinearLayout>
+        <Space android:id="@id/qrSpace" style="@style/Widget.Uikit.BottomAppBar.Container" />
+        <LinearLayout android:id="@id/supportIcon" style="@style/Widget.Uikit.BottomAppBar.Container">
+            <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/app_selector_vd_icon_contact_support" style="@style/Widget.Uikit.BottomAppBar.Icon" />
+            <androidx.appcompat.widget.AppCompatTextView android:text="@string/support_label" style="@style/Widget.Uikit.BottomAppBar.Label" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/moreIcon" style="@style/Widget.Uikit.BottomAppBar.Container">
+            <com.airbnb.lottie.LottieAnimationView android:id="@id/lottieMoreIcon" android:importantForAccessibility="no" app:srcCompat="@drawable/app_selector_vd_icon_view_more" style="@style/Widget.Uikit.BottomAppBar.Icon" />
+            <androidx.appcompat.widget.AppCompatTextView android:text="@string/more" style="@style/Widget.Uikit.BottomAppBar.Label" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.bottomappbar.BottomAppBar>

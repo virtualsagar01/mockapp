@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/codeLayout" android:paddingTop="@dimen/_8sdp" android:paddingBottom="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/shortNameTV" android:background="@drawable/uikit_vd_oval" android:layout_width="@dimen/_35sdp" android:layout_height="@dimen/_35sdp" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:includeFontPadding="false" android:layout_centerVertical="true" android:backgroundTint="@color/uikit_ec_color_secondary_bg_light" style="@style/TextAppearance.Uikit.Headline5.Bold" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textColor="@color/uikit_ec_color_text_dark" android:ellipsize="end" android:id="@id/titleTvSa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:layout_centerVertical="true" android:layout_toStartOf="@id/iconExpandCollapseSA" android:layout_toEndOf="@id/shortNameTV" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconExpandCollapseSA" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_down_view_more" style="@style/Widget.App.ImageView.Icon" />
+    </RelativeLayout>
+    <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+    <RelativeLayout android:id="@id/rescheduleItem" android:paddingTop="@dimen/_16sdp" android:paddingBottom="@dimen/_16sdp" style="@style/Widget.App.List.Clickable.Background">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/rescheduleIcon" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" android:layout_marginStart="@dimen/_8sdp" android:layout_marginEnd="@dimen/_16sdp" app:srcCompat="@drawable/uikit_28dp_ic_reschedule" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/rescheduleTitle" android:text="Reschedule Appointment" android:layout_toEndOf="@id/rescheduleIcon" style="@style/match_parent_wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:text="Reschedule your date and time" android:layout_below="@id/rescheduleTitle" android:layout_toEndOf="@id/rescheduleIcon" style="@style/match_parent_wrap_content" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/cancelItem" android:paddingTop="@dimen/_16sdp" android:paddingBottom="@dimen/_16sdp" style="@style/Widget.App.List.Clickable.Background">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/cancelIcon" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" android:layout_marginStart="@dimen/_8sdp" android:layout_marginEnd="@dimen/_16sdp" app:srcCompat="@drawable/uikit_28dp_ic_delete" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/cancelTitle" android:text="Cancel Appointment" android:layout_toEndOf="@id/cancelIcon" style="@style/match_parent_wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:text="Cancel your appointment" android:layout_below="@id/cancelTitle" android:layout_toEndOf="@id/cancelIcon" style="@style/match_parent_wrap_content" />
+    </RelativeLayout>
+</LinearLayout>

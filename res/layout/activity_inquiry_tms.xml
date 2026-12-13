@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/labelTV" android:text="@string/label_payment_type" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+        <LinearLayout android:id="@id/tab" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.textfield.custom.CustomTextView android:textColor="@color/uikit_ec_color_white" android:id="@id/loadCollateralTab" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_primary_tint" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_8sdp" android:text="@string/load_collateral" android:layout_marginEnd="@dimen/_8sdp" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_8sdp" style="@style/wrap_content" />
+            <com.esewa.uikit.textfield.custom.CustomTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/billPaymentTab" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_balance_bg_light_grey_tint" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_8sdp" android:text="@string/bill_payment" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_8sdp" style="@style/wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/contentLayout" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/brokerName" app:catv_floatingLabelText="@string/label_broker_name" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/clientCodeET" app:cet_floatingLabelText="@string/label_client_code" app:cet_maxLength="15" style="@style/Widget.Uikit.CustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/dobTv" app:catv_floatingLabelText="@string/dob_ad_text" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Calendar" />
+            <include android:id="@id/layoutFromToDate" android:visibility="gone" layout="@layout/from_to_date_layout" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

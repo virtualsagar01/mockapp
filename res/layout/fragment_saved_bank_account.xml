@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent">
+        <androidx.core.widget.NestedScrollView android:id="@id/container" style="@style/Widget.Uikit.ScrollView">
+            <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <LinearLayout android:id="@id/loadingLayout" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <com.google.android.material.card.MaterialCardView android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/_5sdp" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/_5sdp" style="@style/match_parent_wrap_content">
+                        <LinearLayout android:gravity="center_vertical" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                            <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_marginEnd="@dimen/_8sdp" style="@style/wrap_content" />
+                            <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/label_loading" style="@style/TextAppearance.Uikit.Headline5" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                    <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+                        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <include layout="@layout/shimmer_row_linked_bank_account" />
+                            <include layout="@layout/shimmer_row_linked_bank_account" />
+                            <include layout="@layout/shimmer_row_linked_bank_account" />
+                            <include layout="@layout/shimmer_row_linked_bank_account" />
+                            <include layout="@layout/shimmer_row_linked_bank_account" />
+                            <include layout="@layout/shimmer_row_linked_bank_account" />
+                            <include layout="@layout/shimmer_row_linked_bank_account" />
+                            <include layout="@layout/shimmer_row_linked_bank_account" />
+                            <include layout="@layout/shimmer_row_linked_bank_account" />
+                        </LinearLayout>
+                    </com.facebook.shimmer.ShimmerFrameLayout>
+                </LinearLayout>
+                <com.google.android.material.card.MaterialCardView android:id="@id/emptyAccountPlaceholder" android:visibility="gone" android:layout_margin="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_marginTop="@dimen/_50sdp" android:layout_marginBottom="@dimen/_20sdp" app:srcCompat="@drawable/ic_es_no_linked_bank_account" style="@style/Widget.App.EmptyState.Image" />
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_bank_account_save_title" style="@style/Widget.App.EmptyState.Title" />
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_bank_account_save_body" style="@style/Widget.App.EmptyState.Body" />
+                        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/saveBankAccountButton" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_20sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/label_add_bank_account" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:id="@id/notVerifiedPlaceholder" android:visibility="gone" android:layout_margin="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_marginTop="@dimen/_50sdp" android:layout_marginBottom="@dimen/_20sdp" app:srcCompat="@drawable/ic_kyc_not_verified" style="@style/Widget.App.EmptyState.Image" />
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/kyc_not_verified_title" style="@style/Widget.App.EmptyState.Title" />
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/kyc_not_verified_body" style="@style/Widget.App.EmptyState.Body" />
+                        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/verifyKycButton" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_20sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/label_verifiy_kyc" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/saveBankRecyclerView" android:clipToPadding="false" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/_50sdp" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:id="@id/saveBankAccountFab" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_16sdp" android:text="@string/label_add_bank_account" app:icon="@drawable/uikit_16dp_ic_plus" app:layout_anchor="@id/pullToRefresh" app:layout_anchorGravity="end|bottom|center" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

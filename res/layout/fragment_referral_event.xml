@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" android:layout_above="@id/buttonsLL" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent_wrap_content">
+        <FrameLayout style="@style/match_parent">
+            <RelativeLayout android:id="@id/noReferralRL" android:background="@color/uikit_ec_color_card_bg" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="@dimen/_10sdp" android:layout_marginStart="@dimen/_10sdp" android:layout_marginEnd="@dimen/_10sdp" app:srcCompat="@drawable/ic_bg_referral_empty" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_15ssp" android:textStyle="bold" android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/noReferralTV1" android:text="@string/referral_error_message" android:layout_above="@id/noReferralTV2" android:layout_centerHorizontal="true" style="@style/wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/noReferralTV2" android:layout_marginTop="@dimen/_5sdp" android:layout_marginBottom="@dimen/_30sdp" android:text="@string/referral_invitation_is_not_available" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="@style/wrap_content" />
+            </RelativeLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+        </FrameLayout>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <LinearLayout android:id="@id/buttonsLL" android:visibility="gone" android:layout_alignParentBottom="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <com.google.android.material.button.MaterialButton android:id="@id/negButton" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:text="@string/cancel_placeholder" android:layout_weight="1.0" android:layout_marginHorizontal="@dimen/_4sdp" style="@style/Widget.Uikit.Buttons.White.Contained" />
+        <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:text="@string/send_invitation" android:layout_weight="1.0" android:backgroundTint="@color/uikit_color_referral_status_available" android:layout_marginHorizontal="@dimen/_4sdp" style="@style/Widget.Uikit.Buttons.Secondary.Contained" />
+    </LinearLayout>
+</RelativeLayout>

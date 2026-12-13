@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.esewa.uikit.swipereveallayout.SwipeRevealLayout android:id="@id/swipeLayout" app:srl_dragFromEdge="right" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout style="@style/wrap_content_match_parent">
+        <LinearLayout android:layout_gravity="end|center" android:id="@id/menuItemLayout" style="@style/wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:id="@id/editButton" android:background="?selectableItemBackground" android:paddingLeft="@dimen/_10sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_10sdp" android:paddingBottom="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" app:srcCompat="@drawable/uikit_28dp_multi_ic_edit_filled" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4sdp" android:text="@string/edit_text" style="@style/TextAppearance.Uikit.Caption" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:id="@id/deleteButton" android:background="?selectableItemBackground" android:paddingLeft="@dimen/_10sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_10sdp" android:paddingBottom="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" android:contentDescription="@string/app_content_description_view_more" app:srcCompat="@drawable/uikit_28dp_multi_ic_delete_filled" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4sdp" android:text="@string/delete_text" style="@style/TextAppearance.Uikit.Caption" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:background="@color/uikit_ec_color_card_bg" android:focusable="true" android:clickable="true" style="@style/match_parent_wrap_content">
+        <RelativeLayout android:id="@id/rowParentLL" android:background="?selectableItemBackground" android:paddingLeft="@dimen/_16sdp" android:paddingRight="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.image.ProductImageView android:id="@id/iconProductLL" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.ProductImageView.RoundedSquare" />
+            <LinearLayout android:id="@id/body" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_centerVertical="true" android:layout_marginStart="@dimen/_8sdp" android:layout_toStartOf="@id/optionIV" android:layout_toEndOf="@id/iconProductLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/titleTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" style="@style/TextAppearance.Uikit.Body2" />
+                <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/paymentPrpertiesTV" android:maxLines="1" style="@style/TextAppearance.Uikit.Caption" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/optionIV" android:layout_marginTop="@dimen/_8sdp" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.MoreMenu" />
+            <com.google.android.material.divider.MaterialDivider android:layout_below="@id/body" style="@style/Widget.Uikit.Divider" />
+        </RelativeLayout>
+    </FrameLayout>
+</com.esewa.uikit.swipereveallayout.SwipeRevealLayout>

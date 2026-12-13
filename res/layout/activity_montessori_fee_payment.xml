@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerMontessoriName" app:cs_floatingLabelText="@string/school_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/studentName" app:cet_floatingLabelText="@string/student_name_label_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/levelName" app:cet_floatingLabelText="@string/level_label_text" app:cet_maxLength="20" style="@style/Widget.Uikit.CustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/rollNumberEditText" android:inputType="number" app:cet_floatingLabelText="@string/roll_no_placeholder" app:cet_maxLength="5" style="@style/Widget.Uikit.CustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEditText" app:cet_minimum="100" style="@style/Widget.Uikit.CustomEditText.Amount" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/depositerName" app:cet_floatingLabelText="@string/depositor_name_label_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEditText" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/edittextRemarks" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+            <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

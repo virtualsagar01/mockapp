@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/balance" android:minWidth="0.0dip" android:minHeight="0.0dip" android:updatePeriodMillis="2000" android:initialLayout="@layout/balance_appwidget_provider_layout" android:previewImage="@drawable/uikit_28dp_ic_wallet" android:minResizeWidth="0.0dip" android:minResizeHeight="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

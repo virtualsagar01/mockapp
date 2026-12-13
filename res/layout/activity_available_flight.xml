@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/parentCL" style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarAirlines" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_airlines" />
+    <FrameLayout android:id="@id/tabBarContent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layoutCustomToolbarAirlines">
+        <View android:id="@id/bg_toolbar" style="@style/Widget.Uikit.Toolbar.Overhang" />
+        <com.google.android.material.card.MaterialCardView android:layout_marginLeft="@dimen/_10sdp" android:layout_marginTop="@dimen/_2sdp" android:layout_marginRight="@dimen/_10sdp" android:layout_marginBottom="@dimen/_16sdp" app:contentPaddingBottom="0.0dip" app:contentPaddingLeft="@dimen/_8sdp" app:contentPaddingRight="@dimen/_8sdp" app:contentPaddingTop="0.0dip" app:layout_anchor="@id/bg_toolbar" app:layout_anchorGravity="bottom" style="@style/match_parent_wrap_content">
+            <com.google.android.material.tabs.TabLayout android:id="@id/navigationTabBarNew" style="@style/Widget.App.Tab.Vertical" />
+        </com.google.android.material.card.MaterialCardView>
+    </FrameLayout>
+    <LinearLayout android:layout_height="0.0dip" app:layout_constraintBottom_toTopOf="@id/layoutBottomsheetAvailableFlight" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tabBarContent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.google.android.material.card.MaterialCardView android:id="@id/dateCV" android:visibility="gone" android:layout_margin="@dimen/_16sdp" app:contentPadding="@dimen/_8sdp" style="@style/Widget.Uikit.CardView.NoPadding">
+            <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/backButtonIV" android:background="?selectableItemBackgroundBorderless" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_32sdp" android:layout_height="@dimen/_32sdp" android:layout_centerVertical="true" android:rotation="180.0" android:layout_alignParentStart="true" app:srcCompat="@drawable/uikit_28dp_ic_right_grey" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/dateTV" android:layout_centerInParent="true" style="@style/TextAppearance.Uikit.Body2.Medium" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/nextButtonIV" android:background="?selectableItemBackgroundBorderless" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_32sdp" android:layout_height="@dimen/_32sdp" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_right_grey" />
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <include android:id="@id/activityFilter" android:visibility="gone" layout="@layout/layout_airlines_activity_filter" />
+        <FrameLayout style="@style/match_parent">
+            <androidx.viewpager.widget.ViewPager android:id="@id/viewpager" android:visibility="gone" style="@style/Widget.Uikit.ScrollView" />
+            <FrameLayout android:id="@id/frameLayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <LinearLayout android:id="@id/emptyStateLL" style="@style/Widget.App.EmptyState.Container">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/image" app:srcCompat="@drawable/ic_es_airlines" style="@style/Widget.App.EmptyState.Image" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/title" android:text="@string/no_flight_found_title" style="@style/Widget.App.EmptyState.Title" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/bodyTV" android:text="@string/no_flight_found_body" style="@style/Widget.App.EmptyState.Body" />
+                <com.google.android.material.button.MaterialButton android:id="@id/searchAgainButton" android:layout_marginTop="@dimen/_16sdp" android:text="@string/search_again_label" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+    <include android:id="@id/layoutBottomsheetAvailableFlight" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" layout="@layout/bottomsheet_available_flight" />
+</androidx.constraintlayout.widget.ConstraintLayout>

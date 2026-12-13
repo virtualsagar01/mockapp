@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/parentLL" android:background="?selectableItemBackground" android:clipChildren="false" android:clipToPadding="false" android:layout_width="@dimen/_81sdp" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/_16sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/verticalGuideline1" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.42" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/horizontalGuideline1" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.5" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:ellipsize="end" android:gravity="center" android:id="@id/titleText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4sdp" android:maxLines="2" android:minLines="2" android:includeFontPadding="false" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/imageLayout" style="@style/TextAppearance.Uikit.Label.Medium" />
+    <com.esewa.uikit.tag.TagView android:id="@id/loanTypeTag" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/titleText" />
+    <com.esewa.uikit.background.RippleBackground android:id="@id/rippleBackground" android:layout_width="fill_parent" android:layout_height="@dimen/_60sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:ripple_end_radius="@dimen/_30sdp" app:ripple_start_radius="@dimen/_15sdp">
+        <View android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_centerInParent="true" />
+    </com.esewa.uikit.background.RippleBackground>
+    <RelativeLayout android:id="@id/imageLayout" android:layout_width="fill_parent" android:layout_height="@dimen/_60sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <FrameLayout android:background="@drawable/uikit_vd_oval_with_body_bg_tint" android:layout_width="@dimen/_56sdp" android:layout_height="@dimen/_56sdp" android:layout_centerInParent="true">
+            <com.google.android.material.imageview.ShapeableImageView android:id="@id/productIcon" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/_6sdp" style="@style/Widget.Uikit.ShapeableImageView" />
+        </FrameLayout>
+    </RelativeLayout>
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/newBadge" android:visibility="gone" android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" app:layout_constraintBottom_toTopOf="@id/horizontalGuideline1" app:layout_constraintEnd_toStartOf="@id/verticalGuideline1" app:srcCompat="@drawable/uikit_28dp_ic_new" />
+    <View android:id="@id/newBadgeDot" android:visibility="gone" app:layout_constraintEnd_toEndOf="@id/titleText" app:layout_constraintTop_toTopOf="@id/horizontalGuideline1" style="@style/Widget.App.Dot" />
+</androidx.constraintlayout.widget.ConstraintLayout>

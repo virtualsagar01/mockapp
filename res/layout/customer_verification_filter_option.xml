@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/simSelectionHeader" android:layout_width="fill_parent" android:text="@string/filter_option_text" style="@style/TextAppearance.Uikit.Headline4" />
+        <include android:id="@id/calender" layout="@layout/from_to_date_layout" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/kycStatusSpinner" app:cs_floatingLabelText="@string/kyc_status" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/esewaIdEt" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.EsewaId" />
+        <include android:id="@id/buttons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

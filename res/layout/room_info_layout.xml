@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingTop="@dimen/_3sdp" android:paddingBottom="@dimen/_3sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/roomInfoLayout" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/checkInTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/check_in_label" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/checkOutTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/check_out_label" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/roomTypeTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/room_type_label" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/noOfAdultsTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/no_of_adults_text" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/noOfChildTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/no_of_children_text" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/noOfNightsTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/no_of_nights_text" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/roomNumberTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/no_of_rooms_label" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/charge_per_night_label" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalAmountTagTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_amount" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/cashBackTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/esewa_cashback_npr_text" app:lv_label_text_color="@color/uikit_ec_color_primary" app:lv_value_text_color="@color/uikit_ec_color_primary" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</LinearLayout>

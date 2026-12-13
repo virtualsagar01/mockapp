@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollViewBodyLayout" style="@style/Widget.Uikit.ScrollView">
+        <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+                <com.google.android.material.card.MaterialCardView app:layout_anchorGravity="bottom" style="@style/match_parent_wrap_content">
+                    <RelativeLayout style="@style/match_parent_wrap_content">
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconIV" android:layout_width="@dimen/icon_size_small" android:layout_height="@dimen/icon_size_small" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_info" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/informationTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/information_label" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/iconIV" style="@style/TextAppearance.Uikit.Headline5" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/informationTV" android:layout_marginTop="@dimen/_12sdp" android:text="@string/business_qr_reg_msg" android:layout_below="@id/informationTitle" style="@style/wrap_content" />
+                    </RelativeLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/ownerSpinner" app:ms_floatingLabelText="@string/select_owner_label" style="@style/Widget.Uikit.MaterialSpinner" />
+                <include android:id="@id/buttons" layout="@layout/proceed_clear_button_layout" />
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

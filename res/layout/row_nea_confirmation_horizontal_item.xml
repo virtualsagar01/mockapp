@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/labelledHorizontalTv" android:background="?selectableItemBackground" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:paddingVertical="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.helper.widget.Flow android:id="@id/flow" android:layout_width="fill_parent" android:layout_height="wrap_content" app:constraint_referenced_ids="label,value" app:flow_horizontalGap="@dimen/_4sdp" app:flow_maxElementsWrap="2" app:flow_wrapMode="chain" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/label" android:layout_width="0.0dip" android:textIsSelectable="true" style="@style/TextAppearance.Uikit.Caption" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/value" android:layout_width="0.0dip" android:textIsSelectable="true" android:textAlignment="textEnd" style="@style/TextAppearance.Uikit.Body2.Medium" />
+</androidx.constraintlayout.widget.ConstraintLayout>

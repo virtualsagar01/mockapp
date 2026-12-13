@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_marginTop="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.LinearLayout.Horizontal.NoClip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.button.MaterialButton android:id="@id/negButton" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/clear_button_text" android:layout_weight="1.0" android:layout_marginEnd="@dimen/uikit_margin_small" style="@style/Widget.Uikit.Buttons.Secondary.Contained" />
+    <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/proceed_button_text" android:layout_weight="1.0" android:layout_marginStart="@dimen/uikit_margin_small" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+</LinearLayout>

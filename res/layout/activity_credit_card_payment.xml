@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/creditCardET" app:catv_floatingLabelText="@string/credit_card_label_text" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+        <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_8sdp" android:text="@string/card_num_text" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/creditCardPaymentCardNumberOne" android:layout_weight="0.4" android:layout_marginStart="0.0dip" app:cet_focusableInTouchMode="false" app:cet_maxLength="6" style="@style/Widget.Uikit.CustomEditText.Box" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/creditCardPaymentCardNumberTwo" android:layout_weight="1.0" android:layout_marginEnd="0.0dip" app:cet_maxLength="10" app:cet_regex="@string/regex_credit_card_second_place" style="@style/Widget.Uikit.CustomEditText.Box" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="end" android:id="@id/errorTV" android:layout_marginTop="@dimen/_minus12sdp" android:text="@string/required_label" style="@style/Widget.Uikit.CustomComponent.ErrorMessage" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/cardholderName" app:cet_floatingLabelText="@string/credit_card_holder_name" style="@style/Widget.Uikit.CustomEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEditText" app:cet_minimum="100" style="@style/Widget.Uikit.CustomEditText.Amount.Decimal" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/eventGridItemParent" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/viewVertical" android:background="@drawable/uikit_vd_page_header_indicator_with_success" android:layout_width="2.0dip" android:layout_height="18.0dip" android:layout_marginTop="4.0dip" android:contentDescription="Upcoming event" android:layout_marginEnd="4.0dip" />
+    <TextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/dayMonthTimeTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:lines="1" android:layout_toEndOf="@id/viewVertical" style="@style/TextAppearance.Uikit.SubCaption.Widget" />
+    <TextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/eventNameTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:layout_below="@id/dayMonthTimeTextView" android:layout_toEndOf="@id/viewVertical" style="@style/TextAppearance.Uikit.Caption.Widget" />
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:id="@id/parentLL" android:padding="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.esewa.uikit.image.ProductImageView android:id="@id/iconIV" android:layout_width="@dimen/icon_size_x_large" android:layout_height="@dimen/icon_size_x_large" style="@style/Widget.ProductImageView.RoundedSquareClickable" />
+    <androidx.appcompat.widget.AppCompatTextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/selectable_text_color_dark" android:ellipsize="end" android:gravity="center|top" android:id="@id/titleText" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_4sdp" android:maxLines="3" android:minLines="3" style="@style/TextAppearance.Uikit.Caption" />
+</LinearLayout>

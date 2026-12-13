@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" style="@style/Widget.Uikit.NoClip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.card.MaterialCardView android:layout_gravity="end|bottom|center" android:layout_width="wrap_content" style="@style/Widget.Uikit.CardView.Medium.NoPadding">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:minWidth="@dimen/_200sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.RecyclerView.NoClip" />
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

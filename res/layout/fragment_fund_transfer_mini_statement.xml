@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/secondToolBar" android:visibility="gone" layout="@layout/custom_toolbar_new" />
+    <include android:id="@id/layoutFundTransferMiniStatement" layout="@layout/layout_fund_transfer_mini_statement" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent">
+        <androidx.core.widget.NestedScrollView android:id="@id/container" style="@style/Widget.Uikit.ScrollView">
+            <LinearLayout android:focusable="true" android:focusableInTouchMode="true" android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.SearchView android:theme="@style/Theme.App.SearchView" android:id="@id/searchView" android:background="@drawable/uikit_vd_rectangle_medium_rounded_corner_with_card_bg" android:layout_margin="@dimen/layout_default_padding" app:closeIcon="@drawable/uikit_28dp_ic_cancel" app:iconifiedByDefault="false" app:queryBackground="@color/uikit_color_transparent" app:queryHint="@string/search_appointment_label" app:searchIcon="@drawable/uikit_28dp_ic_search" app:submitBackground="@color/uikit_color_transparent" style="@style/match_parent_wrap_content" />
+                <com.google.android.material.chip.ChipGroup android:id="@id/filterChipGroup" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" app:chipSpacingHorizontal="@dimen/_8sdp" app:singleSelection="true">
+                    <com.google.android.material.chip.Chip android:id="@id/chipMyself" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/patient_type_myself" style="@style/Widget.MaterialComponents.Chip.Choice" />
+                    <com.google.android.material.chip.Chip android:id="@id/chipOther" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/patient_type_other" style="@style/Widget.MaterialComponents.Chip.Choice" />
+                </com.google.android.material.chip.ChipGroup>
+                <RelativeLayout style="@style/match_parent_wrap_content">
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/countView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_toStartOf="@id/sortMenu" android:layout_alignParentStart="true" style="@style/TextAppearance.Uikit.Headline6" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/sortMenu" android:background="?selectableItemBackground" android:padding="@dimen/_4sdp" android:visibility="gone" android:tint="?colorPrimary" android:contentDescription="@string/app_content_description_sort_by" android:layout_marginEnd="@dimen/_8sdp" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_sorting" style="@style/wrap_content" />
+                </RelativeLayout>
+                <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" android:visibility="gone" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <include layout="@layout/shimmer_row_cogent_appointment_and_history" />
+                        <include layout="@layout/shimmer_row_cogent_appointment_and_history" />
+                        <include layout="@layout/shimmer_row_cogent_appointment_and_history" />
+                        <include layout="@layout/shimmer_row_cogent_appointment_and_history" />
+                        <include layout="@layout/shimmer_row_cogent_appointment_and_history" />
+                        <include layout="@layout/shimmer_row_cogent_appointment_and_history" />
+                    </LinearLayout>
+                </com.facebook.shimmer.ShimmerFrameLayout>
+                <LinearLayout android:id="@id/emptyStateLL" style="@style/Widget.App.EmptyState.Container">
+                    <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyStateTitle" style="@style/Widget.App.EmptyState.Title" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyStateDescription" style="@style/Widget.App.EmptyState.Body" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:visibility="gone" android:clipToPadding="false" android:layout_height="fill_parent" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

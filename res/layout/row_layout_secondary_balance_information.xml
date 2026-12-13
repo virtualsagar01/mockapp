@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_16sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/balanceInfoIV" android:layout_width="@dimen/_20sdp" android:layout_height="@dimen/_29sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_ic_placeholder_square" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/balanceInfoTitleText" android:layout_width="0.0dip" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/balanceInfoIV" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2.Medium" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/balanceInfoDescriptionText" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_4sdp" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/balanceInfoIV" app:layout_constraintTop_toBottomOf="@id/balanceInfoTitleText" style="@style/TextAppearance.Uikit.Caption" />
+</androidx.constraintlayout.widget.ConstraintLayout>

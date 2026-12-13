@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/customerIdET" app:mat_floatingLabelText="@string/customer_Id_label_text" style="@style/Widget.Uikit.MaterialEditText" />
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:orientation="vertical" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <include android:id="@id/layoutStatementInformation" layout="@layout/layout_statement_information" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:gravity="center_vertical" android:id="@id/ticketOptionTitleTV" android:visibility="gone" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/ticket_option_text" android:layout_marginStart="@dimen/_1sdp" style="@style/TextAppearance.Uikit.Body2.Medium" />
+            <com.google.android.material.card.MaterialCardView android:id="@id/ticketOptionLayout" android:visibility="gone" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/sendTicketEmailTv" android:text="@string/send_ticket_email_text" app:drawableStartCompat="@drawable/uikit_28dp_ic_send_mail" style="@style/Widget.App.List.Clickable.TextView" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/sendTicketSmsTv" android:text="@string/send_ticket_sms_text" app:drawableStartCompat="@drawable/uikit_28dp_ic_sms" style="@style/Widget.App.List.Clickable.TextView" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/downloadTicketTv" android:text="@string/download_ticket_pdf_text" app:drawableStartCompat="@drawable/uikit_28dp_ic_pdf" style="@style/Widget.App.List.Clickable.TextView" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/shareTicketTv" android:text="@string/share_ticket_pdf_text" app:drawableStartCompat="@drawable/uikit_28dp_ic_share" style="@style/Widget.App.List.Clickable.TextView" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/payCircleActionsCardView" android:visibility="visible" android:layout_marginBottom="@dimen/_16sdp" app:cardElevation="0.0dip" style="@style/Widget.Uikit.CardView.NoPadding">
+                <include android:id="@id/layoutPayCircleActions" layout="@layout/layout_content_pay_circle_actions" />
+            </com.google.android.material.card.MaterialCardView>
+            <LinearLayout android:id="@id/departureFlightDetailView" android:visibility="gone" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/departure_detail_text" style="@style/TextAppearance.Uikit.Body2.Medium" />
+                <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/departureFlightDetailRv" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <LinearLayout android:id="@id/returnFlightDetailView" android:visibility="gone" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/returnFlightTagTV" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/return_detail_text" android:layout_marginStart="@dimen/_1sdp" style="@style/TextAppearance.Uikit.Body2.Medium" />
+                <com.google.android.material.card.MaterialCardView android:id="@id/returnFlightDetailLl" style="@style/match_parent_wrap_content">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/returnFlightDetailRv" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/buyer_detail_text" android:layout_marginStart="@dimen/_1sdp" style="@style/TextAppearance.Uikit.Body2.Medium" />
+            <com.google.android.material.card.MaterialCardView android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/buyerDetailDetailRv" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+            </com.google.android.material.card.MaterialCardView>
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/transaction_detail_text" android:layout_marginStart="@dimen/_1sdp" style="@style/TextAppearance.Uikit.Body2.Medium" />
+            <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/transactionDetailRv" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.button.MaterialButton android:id="@id/finishButton" android:layout_marginTop="@dimen/layout_default_padding" android:text="@string/done_text" style="@style/match_parent_wrap_content" />
+            <com.google.android.material.button.MaterialButton android:id="@id/raiseIssueButton" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_16sdp" android:text="@string/raise_issue_button_label" style="@style/Widget.Uikit.Buttons.Secondary.Outlined" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

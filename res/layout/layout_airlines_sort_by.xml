@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup app:dividerDrawable="@drawable/uikit_vd_divider_blank_space_medium" app:flexWrap="wrap" app:showDivider="middle" style="@style/Widget.Uikit.RadioGroup"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/lowestPriceTV" android:text="@string/lowest_price_label" style="@style/Widget.Uikit.RadioButton.Button" />
+    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/highestPriceTV" android:text="@string/highest_price_label" style="@style/Widget.Uikit.RadioButton.Button" />
+    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/earlyTV" android:text="@string/app_da_early_text_label" style="@style/Widget.Uikit.RadioButton.Button" />
+    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/lateTV" android:text="@string/app_da_late_text_label" style="@style/Widget.Uikit.RadioButton.Button" />
+    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/ascOrderTV" android:text="@string/ascending_label" style="@style/Widget.Uikit.RadioButton.Button" />
+    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/descOrderTV" android:text="@string/descending_label" style="@style/Widget.Uikit.RadioButton.Button" />
+    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/shortestDurationTV" android:text="@string/shortest_duration_label" style="@style/Widget.Uikit.RadioButton.Button" />
+    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/longestDurationTV" android:text="@string/app_da_longest_duration_text_label" style="@style/Widget.Uikit.RadioButton.Button" />
+</com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup>

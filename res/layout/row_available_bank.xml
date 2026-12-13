@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rowParentLL" android:background="?android:selectableItemBackground" android:padding="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/iconProductLL" android:layout_width="@dimen/icon_size_x_large" android:layout_height="@dimen/icon_size_x_large" android:layout_centerVertical="true" layout="@layout/layout_custom_product_logo_circle" />
+    <LinearLayout android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:layout_centerVertical="true" android:layout_toStartOf="@id/arrowIV" android:layout_toEndOf="@id/iconProductLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:textColor="@drawable/selectable_text_color_grey_black" android:ellipsize="end" android:id="@id/titleTV" android:maxLines="1" style="@style/wrap_content" />
+        <com.esewa.uikit.tag.TagView android:id="@id/badge" android:visibility="gone" android:layout_marginTop="@dimen/_4sdp" app:tag_text="@string/badge_label_linked_account" style="@style/Widget.Uikit.TagView" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/arrowIV" android:layout_width="@dimen/icon_size_small" android:layout_height="@dimen/icon_size_small" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_right_grey" />
+</RelativeLayout>

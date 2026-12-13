@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecylerview" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountToPayET" style="@style/Widget.Uikit.MaterialEditText.Amount.Decimal" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" app:lv_value="@string/amount_default_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

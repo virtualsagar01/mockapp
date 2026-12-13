@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/counterTypeSpinner" app:mat_floatingLabelText="@string/app_nea_counter_label" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/chargeTypeSpinner" app:ms_floatingLabelText="@string/app_nea_charge_type_label" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/identifierTypeSpinner" android:visibility="gone" app:ms_floatingLabelText="@string/app_nea_identifier_type_label" style="@style/Widget.Uikit.MaterialSpinner" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/consumerNumEditText" android:visibility="gone" android:maxLength="50" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:mat_floatingLabelText="@string/app_nea_consumer_number_label" style="@style/Widget.Uikit.MaterialEditText.AlphaNumeric" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:id="@id/tvGetConsumerNo" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" android:text="@string/app_nea_title_get_consumer_number" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Label.Medium" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

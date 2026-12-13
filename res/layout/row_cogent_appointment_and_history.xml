@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/parentLayout" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_half_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/layout_default_half_padding" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textStyle="bold" android:textColor="@color/uikit_ec_color_text_dark" android:gravity="center" android:id="@id/shortNameTV" android:background="@drawable/background_shadow_round" android:layout_width="@dimen/_35sdp" android:layout_height="@dimen/_35sdp" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/_8sdp" style="@style/wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/patientNameTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/optionIV" android:layout_toEndOf="@id/shortNameTV" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/optionIV" android:visibility="gone" android:layout_centerVertical="true" android:contentDescription="@string/app_content_description_view_more" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.MoreMenu" />
+        </RelativeLayout>
+        <LinearLayout android:layout_marginTop="@dimen/_10sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/doctorTv" android:layout_width="0.0dip" android:layout_weight="1.0" app:lv_label_text_size="@dimen/_13ssp" app:lv_value_text_color="?colorPrimary" app:lv_value_text_size="@dimen/_11ssp" style="@style/wrap_content" />
+            <LinearLayout android:gravity="end" android:layout_width="wrap_content" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_success_text" android:id="@id/statusTV" android:background="@color/uikit_ec_color_success_bg_light" android:paddingLeft="@dimen/_8sdp" android:paddingTop="@dimen/_2sdp" android:paddingRight="@dimen/_8sdp" android:paddingBottom="@dimen/_2sdp" android:textAllCaps="true" style="@style/wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textStyle="bold" android:textColor="?colorPrimary" android:gravity="end|center" android:id="@id/amountTv" style="@style/wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_marginTop="@dimen/_10sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/hospitalTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" app:lv_label="Hospital" app:lv_label_text_size="@dimen/_11ssp" app:lv_value_maxLines="5" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/registrationNoTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" app:lv_label="Registration No." app:lv_label_text_size="@dimen/_11ssp" />
+        </LinearLayout>
+        <LinearLayout android:layout_marginTop="@dimen/_10sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/appointmentDateTV" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" app:lv_label="@string/appointment_date_label" app:lv_label_text_size="@dimen/_11ssp" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/appointmentNoTv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" app:lv_label="Appointment No." app:lv_label_text_size="@dimen/_11ssp" />
+        </LinearLayout>
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/patientIdTv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" app:lv_label="@string/patient_no_hospital_no_label" app:lv_label_text_size="@dimen/_11ssp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

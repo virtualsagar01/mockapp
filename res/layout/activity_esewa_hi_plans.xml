@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolBar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:layout_width="@dimen/_0sdp" android:layout_height="0.0dip" app:layout_constraintBottom_toTopOf="@id/clConfirmationBox" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolBar" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <LinearLayout android:id="@id/llSelectPackage" android:background="@color/uikit_ec_color_surface_bg" android:padding="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/app_hi_label_select_package" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+                <com.google.android.material.card.MaterialCardView android:id="@id/mcvSelectedPackage" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.CardView.Outlined">
+                    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent">
+                        <com.google.android.material.imageview.ShapeableImageView android:id="@id/ivPackageIcon" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_secondary_bg_light_tint" android:layout_width="@dimen/_40sdp" android:layout_height="@dimen/_40sdp" app:contentPadding="@dimen/_6sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.ShapeableImageView.CornerMedium" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvSelectedPackageName" android:layout_marginStart="@dimen/_12sdp" app:layout_constraintStart_toEndOf="@id/ivPackageIcon" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6.SemiBold" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvSelectedPackageInfo" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_4sdp" android:layout_marginEnd="@dimen/_16sdp" app:layout_constraintEnd_toStartOf="@id/ivArrowRight" app:layout_constraintStart_toStartOf="@id/tvSelectedPackageName" app:layout_constraintTop_toBottomOf="@id/tvSelectedPackageName" style="@style/TextAppearance.Uikit.SubCaption" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivArrowRight" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_view_more_right_primary_light" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:layout_marginTop="@dimen/_16sdp" android:text="@string/app_hi_label_choose_plans" android:layout_marginStart="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rvPlans" android:nestedScrollingEnabled="false" style="@style/Widget.Uikit.RecyclerView.NoClip" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/clConfirmationBox" android:background="@color/uikit_ec_color_surface_bg" android:padding="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvPlanName" android:layout_width="@dimen/_0sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline5.SemiBold" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvInsuranceName" android:layout_width="@dimen/_0sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvPlanName" style="@style/TextAppearance.Uikit.SubCaption" />
+        <com.google.android.material.button.MaterialButton android:id="@id/btnContinue" android:layout_marginTop="@dimen/_8sdp" android:text="@string/continue_text" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/tvInsuranceName" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small" />
+        <LinearLayout android:gravity="center_vertical" android:layout_width="@dimen/_0sdp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/btnContinue" app:layout_constraintEnd_toStartOf="@id/btnContinue" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/btnContinue" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvPackageName" style="@style/TextAppearance.Uikit.Headline6.SemiBold" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvPackageInfo" style="@style/TextAppearance.Uikit.SubCaption.SemiBold" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/customerIdEdittext" app:cet_floatingLabelText="@string/customer_Id_label_text" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEditText" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEditText" app:cet_minimum="300" style="@style/Widget.Uikit.CustomEditText.Amount.Decimal" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

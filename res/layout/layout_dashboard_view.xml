@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_marginBottom="@dimen/uikit_margin_small" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/dashboardItemsShimmer" layout="@layout/layout_dashboard_grid_shimmer" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/gridRV" android:visibility="gone" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/Widget.Uikit.RecyclerView" />
+</FrameLayout>

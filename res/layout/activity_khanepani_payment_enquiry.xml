@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/counterAutocomplete" app:catv_floatingLabelText="@string/khanepani_counter_label_text" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/customerIdET" app:cet_floatingLabelText="@string/customer_Id_label_text" app:cet_hint="@string/customer_Id_label_text" app:cet_maxLength="30" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerMonth" android:visibility="gone" app:cs_floatingLabelText="@string/month_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

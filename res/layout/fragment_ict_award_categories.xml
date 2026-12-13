@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/searchCard" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/scrollview" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/searchLayout" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_input_bg_tint" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginHorizontal="@dimen/_16sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.SearchView android:id="@id/cardSearchView" android:layout_width="0.0dip" android:layout_height="@dimen/_48sdp" android:layout_marginEnd="@dimen/_12sdp" app:iconifiedByDefault="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/searchButton" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" app:queryBackground="@android:color/transparent" app:queryHint="@string/app_voting_title_search_category" app:searchHintIcon="@null" app:searchIcon="@null" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/searchButton" android:background="?selectableItemBackgroundBorderless" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_12sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_search" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollview" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/searchCard">
+        <LinearLayout android:paddingLeft="0.0dip" android:paddingRight="0.0dip" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/categoryProgressbar" android:visibility="gone" style="@style/wrap_content" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/contestantRV" android:visibility="gone" style="@style/match_parent_wrap_content" />
+            <LinearLayout android:id="@id/emptyStateLL" style="@style/Widget.App.EmptyState.Container">
+                <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyMessage" android:text="@string/no_categories_message" style="@style/Widget.App.EmptyState.Title" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

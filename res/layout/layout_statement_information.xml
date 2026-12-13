@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/statementInfoLayout" android:visibility="gone" android:layout_marginBottom="@dimen/layout_default_padding" app:contentPadding="0.0dip" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <View android:id="@id/highlightView" android:background="@color/uikit_ec_color_success" android:layout_width="@dimen/_6sdp" android:layout_height="fill_parent" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/statementIntoTV" android:padding="@dimen/_10sdp" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

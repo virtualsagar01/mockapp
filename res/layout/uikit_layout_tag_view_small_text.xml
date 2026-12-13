@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.chip.Chip android:textAppearance="@style/TextAppearance.Uikit.SubCaption2.Medium" android:textSize="@dimen/_8ssp" android:gravity="center" android:id="@id/tagChipSmallText" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:chipCornerRadius="@dimen/uikit_shape_corner_size_medium" app:chipIconSize="@dimen/_14sdp" app:chipIconVisible="false" app:chipMinTouchTargetSize="0.0dip" app:chipStartPadding="@dimen/_2sdp" app:iconStartPadding="@dimen/_4sdp" style="@style/Widget.Uikit.ChipAction"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

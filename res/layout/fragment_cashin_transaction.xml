@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_height="wrap_content" style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/parentLayout" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+            <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/esewaId" android:layout_width="0.0dip" android:hint="@string/receiver_id_text" android:layout_marginEnd="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/scanLL" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginEnd="0.0dip" style="@style/Widget.Uikit.CustomAutoCompleteTextView.EsewaIdPicker" />
+            <com.google.android.material.button.MaterialButton android:id="@id/scanLL" android:contentDescription="@string/app_content_description_scan_qr_code" android:layout_marginEnd="@dimen/_8sdp" app:icon="@drawable/uikit_28dp_ic_scan_pay" app:layout_constraintBottom_toBottomOf="@id/esewaId" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/esewaId" app:layout_goneMarginEnd="0.0dip" style="@style/Widget.Uikit.Buttons.Primary.Contained.Icon" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountET" app:mat_maximum="50000" app:mat_minimum="1" style="@style/Widget.Uikit.MaterialEditText.Amount.Decimal" />
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/amountRV" android:clipToPadding="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/purposeSpinner" app:ms_floatingLabelText="@string/purpose_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/remarksET" style="@style/Widget.Uikit.MaterialEditText.Remarks" />
+        <include android:id="@id/commissionView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layout_default_padding" layout="@layout/layout_commission_view" />
+        <include android:id="@id/buttons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</ScrollView>

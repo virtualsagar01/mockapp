@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/i_am_an_insurance_agent" style="@style/TextAppearance.Uikit.Headline5" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/agentCode" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cet_floatingLabelText="Agent Code" style="@style/Widget.Uikit.CustomEditText" />
+        <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/policyNumberET" android:inputType="text" app:cet_digits="@string/digits_alphanumeric_dot_dash_slash" app:cet_floatingLabelText="@string/policy_number_label_text" app:cet_maxLength="40" style="@style/Widget.Uikit.CustomEditText.Number" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEditText" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

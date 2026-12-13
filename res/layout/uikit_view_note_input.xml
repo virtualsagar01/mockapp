@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_success_text" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/text" android:paddingLeft="@dimen/_5sdp" android:paddingTop="@dimen/_4sdp" android:paddingRight="@dimen/_5sdp" android:paddingBottom="@dimen/_4sdp" android:layout_width="wrap_content" android:foreground="?selectableItemBackground" android:drawablePadding="@dimen/_8sdp" android:paddingHorizontal="@dimen/_5sdp" android:paddingVertical="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Headline6" />
+</merge>

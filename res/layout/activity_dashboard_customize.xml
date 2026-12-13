@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_height="fill_parent" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/container" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/curveBg" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.google.android.material.card.MaterialCardView android:layout_margin="@dimen/_10sdp" style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_text_dark" android:text="@string/drag_icons_to_rearrange_them_the_icons_below_will_be_shown_in_the_home_page" style="@style/match_parent_wrap_content" />
+            </com.google.android.material.card.MaterialCardView>
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_marginLeft="@dimen/_10sdp" android:layout_marginRight="@dimen/_10sdp" style="@style/match_parent_wrap_content">
+                <com.google.android.material.card.MaterialCardView android:id="@id/card" android:layout_above="@id/posButton" app:layout_constraintBottom_toTopOf="@id/posButton" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" style="@style/match_parent_wrap_content">
+                    <LinearLayout android:layout_height="wrap_content" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/showcaseName" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:text="@string/payment_text" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Headline4" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:spanCount="4" style="@style/match_parent_wrap_content" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_marginTop="@dimen/_10sdp" android:text="@string/done_text" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/card" style="@style/match_parent_wrap_content" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/toolbarLayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+        <com.google.android.material.tabs.TabLayout android:id="@id/navigationTabBar" android:visibility="gone" style="@style/Widget.App.Tab" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <RelativeLayout android:id="@id/errorMessageLayout" android:background="@color/uikit_ec_color_card_bg" android:padding="@dimen/_32sdp" android:visibility="gone" android:layout_below="@id/toolbarLayout" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/messageTV" app:srcCompat="@drawable/ic_bg_referral_error" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_13ssp" android:gravity="center_horizontal" android:id="@id/messageTV" android:layout_marginBottom="@dimen/_30sdp" android:text="@string/error_occurred_while_trying_to_sync_ncontacts_with_the_server" android:layout_above="@id/retryButton" android:layout_centerHorizontal="true" style="@style/wrap_content" />
+        <com.google.android.material.button.MaterialButton android:id="@id/retryButton" android:text="@string/retry_label" android:layout_alignParentBottom="true" style="@style/match_parent_wrap_content" />
+    </RelativeLayout>
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/pager" android:layout_below="@id/toolbarLayout" style="@style/Widget.Uikit.ScrollView" />
+</RelativeLayout>

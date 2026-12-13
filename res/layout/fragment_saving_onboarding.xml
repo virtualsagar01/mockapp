@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/brandLogoIV" android:layout_width="@dimen/_120sdp" android:layout_height="@dimen/_30sdp" android:layout_marginTop="@dimen/_48sdp" android:src="@drawable/uikit_brand_logo_ic_full_colored" android:layout_marginStart="@dimen/_24sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/onboardingLottie" android:layout_width="@dimen/_350sdp" android:layout_height="@dimen/_300sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/brandLogoIV" app:layout_constraintVertical_chainStyle="packed" app:lottie_autoPlay="true" />
+    <LinearLayout android:layout_marginLeft="@dimen/_24sdp" android:layout_marginTop="@dimen/_26sdp" android:layout_marginRight="@dimen/_24sdp" android:layout_marginHorizontal="@dimen/_24sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/onboardingLottie" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/title" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/TextAppearance.Uikit.Headline2.SemiBold" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/body" android:layout_marginTop="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/TextAppearance.Uikit.Body" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

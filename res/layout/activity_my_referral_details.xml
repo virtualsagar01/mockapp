@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/parentLL" android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center_horizontal" android:id="@id/statementNoStatementTv" android:visibility="gone" android:text="@string/you_do_not_have_any_activities_yet" style="@style/TextAppearance.Uikit.Body" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/statementRecyclerView" android:paddingBottom="@dimen/_55sdp" android:visibility="visible" android:clipToPadding="false" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:id="@id/filterOption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_16sdp" android:text="@string/filter_text" app:icon="@drawable/uikit_28dp_ic_filter" app:layout_anchor="@id/parentLL" app:layout_anchorGravity="end|bottom|center" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <RelativeLayout android:id="@id/codeLayout" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center_vertical" android:id="@id/headerTitleTv" android:duplicateParentState="true" android:text="@string/confirmation_text" android:drawablePadding="@dimen/_8sdp" android:layout_centerVertical="true" android:layout_toStartOf="@id/iconCloseAlert" android:layout_alignParentStart="true" app:drawableStartCompat="@drawable/uikit_28dp_ic_info" style="@style/TextAppearance.Uikit.Headline6.Bold" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconCloseAlert" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/alertMessage" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Body2" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTV" android:paddingLeft="@dimen/layout_default_padding" android:paddingTop="@dimen/layout_default_half_padding" android:paddingRight="@dimen/layout_default_padding" android:paddingBottom="@dimen/layout_default_half_padding" android:layout_marginTop="@dimen/_14sdp" android:layout_marginBottom="@dimen/_14sdp" android:layout_marginVertical="@dimen/_14sdp" android:paddingHorizontal="@dimen/layout_default_padding" android:paddingVertical="@dimen/layout_default_half_padding" app:lv_background_drawable="@drawable/uikit_vd_rectangle_shape_medium_with_balance_bg_light_grey_tint" app:lv_label="@string/label_total_sum_assured" app:lv_value="0.0" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/agreementCb" android:layout_marginBottom="@dimen/layout_default_padding" app:check_required="true" style="@style/Widget.Uikit.CheckBox" />
+        <com.google.android.material.button.MaterialButton android:id="@id/confirmButton" android:layout_width="fill_parent" android:text="@string/confirm_label" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

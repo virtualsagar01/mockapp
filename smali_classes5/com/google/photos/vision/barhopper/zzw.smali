@@ -1,0 +1,6 @@
+.class public final Lcom/google/photos/vision/barhopper/zzw;
+.super Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzeb;
+.source "r8-map-id-af440316e7b988c2b9fd3d29947eb8fa88a0db4c59afb4eb31a48241ee927a4d"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzfn;

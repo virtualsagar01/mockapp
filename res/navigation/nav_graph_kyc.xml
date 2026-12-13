@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_kyc" app:startDestination="@id/kycLoadingFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="KycLoadingFragment" android:name="com.f1soft.esewa.mf.kyc.ui.loading.KycLoadingFragment" android:id="@id/kycLoadingFragment">
+        <action android:id="@id/action_loadingFragment_to_landingFragment" app:destination="@id/kycLandingFragment" app:popUpTo="@id/kycLandingFragment" />
+        <action android:id="@id/action_loadingFragment_to_kycViewFragment" app:destination="@id/kycViewFragment" app:popUpTo="@id/kycViewFragment" />
+        <action android:id="@id/action_loadingFragment_to_PersonalDetailFormFragment" app:destination="@id/personalDetailFormFragment" app:popUpTo="@id/personalDetailFormFragment" />
+        <action android:id="@id/action_loadingFragment_to_AddressDetailFormFragment" app:destination="@id/addressDetailFormFragment" app:popUpTo="@id/addressDetailFormFragment" />
+        <action android:id="@id/action_loadingFragment_to_AddressDetailForeignFormFragment" app:destination="@id/addressDetailForeignFormFragment" app:popUpTo="@id/addressDetailForeignFormFragment" />
+        <action android:id="@id/action_loadingFragment_to_IdentityDetailFromFragment" app:destination="@id/identityDetailFormFragment" app:popUpTo="@id/identityDetailFormFragment" />
+        <action android:id="@id/action_kycLoadingFragment_to_kycChangeFragment" app:destination="@id/kycChangeFragment" app:popUpTo="@id/kycChangeFragment" />
+    </fragment>
+    <fragment android:label="KycLandingFragment" android:name="com.f1soft.esewa.mf.kyc.ui.landing.KycLandingFragment" android:id="@id/kycLandingFragment">
+        <action android:id="@id/action_kycLandingFragment_to_PersonalDetailFormFragment" app:destination="@id/personalDetailFormFragment" app:popUpTo="@id/kycLandingFragment" />
+        <action android:id="@id/action_kycLandingFragment_to_AddressDetailFormFragment" app:destination="@id/addressDetailFormFragment" app:popUpTo="@id/kycLandingFragment" />
+        <action android:id="@id/action_kycLandingFragment_to_AddressDetailForeignFormFragment" app:destination="@id/addressDetailForeignFormFragment" app:popUpTo="@id/kycLandingFragment" />
+        <action android:id="@id/action_kycLandingFragment_to_IdentityDetailFormFragment" app:destination="@id/identityDetailFormFragment" app:popUpTo="@id/kycLandingFragment" />
+        <action android:id="@id/action_kycLandingFragment_to_kycViewFragment" app:destination="@id/kycViewFragment" app:popUpTo="@id/kycLandingFragment" />
+    </fragment>
+    <fragment android:label="KycViewFragment" android:name="com.f1soft.esewa.mf.kyc.ui.view.main.KycViewFragment" android:id="@id/kycViewFragment">
+        <action android:id="@id/action_kycViewFragment_to_kycLandingFragment" app:destination="@id/kycLandingFragment" />
+        <action android:id="@id/action_kycViewFragment_to_personalDetailFormFragment" app:destination="@id/personalDetailFormFragment" />
+        <action android:id="@id/action_kycViewFragment_to_addressDetailFormFragment" app:destination="@id/addressDetailFormFragment" />
+        <action android:id="@id/action_kycViewFragment_to_addressDetailForeignFormFragment" app:destination="@id/addressDetailForeignFormFragment" />
+        <action android:id="@id/action_kycViewFragment_to_identityDetailFormFragment" app:destination="@id/identityDetailFormFragment" />
+        <action android:id="@id/action_kycViewFragment_to_kycChangeFragment" app:destination="@id/kycChangeFragment" app:popUpTo="@id/kycChangeFragment" />
+    </fragment>
+    <fragment android:label="KycChangeFragment" android:name="com.f1soft.esewa.mf.kyc.ui.form.change.KycChangeFormFragment" android:id="@id/kycChangeFragment">
+        <action android:id="@id/action_kycChangeFragment_to_kycViewFragment" app:destination="@id/kycViewFragment" />
+    </fragment>
+    <fragment android:label="PersonalDetailFormFragment" android:name="com.f1soft.esewa.mf.kyc.ui.form.personal.PersonalDetailFormKycFormFragment" android:id="@id/personalDetailFormFragment">
+        <action android:id="@id/action_personalDetailFormFragment_to_kycLandingFragment" app:destination="@id/kycLandingFragment" />
+        <action android:id="@id/action_personalDetailFormFragment_to_addressDetailFormFragment" app:destination="@id/addressDetailFormFragment" />
+        <action android:id="@id/action_personalDetailFormFragment_to_addressDetailForeignFormFragment" app:destination="@id/addressDetailForeignFormFragment" />
+        <action android:id="@id/action_personalDetailFormFragment_to_identityDetailFormFragment" app:destination="@id/identityDetailFormFragment" />
+        <action android:id="@id/action_personalDetailFormFragment_to_kycViewFragment" app:destination="@id/kycViewFragment" />
+    </fragment>
+    <fragment android:label="AddressDetailFormFragment" android:name="com.f1soft.esewa.mf.kyc.ui.form.address.AddressDetailFormKycFormFragment" android:id="@id/addressDetailFormFragment">
+        <action android:id="@id/action_addressDetailFormFragment_to_landingFragment" app:destination="@id/kycLandingFragment" app:popUpTo="@id/kycLandingFragment" />
+        <action android:id="@id/action_addressDetailFormFragment_to_personalDetailFormFragment" app:destination="@id/personalDetailFormFragment" app:popUpTo="@id/personalDetailFormFragment" />
+        <action android:id="@id/action_addressDetailFormFragment_to_identityDetailFormFragment" app:destination="@id/identityDetailFormFragment" />
+        <action android:id="@id/action_addressDetailFormFragment_to_kycViewFragment" app:destination="@id/kycViewFragment" />
+    </fragment>
+    <fragment android:label="AddressDetailForeignFormFragment" android:name="com.f1soft.esewa.mf.kyc.ui.form.foreign.AddressDetailForeignFormKycFormFragment" android:id="@id/addressDetailForeignFormFragment">
+        <action android:id="@id/action_addressDetailForeignFormFragment_to_landingFragment" app:destination="@id/kycLandingFragment" app:popUpTo="@id/kycLandingFragment" />
+        <action android:id="@id/action_addressDetailForeignFormFragment_to_personalDetailFormFragment" app:destination="@id/personalDetailFormFragment" app:popUpTo="@id/personalDetailFormFragment" />
+        <action android:id="@id/action_addressDetailForeignFormFragment_to_identityDetailFormFragment" app:destination="@id/identityDetailFormFragment" />
+        <action android:id="@id/action_addressDetailForeignFormFragment_to_kycViewFragment" app:destination="@id/kycViewFragment" />
+    </fragment>
+    <fragment android:label="IdentityDetailFormFragment" android:name="com.f1soft.esewa.mf.kyc.ui.form.identity.IdentityDetailFormKycFormFragment" android:id="@id/identityDetailFormFragment">
+        <action android:id="@id/action_identityDetailFormFragment_to_kycLanding" app:destination="@id/kycLandingFragment" />
+        <action android:id="@id/action_identityDetailFormFragment_to_addressDetailFormFragment" app:destination="@id/addressDetailFormFragment" />
+        <action android:id="@id/action_identityDetailFormFragment_to_addressDetailForeignFormFragment" app:destination="@id/addressDetailForeignFormFragment" />
+        <action android:id="@id/action_identityDetailFormFragment_to_personalDetailFormFragment" app:destination="@id/personalDetailFormFragment" />
+        <action android:id="@id/action_identityDetailFormFragment_to_kycViewFragment" app:destination="@id/kycViewFragment" />
+        <action android:id="@id/action_kycIdentityDetailForm_to_kycSuccessSubmission" app:destination="@id/kycSubmissionSuccessFragment" />
+    </fragment>
+    <fragment android:label="KycSuccessSubmission" android:name="com.f1soft.esewa.mf.kyc.ui.form.success.KycSuccessSubmissionFragment" android:id="@id/kycSubmissionSuccessFragment">
+        <action android:id="@id/action_kycSuccess_to_kycViewFragment" app:destination="@id/kycViewFragment" />
+        <argument android:name="message" app:argType="string" />
+    </fragment>
+</navigation>

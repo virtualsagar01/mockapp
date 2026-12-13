@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/uikit_28dp_ic_insurance_premium" android:id="@id/esewaHiBuyPolicyFragment" android:title="@string/app_hi_title_buy_policy" />
+    <item android:icon="@drawable/uikit_28dp_ic_pay_policy" android:id="@id/esewaHiMyPolicyFragment" android:title="@string/app_hi_title_my_policy" />
+    <item android:icon="@drawable/uikit_28dp_ic_hospital" android:id="@id/esewaHiCashlessHospitalFragment" android:title="@string/app_hi_title_cashless_hospital" />
+    <item android:icon="@drawable/uikit_28dp_ic_airline_more" android:id="@id/esewaHiMoreFragment" android:title="@string/app_hi_title_more" />
+</menu>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/searchCard" app:cardCornerRadius="0.0dip" style="@style/Widget.Uikit.CardView.NoPadding"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/searchEditText" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="0.0dip" android:layout_marginRight="@dimen/_16sdp" android:hint="@string/search_bank_hint" android:drawableEnd="@drawable/uikit_24dp_ic_search" android:layout_marginHorizontal="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.MaterialEditText" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/dateLayout" android:background="@drawable/uikit_img_widget_background" android:layout_width="145.0dip" android:layout_height="145.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/imgLogo" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_margin="10.0dip" android:src="@drawable/uikit_img_widget_logo" android:contentDescription="@string/cal_widget_content_desc_esewa_calendar" />
+    <TextView android:textColor="@color/uikit_ec_color_white" android:id="@id/dayTextView" android:layout_width="wrap_content" android:layout_marginTop="16.0dip" android:maxLines="1" android:includeFontPadding="false" android:layout_centerHorizontal="true" style="@style/TextAppearance.Uikit.Headline4.Widget.SemiBold" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/uikit_ec_color_white" android:id="@id/mothYearTextView" android:layout_width="wrap_content" android:includeFontPadding="false" android:layout_below="@id/dayTextView" android:layout_centerHorizontal="true" style="@style/TextAppearance.Uikit.Headline6.Bold" />
+    <TextView android:textColor="@color/uikit_ec_color_white" android:id="@id/dayOfWeekTextView" android:layout_width="wrap_content" android:includeFontPadding="false" android:layout_below="@id/mothYearTextView" android:layout_centerHorizontal="true" style="@style/TextAppearance.Uikit.Headline5.Widget" />
+    <TextView android:textColor="@color/uikit_ec_color_white" android:id="@id/holidayTextView" android:visibility="visible" android:layout_width="wrap_content" android:layout_marginTop="18.0dip" android:includeFontPadding="false" android:layout_below="@id/dayOfWeekTextView" android:layout_centerHorizontal="true" style="@style/TextAppearance.Uikit.SubCaption.Widget" />
+</RelativeLayout>

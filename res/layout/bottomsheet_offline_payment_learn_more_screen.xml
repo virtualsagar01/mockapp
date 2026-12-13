@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:background="@color/uikit_ec_color_surface_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/ThemeOverlay.Uikit.AppBarLayout" android:gravity="center_vertical" android:background="@color/uikit_ec_color_surface_bg" android:paddingLeft="@dimen/_16sdp" android:paddingRight="@dimen/_16sdp" android:layout_width="fill_parent" android:layout_height="@dimen/uikit_toolbar_overhang_height" android:paddingHorizontal="@dimen/_16sdp" app:elevation="0.0dip">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/backButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/app_content_description_navigate_up" app:srcCompat="@drawable/uikit_28dp_ic_back" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/learnMoreRecyclerView" android:paddingBottom="@dimen/_80sdp" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.RecyclerView.MatchParent" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

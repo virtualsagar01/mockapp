@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/messageCV" android:visibility="gone" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/messageTV" style="@style/match_parent_wrap_content" />
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/layoutProduct" android:visibility="gone" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <LinearLayout android:gravity="center_vertical" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.image.ProductImageView android:id="@id/product_icon" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" style="@style/Widget.ProductImageView.RoundedSquare" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/productNameTV" android:maxLines="2" android:layout_marginStart="@dimen/_8sdp" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:textAppearance="@style/TextAppearance.Uikit.Headline6" android:id="@id/titleATV" android:visibility="gone" android:layout_marginBottom="@dimen/_8sdp" style="@style/wrap_content_match_parent" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecylerview" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEdittext" android:visibility="gone" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerPackage" android:visibility="gone" app:cs_floatingLabelText="@string/package_gham_power_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerSubPackage" android:visibility="gone" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerChildPackage" android:visibility="gone" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountET" android:visibility="gone" app:cet_text="@string/zero_text" style="@style/Widget.Uikit.CustomEditText.Amount" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTv" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/amount_npr_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

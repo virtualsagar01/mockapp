@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingTop="@dimen/_8sdp" android:paddingBottom="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.pageheader.title.TitlePageHeader android:enabled="true" android:id="@id/title" app:tph_state="normal" style="@style/match_parent_wrap_content" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/valueRv" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/Widget.Uikit.RecyclerView" />
+</LinearLayout>

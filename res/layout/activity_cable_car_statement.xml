@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium.NoClip">
+            <include android:id="@id/layoutStatementInformation" layout="@layout/layout_statement_information" />
+            <com.google.android.material.card.MaterialCardView android:id="@id/ticketOptionLayout" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:gravity="center_vertical" android:id="@id/ticketOptionTitleTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/ticket_option_text" style="@style/TextAppearance.Uikit.Headline5" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/sendTicketEmailTv" android:visibility="gone" android:text="@string/send_ticket_email_text" app:drawableStartCompat="@drawable/uikit_28dp_ic_send_mail" style="@style/Widget.App.List.Clickable.TextView" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/shareTicketTv" android:text="@string/share_ticket_pdf_text" app:drawableStartCompat="@drawable/uikit_28dp_ic_send_mail" style="@style/Widget.App.List.Clickable.TextView" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/downloadTicketTv" android:text="@string/download_ticket_pdf_text" app:drawableStartCompat="@drawable/uikit_28dp_ic_download_1" style="@style/Widget.App.List.Clickable.TextView" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/payCircleActionsCardView" android:visibility="gone" android:layout_marginBottom="@dimen/_16sdp" app:cardElevation="0.0dip" style="@style/Widget.Uikit.CardView.NoPadding">
+                <include android:id="@id/layoutPayCircleActions" layout="@layout/layout_content_pay_circle_actions" />
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                    <com.esewa.uikit.image.ProductImageView android:id="@id/layoutIcon" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" android:layout_marginTop="@dimen/_8sdp" android:layout_marginEnd="@dimen/_8sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.ProductImageView.RoundedSquare" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/label" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:text="@string/cable_car" android:layout_marginStart="@dimen/_6sdp" android:layout_toStartOf="@id/txnAmountLayout" android:layout_toEndOf="@id/layoutIcon" app:layout_constraintStart_toEndOf="@id/layoutIcon" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:id="@id/productNameTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4sdp" android:maxLines="3" android:layout_below="@id/label" android:layout_marginStart="@dimen/_40sdp" android:layout_toEndOf="@id/layoutIcon" app:layout_constraintStart_toStartOf="@id/label" app:layout_constraintTop_toBottomOf="@id/txnAmountLayout" style="@style/TextAppearance.Uikit.Body" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary_text" android:id="@id/statusTV" android:background="@color/uikit_ec_color_success_bg_light" android:paddingLeft="@dimen/_10sdp" android:paddingTop="@dimen/_2sdp" android:paddingRight="@dimen/_10sdp" android:paddingBottom="@dimen/_2sdp" android:layout_marginTop="@dimen/_2sdp" android:textAllCaps="true" android:layout_marginStart="@dimen/_6sdp" android:paddingHorizontal="@dimen/_10sdp" android:paddingVertical="@dimen/_2sdp" app:layout_constraintStart_toEndOf="@id/layoutIcon" app:layout_constraintTop_toBottomOf="@id/productNameTv" style="@style/TextAppearance.Uikit.Caption" />
+                    <LinearLayout android:gravity="center_vertical" android:id="@id/txnAmountLayout" android:layout_width="wrap_content" android:layout_alignParentEnd="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/transactionAmountIV" android:visibility="invisible" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/txnAmountTV" style="@style/wrap_content" />
+                    </LinearLayout>
+                    <com.google.android.material.divider.MaterialDivider android:id="@id/viewLine1" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_below="@id/statusTV" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/statusTV" style="@style/Widget.Uikit.Divider" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/individualStatementUpperBodyRv" android:layout_below="@id/viewLine1" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/viewLine1" app:spanCount="2" style="@style/Widget.Uikit.RecyclerView.Grid.MatchParent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/ticketDetailCv" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/ticket_details" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+                    <LinearLayout android:paddingLeft="@dimen/_4sdp" android:paddingRight="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:layout_width="0.0dip" android:text="@string/sn" android:layout_weight="0.2" style="@style/TextAppearance.Uikit.Overline.Medium" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:layout_width="0.0dip" android:text="@string/ticket_no" android:layout_weight="0.5" style="@style/TextAppearance.Uikit.Overline.Medium" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:layout_width="0.0dip" android:text="@string/passenger" android:layout_weight="0.4" style="@style/TextAppearance.Uikit.Overline.Medium" />
+                    </LinearLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/detailRecyclerView" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/contactPersonDetailCV" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/buyer_details" style="@style/TextAppearance.Uikit.Headline5" />
+                    <androidx.appcompat.widget.AppCompatImageView android:gravity="center" android:id="@id/icon" android:background="@drawable/background_grey_round_corner" android:padding="@dimen/_8sdp" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_below="@id/title" app:srcCompat="@drawable/ic_phone" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/contactPersonLabel" android:text="@string/contacts_text" android:layout_below="@id/title" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/icon" style="@style/wrap_content" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/contactPersonNameTV" android:layout_below="@id/contactPersonLabel" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/icon" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/contactPersonDetailTV" android:layout_marginTop="@dimen/_4sdp" android:layout_below="@id/contactPersonNameTV" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/icon" style="@style/wrap_content" />
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.button.MaterialButton android:id="@id/finishButton" android:layout_marginTop="@dimen/layout_default_padding" android:text="@string/done_text" style="@style/match_parent_wrap_content" />
+            <com.google.android.material.button.MaterialButton android:id="@id/raiseIssueButton" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_16sdp" android:text="@string/raise_issue_button_label" style="@style/Widget.Uikit.Buttons.Secondary.Outlined" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

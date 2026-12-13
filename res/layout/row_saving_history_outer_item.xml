@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingBottom="@dimen/layout_default_padding" style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/dateTV" style="@style/TextAppearance.Uikit.Overline2" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/statementRecyclerView" android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.RecyclerView" />
+</LinearLayout>

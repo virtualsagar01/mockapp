@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivLogo" android:background="@drawable/uikit_vd_oval_with_secondary_bg_light_tint" android:layout_width="@dimen/_40sdp" android:layout_height="@dimen/_40sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_img_hi_insurance_policy" />
+    <LinearLayout android:id="@id/llPolicyInfo" android:layout_width="0.0dip" android:layout_marginStart="@dimen/_12sdp" app:layout_constraintBottom_toBottomOf="@id/ivLogo" app:layout_constraintEnd_toStartOf="@id/btnPositive" app:layout_constraintStart_toEndOf="@id/ivLogo" app:layout_constraintTop_toTopOf="@id/ivLogo" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <LinearLayout android:paddingTop="@dimen/_2sdp" android:paddingBottom="@dimen/_2sdp" android:paddingVertical="@dimen/_2sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary_text" android:id="@id/tvHiPlan" style="@style/TextAppearance.Uikit.SubCaption2.Medium" />
+            <com.google.android.material.button.MaterialButton android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/btnRenewOptional" android:visibility="gone" android:text="@string/app_hi_btn_text_renew" android:layout_marginStart="@dimen/_8sdp" android:backgroundTint="@color/uikit_ec_color_secondary_bg_light" style="@style/Widget.Uikit.Buttons.White.Contained.Small" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/tvClientName" android:layout_marginTop="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Body2.Medium" />
+        <LinearLayout android:id="@id/llContactNumber" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/tvContactNumber" style="@style/TextAppearance.Uikit.SubCaption" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:layout_width="@dimen/_12sdp" android:layout_height="@dimen/_12sdp" android:layout_marginStart="@dimen/_2sdp" app:srcCompat="@drawable/uikit_16dp_ic_check" />
+        </LinearLayout>
+    </LinearLayout>
+    <Button android:id="@id/btnPositive" android:visibility="gone" android:text="@string/app_hi_btn_title_claim_status" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+</androidx.constraintlayout.widget.ConstraintLayout>

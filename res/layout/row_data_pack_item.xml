@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/datapackCardView" android:layout_margin="@dimen/_2sdp" app:contentPadding="@dimen/_4sdp" style="@style/wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <com.google.android.material.card.MaterialCardView app:contentPadding="@dimen/_1sdp" style="@style/wrap_content">
+            <com.google.android.material.imageview.ShapeableImageView android:id="@id/productIcon" android:layout_width="@dimen/icon_size" android:layout_height="@dimen/icon_size" android:scaleType="centerInside" style="@style/Widget.Uikit.ShapeableImageView.Corner12dp" />
+        </com.google.android.material.card.MaterialCardView>
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_white" android:id="@id/productName" android:layout_marginLeft="@dimen/_10sdp" android:layout_marginRight="@dimen/_10sdp" android:layout_marginHorizontal="@dimen/_10sdp" style="@style/TextAppearance.Uikit.Headline5" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

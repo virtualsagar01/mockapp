@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/dateTV" android:padding="@dimen/_4sdp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4sdp" android:layout_marginBottom="@dimen/_2sdp" android:layout_marginStart="@dimen/_2sdp" style="@style/TextAppearance.Uikit.Body" />
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/referralRecyclerView" android:visibility="visible" android:clipToPadding="false" style="@style/match_parent_wrap_content" />
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

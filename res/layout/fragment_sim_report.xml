@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/emptyStateLL" style="@style/Widget.App.EmptyState.Container">
+        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyMessage" android:text="@string/no_point_available_text" style="@style/Widget.App.EmptyState.Title" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/pointManagementRv" style="@style/match_parent_wrap_content" />
+</LinearLayout>

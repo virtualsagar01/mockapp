@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/uikit_28dp_ic_share_white" android:id="@id/pdf_share" android:title="@string/share_label" app:showAsAction="always" />
+    <item android:icon="@drawable/uikit_28dp_ic_pdf_white" android:id="@id/pdf_download" android:title="@string/download_text" app:showAsAction="always" />
+</menu>

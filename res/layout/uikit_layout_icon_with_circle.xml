@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout style="@style/wrap_content">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <View android:layout_gravity="center" android:id="@id/ivBackground" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/ivIcon" android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" />
+        </FrameLayout>
+    </FrameLayout>
+</merge>

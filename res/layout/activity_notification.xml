@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_height="fill_parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <ScrollView android:id="@id/errorMessageCard" android:visibility="gone" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/fundStatusCV" style="@style/Widget.Uikit.ScrollView">
+            <com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginStart="@dimen/_10sdp" android:layout_marginEnd="@dimen/_10sdp" app:cardCornerRadius="@dimen/_10sdp">
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/errorMsgImage" app:srcCompat="@drawable/ic_es_statement" style="@style/Widget.App.EmptyState.Image" />
+                    <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/errorText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/no_notification_msg" style="@style/TextAppearance.Uikit.Headline5" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </ScrollView>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/notificationsRV" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/fundStatusCV" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/fundStatusCV" app:cardElevation="0.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+            <HorizontalScrollView android:id="@id/fundStatusHS" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.ScrollView.WrapContent">
+                <RadioGroup style="@style/Widget.Uikit.RadioGroup.Tab">
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/allRB" android:text="@string/all" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/eSewaCircleRB" android:text="eSewa Circle" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/paymentsRB" android:text="@string/payments_label" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/offersRB" android:text="@string/offers_label" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/remindersRB" android:text="@string/reminders_label" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/activitesRB" android:text="@string/activities_label" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/promocodeRB" android:text="@string/promocode_label" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/noticeRB" android:text="@string/notice_label" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/merchantAlertRB" android:text="@string/merchant_alert_label" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+                    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/othersRB" android:text="@string/others_label" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+                </RadioGroup>
+            </HorizontalScrollView>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:id="@id/fab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_16sdp" android:text="@string/filter_text" app:icon="@drawable/uikit_28dp_ic_filter" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+        <FrameLayout android:id="@id/overlayProgressView" android:background="@color/uikit_color_screen" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="0.0dip" android:layout_height="0.0dip" android:elevation="@dimen/_20sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" style="@style/Widget.Uikit.CircularProgressIndicator.Large" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

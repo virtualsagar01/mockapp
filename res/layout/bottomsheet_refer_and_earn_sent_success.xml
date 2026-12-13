@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/_150sdp" android:layout_height="@dimen/_90sdp" app:srcCompat="@drawable/ic_congratulations_bg" />
+        <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center_horizontal" android:id="@id/titleLabel" android:text="@string/invitation_sent_label" style="@style/TextAppearance.Uikit.Headline4" />
+        <View android:layout_gravity="center_horizontal" android:background="@color/uikit_ec_color_primary" android:layout_width="@dimen/_8sdp" android:layout_height="@dimen/_2sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" />
+        <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/successMsgTV" style="@style/TextAppearance.Uikit.Body" />
+        <View android:layout_gravity="center_horizontal" android:background="@color/uikit_ec_color_primary" android:layout_width="@dimen/_8sdp" android:layout_height="@dimen/_2sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" />
+        <LinearLayout android:gravity="center_horizontal" android:id="@id/numberLayout" android:paddingLeft="@dimen/_10sdp" android:paddingRight="@dimen/_10sdp" android:paddingBottom="@dimen/_5sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:text="@string/referred_phone_no" style="@style/TextAppearance.Uikit.Body2" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/referredMobileNoTV" android:layout_marginStart="@dimen/_5sdp" style="@style/TextAppearance.Uikit.Headline6" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:gravity="center" android:id="@id/noteTV" android:background="@drawable/bg_grey_dash_border" android:padding="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Label" />
+        <include android:id="@id/alertButtons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

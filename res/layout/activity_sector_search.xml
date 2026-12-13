@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <include android:id="@id/genericSearchLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/search_layout" />
+        <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+                    <LinearLayout android:id="@id/recentSearchLL" android:background="@color/uikit_ec_color_surface_bg" android:visibility="gone" android:layout_marginBottom="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingSmall">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/recent_search_label" style="@style/TextAppearance.Uikit.Headline6.SemiBold" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/recentSearchRV" style="@style/match_parent_wrap_content" />
+                    </LinearLayout>
+                    <LinearLayout android:background="@color/uikit_ec_color_surface_bg" android:paddingBottom="@dimen/_8sdp" android:layout_marginBottom="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/locationTitle" android:layout_marginTop="@dimen/_12sdp" android:text="@string/all_destination_label" android:layout_marginStart="@dimen/_6sdp" style="@style/TextAppearance.Uikit.Headline6.SemiBold" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/sectorsRV" style="@style/match_parent_wrap_content" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

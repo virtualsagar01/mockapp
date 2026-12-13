@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/contract_document_text" style="@style/TextAppearance.Uikit.Headline5" />
+            <com.google.android.material.card.MaterialCardView android:clipChildren="false" android:clipToPadding="false" style="@style/match_parent_wrap_content">
+                <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <LinearLayout android:id="@id/contractImageLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/contractImageButton" android:text="@string/upload_contract_document_text" style="@style/Widget.Kyc_Document_Button" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/contractIV" android:visibility="gone" android:layout_height="@dimen/_125sdp" style="@style/match_parent_wrap_content" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/contractRequiredTV" style="@style/Widget.App.Text.Error" />
+                    </LinearLayout>
+                    <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/_14sdp" style="@style/match_parent_wrap_content">
+                        <com.google.android.material.button.MaterialButton android:id="@id/contractImageView" android:visibility="visible" android:text="@string/view_image_text" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+                        <com.google.android.material.button.MaterialButton android:id="@id/contractEditIV" android:contentDescription="@string/edit_text" app:icon="@drawable/uikit_28dp_ic_edit" app:iconPadding="0.0dip" app:iconTint="@color/mtrl_text_btn_text_color_selector" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <LinearLayout android:id="@id/panImageLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/panImageButton" android:text="@string/additional_document_text" style="@style/Widget.Kyc_Document_Button" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/panIV" android:visibility="gone" android:layout_height="@dimen/_125sdp" style="@style/match_parent_wrap_content" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/panRequiredTV" style="@style/Widget.App.Text.Error" />
+                    </LinearLayout>
+                    <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/_14sdp" style="@style/match_parent_wrap_content">
+                        <com.google.android.material.button.MaterialButton android:id="@id/panImageView" android:visibility="visible" android:text="@string/view_image_text" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+                        <com.google.android.material.button.MaterialButton android:id="@id/panEditIV" android:contentDescription="@string/edit_text" app:icon="@drawable/uikit_28dp_ic_edit" app:iconPadding="0.0dip" app:iconTint="@color/mtrl_text_btn_text_color_selector" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.button.MaterialButton android:id="@id/buttonSubmit" android:layout_marginTop="@dimen/_8sdp" android:text="@string/submit_text_button_placeholder" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

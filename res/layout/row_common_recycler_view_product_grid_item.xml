@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="?selectableItemBackground" android:paddingTop="@dimen/layout_default_padding" android:paddingBottom="@dimen/layout_default_padding" android:paddingVertical="@dimen/layout_default_padding" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/img_frame" android:background="@drawable/uikit_vd_rectangle_shape_large_with_secondary_bg_light_tint" android:layout_width="@dimen/_64sdp" android:layout_height="@dimen/_64sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.imageview.ShapeableImageView android:id="@id/icon" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/_4sdp" app:srcCompat="@drawable/uikit_ic_placeholder_square_transparent" style="@style/Widget.Uikit.ShapeableImageView.CornerLarge" />
+    </FrameLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:gravity="center|top" android:id="@id/productName" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:layout_marginHorizontal="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/img_frame" style="@style/TextAppearance.Uikit.Body2" />
+    <include android:id="@id/layoutOffer" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/img_frame" layout="@layout/layout_offer" />
+</androidx.constraintlayout.widget.ConstraintLayout>

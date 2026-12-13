@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_marginTop="@dimen/_16sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/labelTV" app:layout_constraintBottom_toBottomOf="@id/switchLayout" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Body2.Medium" />
+    <androidx.appcompat.widget.SwitchCompat android:id="@id/switchLayout" android:padding="0.0dip" android:layout_width="@dimen/_50sdp" android:layout_height="@dimen/_20sdp" android:checked="false" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Switch" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/infoTV" android:layout_marginTop="@dimen/_6sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/switchLayout" style="@style/TextAppearance.Uikit.Caption" />
+    <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountET" android:visibility="gone" android:layout_marginTop="@dimen/_minus10sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/infoTV" app:mat_floatingLabelText="" app:mat_isRequired="false" style="@style/Widget.Uikit.MaterialEditText.Amount.Decimal" />
+</androidx.constraintlayout.widget.ConstraintLayout>

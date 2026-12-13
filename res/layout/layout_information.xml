@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/descriptionLayout" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/logo" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" app:layout_constraintBottom_toBottomOf="@id/cancelButton" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="@id/cancelButton" app:srcCompat="@drawable/uikit_28dp_ic_info" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/headingTV" android:text="@string/information_label" app:layout_constraintBottom_toBottomOf="@id/cancelButton" app:layout_constraintLeft_toRightOf="@id/logo" app:layout_constraintRight_toLeftOf="@id/cancelButton" app:layout_constraintTop_toTopOf="@id/cancelButton" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/cancelButton" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        <com.google.android.material.divider.MaterialDivider android:id="@id/line" android:layout_marginTop="@dimen/_8sdp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/headingTV" style="@style/Widget.Uikit.Divider" />
+        <WebView android:id="@id/desWebView" android:scrollbars="none" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:overScrollMode="never" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/line" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

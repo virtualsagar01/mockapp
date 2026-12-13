@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/frame1" android:background="@drawable/uikit_vd_oval_card_bg_with_border_color_stroke" android:padding="@dimen/_2sdp" android:visibility="gone" android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.imageview.ShapeableImageView android:id="@id/image1" android:background="@color/uikit_ec_color_card_bg" android:scaleType="centerCrop" app:srcCompat="@drawable/uikit_ic_placeholder_square" style="@style/Widget.Uikit.ShapeableImageView.50Percent" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/frame2" android:background="@drawable/uikit_vd_oval_card_bg_with_border_color_stroke" android:padding="@dimen/_2sdp" android:visibility="gone" android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" android:layout_marginTop="@dimen/_6sdp" android:layout_marginStart="@dimen/_6sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.imageview.ShapeableImageView android:id="@id/image2" android:background="@color/uikit_ec_color_card_bg" android:scaleType="centerCrop" app:srcCompat="@drawable/uikit_ic_placeholder_square" style="@style/Widget.Uikit.ShapeableImageView.50Percent" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

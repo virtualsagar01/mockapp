@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:text="@string/payment_info" style="@style/TextAppearance.Uikit.Headline4" />
+            <RelativeLayout android:gravity="center_vertical" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_marginTop="@dimen/_4sdp" android:text="@string/payout_amount" style="@style/wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textStyle="bold" android:id="@id/payoutAmountTV" android:text="@string/na_text" android:layout_alignParentEnd="true" style="@style/wrap_content" />
+            </RelativeLayout>
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/txnDateTV" android:layout_marginTop="@dimen/_8sdp" app:lv_label="@string/transaction_date_label" app:lv_label_text_size="@dimen/_10ssp" style="@style/wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/sender_info" style="@style/TextAppearance.Uikit.Headline4" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/senderDropArrowIV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/_8sdp" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_caret_down" style="@style/wrap_content" />
+            </RelativeLayout>
+            <LinearLayout android:id="@id/senderDetailLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/senderNameTV" android:layout_marginTop="@dimen/_12sdp" app:lv_label="@string/name" app:lv_label_text_size="@dimen/_10ssp" style="@style/wrap_content" />
+                <LinearLayout android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/senderAddressTV" android:layout_width="fill_parent" android:layout_height="wrap_content" app:lv_label="@string/address_label" app:lv_label_text_size="@dimen/_10ssp" />
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/senderCountryTV" android:layout_width="fill_parent" android:layout_height="wrap_content" app:lv_label="@string/country_label" app:lv_label_text_size="@dimen/_10ssp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <RelativeLayout android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/receiver_info" style="@style/TextAppearance.Uikit.Headline4" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/receiverDropArrowIV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/_8sdp" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_caret_down" style="@style/wrap_content" />
+            </RelativeLayout>
+            <LinearLayout android:id="@id/receiverDetailLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/receiverNameTV" android:layout_marginTop="@dimen/_12sdp" app:lv_label="@string/name" app:lv_label_text_size="@dimen/_10ssp" style="@style/wrap_content" />
+                <LinearLayout android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/receiverPhoneTV" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:lv_label="@string/phone_number" app:lv_label_text_size="@dimen/_10ssp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

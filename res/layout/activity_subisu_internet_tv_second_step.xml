@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/customer_details_title" style="@style/TextAppearance.Uikit.Headline6" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/customerDetailsRV" style="@style/match_parent_wrap_content" />
+        <com.google.android.material.divider.MaterialDivider android:id="@id/divider2" android:layout_marginTop="@dimen/_12sdp" style="@style/Widget.Uikit.Divider" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/serviceDetailLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_12sdp" android:text="@string/service_details_text" style="@style/TextAppearance.Uikit.Headline6" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/serviceDetailsRV" style="@style/match_parent_wrap_content" />
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/progressbar" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" style="@style/wrap_content" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/paymentTypeSpinner" android:visibility="gone" app:cs_floatingLabelText="@string/label_payment_type" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/setupBoxSpinner" android:visibility="gone" app:cs_floatingLabelText="@string/label_setup_box" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/selectPlanSpineer" android:visibility="gone" app:cs_floatingLabelText="@string/select_plan" style="@style/Widget.Uikit.MaterialSpinner" />
+        <com.google.android.material.divider.MaterialDivider android:id="@id/divider" android:layout_marginTop="@dimen/_10sdp" style="@style/Widget.Uikit.Divider" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/validForTv" android:paddingTop="@dimen/_10sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/label_text_valid_for" app:lv_label_style="bold" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountLayout" android:paddingTop="@dimen/_10sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" app:lv_label_style="bold" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

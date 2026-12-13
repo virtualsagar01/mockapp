@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip">
+        <com.google.android.material.card.MaterialCardView android:visibility="gone" app:contentPadding="@dimen/_16sdp" style="@style/match_parent_wrap_content">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:text="@string/notice_title" android:drawablePadding="@dimen/_4sdp" android:drawableStart="@drawable/uikit_28dp_ic_info" style="@style/TextAppearance.Uikit.Headline5" />
+                <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_marginTop="@dimen/_8sdp" android:text="@string/request_money_notice_msg" style="@style/TextAppearance.Uikit.Body2" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/pendingMsg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/request_details_title" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintHorizontal_weight="6.8" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/manageButton" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecylerview" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

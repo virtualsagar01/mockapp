@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <ScrollView android:id="@id/scrllvwNo1" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <LinearLayout android:id="@id/pickupLayout" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mctnEdittext" android:inputType="number" app:cet_floatingLabelText="@string/mctn_text" app:cet_maxLength="10" app:cet_regex="@string/regex_wu_mtcn" style="@style/Widget.Uikit.CustomEditText" />
+                <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/relationshipSpinner" app:cs_floatingLabelText="@string/relationship_to_sender_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/purposeOfTransactionSpinner" app:cs_floatingLabelText="@string/purpose_of_transaction_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/additionalInfoLayout" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/firstNameEdittext" app:cet_floatingLabelText="@string/senders_first_name_text" style="@style/Widget.Uikit.CustomEditText.FirstName" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/lastNameEdittext" app:cet_floatingLabelText="@string/senders_last_name_text" style="@style/Widget.Uikit.CustomEditText.LastName" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/expectedAmountEdittext" app:cet_floatingLabelText="@string/expected_amount_text" app:cet_maximum="500" app:cet_minimum="10" style="@style/Widget.Uikit.CustomEditText.Amount" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/countryTextView" app:cet_floatingLabelText="@string/originating_country_text" style="@style/Widget.Uikit.CustomEditText" />
+            </LinearLayout>
+            <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium.NoClip">
+        <com.google.android.material.card.MaterialCardView android:layout_width="wrap_content" android:layout_marginBottom="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/promoCodeButton" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_8sdp" android:text="@string/promo_code_label" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_8sdp" style="@style/wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/redeemButton" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_8sdp" android:text="@string/redeem_label" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_8sdp" style="@style/wrap_content" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:id="@id/redeemCV" android:visibility="gone" style="@style/match_parent_wrap_content">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:text="@string/redeem_label" style="@style/TextAppearance.Uikit.Headline5" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/redeem_small_desc" style="@style/TextAppearance.Uikit.Caption" />
+                <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/promoCodeET" app:mat_floatingLabelText="@string/enter_code_text" style="@style/Widget.Uikit.MaterialEditText" />
+                <LinearLayout android:id="@id/promoCodeAppliedLL" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <include android:id="@id/promoCodeCommission" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_12sdp" layout="@layout/custom_view_promo_code_commission" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:id="@id/termsAndConditionsTV" android:layout_marginTop="@dimen/_10sdp" android:text="@string/redeem_terms_and_conditions_label" style="@style/wrap_content" />
+                </LinearLayout>
+                <include android:id="@id/buttons" layout="@layout/proceed_clear_button_layout" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout android:id="@id/promoCodeLL" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+            <com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView.NoPadding">
+                <LinearLayout android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <LinearLayout android:gravity="center_horizontal" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:gravity="center" android:id="@id/availablePromoCodeTV" android:background="?selectableItemBackground" android:paddingTop="@dimen/_10sdp" android:paddingBottom="@dimen/_10sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/available_promo_code_label" android:paddingVertical="@dimen/_10sdp" />
+                        <View android:id="@id/availablePromoCodeBar" android:background="@color/uikit_ec_color_primary" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/_2sdp" android:layout_marginLeft="@dimen/_32sdp" android:layout_marginRight="@dimen/_32sdp" android:layout_marginHorizontal="@dimen/_32sdp" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_horizontal" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:gravity="center" android:id="@id/allPromoCodeTV" android:background="?selectableItemBackground" android:paddingTop="@dimen/_10sdp" android:paddingBottom="@dimen/_10sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/all_promo_code_label" android:paddingVertical="@dimen/_10sdp" />
+                        <View android:id="@id/allPromoCodeBar" android:background="@color/uikit_ec_color_primary" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/_2sdp" android:layout_marginLeft="@dimen/_32sdp" android:layout_marginRight="@dimen/_32sdp" android:layout_marginHorizontal="@dimen/_32sdp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <LinearLayout android:id="@id/unavailableLL" style="@style/Widget.App.EmptyState.Container">
+                <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/emptyMessage" android:text="@string/service_unavailable_text" style="@style/Widget.App.EmptyState.Title" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/promoCodeRV" style="@style/Widget.Uikit.RecyclerView.MatchParent" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

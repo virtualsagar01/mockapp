@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/chosenSipType" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_minus16sdp" android:layout_marginTop="@dimen/_minus16sdp" android:layout_marginRight="@dimen/_minus16sdp" android:layout_marginHorizontal="@dimen/_minus16sdp" app:layout_constraintTop_toTopOf="parent" layout="@layout/layout_kumari_sip_selected_scheme" />
+    <com.esewa.uikit.alertmessage.AlertMessage android:id="@id/infoCard" android:layout_marginTop="@dimen/_16sdp" app:closeButton="true" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/chosenSipType" app:setBodyText="@string/app_sip_info_body" app:setTitleText="@string/app_sip_info_title" app:showInfoIconBody="false" app:showNegativeButton_am="false" app:showPositiveButton_am="false" app:state_am="info" style="@style/match_parent_wrap_content" />
+    <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_16sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/infoCard" style="@style/Widget.Uikit.CardView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <include android:id="@id/chipLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_16sdp" layout="@layout/layout_kumari_sip_registeration_chip" />
+            <include android:id="@id/personalDetailsLayout" layout="@layout/layout_kumari_sip_personal_details" />
+            <include android:id="@id/companyDetailsLayout" android:visibility="gone" layout="@layout/layout_kumari_sip_institution_details" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/mobileNumberET" android:hint="@string/app_sip_enter_mobile_number" app:mat_floatingLabelText="@string/app_sip_mobile_number" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/emailAddressET" android:hint="@string/app_sip_enter_email_address" app:mat_floatingLabelText="@string/app_sip_email_address" style="@style/Widget.Uikit.MaterialEditText.Email" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/paymentTV" android:text="@string/app_sip_payment" style="@style/TextAppearance.Uikit.Caption" />
+            <include android:id="@id/sipPayment" android:visibility="gone" layout="@layout/layout_kumari_sip_stub" />
+            <include android:id="@id/lumpsumPayment" android:visibility="gone" layout="@layout/layout_kumari_sip_lumpsum_stub" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/reinvestmentTV" android:text="@string/app_sip_dividend_reinvestment_plan" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/switchLayout" style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.SwitchCompat android:id="@id/reinvestmentSwitch" android:layout_width="wrap_content" android:layout_height="@dimen/_20sdp" android:checked="true" android:layout_marginStart="@dimen/_minus4sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Switch" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/switchText" android:text="@string/app_sip_yes" android:textAllCaps="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/reinvestmentSwitch" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Button" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

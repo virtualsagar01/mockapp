@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layoutCustomToolbarNew" style="@style/Widget.Uikit.ScrollView">
+        <FrameLayout style="@style/Widget.Uikit.NoClip">
+            <View android:background="@color/uikit_ec_color_appbar_bg_top" android:layout_height="@dimen/_44sdp" style="@style/match_parent_wrap_content" />
+            <LinearLayout android:paddingBottom="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip">
+                <include android:id="@id/topBar" layout="@layout/layout_saving_details_top_bar" />
+                <include android:id="@id/savingDetailsLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_12sdp" layout="@layout/layout_saving_details_graph" />
+                <include android:id="@id/savingEnableLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_12sdp" layout="@layout/layout_saving_enable_card" />
+                <include android:id="@id/exploreBanksLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_12sdp" layout="@layout/layout_saving_explore_banks" />
+            </LinearLayout>
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

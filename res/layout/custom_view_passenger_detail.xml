@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_marginBottom="@dimen/_10sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center" android:id="@id/passengerSNo" android:background="@drawable/uikit_vd_oval_secondary" android:padding="2.0dip" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_marginTop="@dimen/_4sdp" android:includeFontPadding="false" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/passengerNameLabel" android:text="@string/passenger_name_text" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/passengerSNo" style="@style/TextAppearance.Uikit.Caption" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/passengerNameTV" android:layout_marginTop="@dimen/_2sdp" android:layout_below="@id/passengerNameLabel" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/passengerSNo" style="@style/TextAppearance.Uikit.Body2" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/nationalityTV" android:layout_marginTop="@dimen/_2sdp" android:layout_below="@id/passengerNameTV" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/passengerSNo" style="@style/TextAppearance.Uikit.Body2" />
+</RelativeLayout>

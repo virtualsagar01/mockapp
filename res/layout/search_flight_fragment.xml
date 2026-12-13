@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/airlinesInfoCard" android:visibility="gone" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/Widget.Uikit.CardView.Outlined">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <RelativeLayout style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconIV" android:layout_width="@dimen/_32sdp" android:layout_height="@dimen/_32sdp" android:layout_centerVertical="true" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_kyc_info" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/airlinesInfoTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/notice_title" android:layout_centerVertical="true" android:layout_toEndOf="@id/iconIV" style="@style/TextAppearance.Uikit.Headline5" />
+            </RelativeLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/airlinesInfoBody" android:layout_marginTop="@dimen/_4sdp" android:text="@string/verify_msg" style="@style/wrap_content" />
+            <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/airlinesInfoButton" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/click_here" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.esewa.uikit.flightdestination.FlightDestinationView android:id="@id/fromToInputView" app:cftiv_error_msg="@string/flight_same_segment_search_error_message" app:cftiv_fromLabelText="KTM" app:cftiv_fromValueText="Kathmandu" app:cftiv_is_from_active="true" style="@style/match_parent_wrap_content" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/dateLayout" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <com.esewa.uikit.textfield.custom.CustomInputText android:id="@id/departDateCV" android:layout_width="0.0dip" android:layout_height="wrap_content" app:cit_default_labelText="@string/flight_return_default_value" app:cit_floatingLabelText="@string/depart_text" app:cit_labelText="@string/flight_return_default_value" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/returnDateCV" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.esewa.uikit.textfield.custom.CustomInputText android:id="@id/returnDateCV" android:layout_width="0.0dip" android:layout_height="wrap_content" app:cit_align_position="right" app:cit_default_labelText="@string/return_text" app:cit_floatingLabelText="@string/return_text" app:cit_isRequired="false" app:cit_is_active="false" app:cit_labelText="@string/flight_return_default_value" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/departDateCV" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.esewa.uikit.textfield.custom.CustomInputText android:id="@id/travelerET" android:layout_marginTop="@dimen/layout_default_padding" app:cit_floatingLabelText="@string/flight_passengers" style="@style/match_parent_wrap_content" />
+    <com.google.android.material.divider.MaterialDivider android:layout_marginBottom="@dimen/_16sdp" style="@style/Widget.Uikit.Divider" />
+    <androidx.appcompat.widget.AppCompatTextView android:layout_marginBottom="@dimen/_4sdp" android:text="@string/nationality_label_text" style="@style/TextAppearance.Uikit.Body2" />
+    <include android:id="@id/airlinesNationality" layout="@layout/layout_airlines_nationality" />
+</LinearLayout>

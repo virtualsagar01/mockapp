@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent_wrap_content">
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollViewBodyLayout" style="@style/Widget.Uikit.ScrollView">
+            <LinearLayout android:id="@id/formLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+                <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/fullNameET" style="@style/Widget.Uikit.CustomEditText.FullName" />
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEditText" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+                    <include android:id="@id/layoutAddress" layout="@layout/layout_address" />
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/emailEdittext" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.Email" />
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_8sdp" android:text="@string/dob_label_text_ad_bs" style="@style/TextAppearance.Uikit.Body" />
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/adBsSpinner" android:layout_width="0.0dip" android:layout_weight="1.3" android:layout_marginEnd="@dimen/_4sdp" app:cs_floatingLabelText="@string/ad_bs_text" style="@style/Widget.Uikit.CustomSpinner" />
+                        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/dobYear" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:layout_weight="1.5" style="@style/Widget.Uikit.CustomEditText.Year" />
+                        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/dobMonth" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:layout_weight="1.0" style="@style/Widget.Uikit.CustomEditText.Month" />
+                        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/dobDay" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Day" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.AppCompatTextView android:text="@string/gender_label_text" style="@style/match_parent_wrap_content" />
+                    <RadioGroup android:id="@id/genderRadioGroup" style="@style/Widget.Uikit.RadioGroup">
+                        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/genderMale" android:layout_width="0.0dip" android:text="@string/male_text" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/genderFemale" android:layout_width="0.0dip" android:text="@string/female_text" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/genderOther" android:layout_width="0.0dip" android:text="@string/other_text" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                    </RadioGroup>
+                </LinearLayout>
+                <include android:id="@id/formButtons" layout="@layout/proceed_clear_button_layout" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

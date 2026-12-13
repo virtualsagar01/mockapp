@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvPatientDetail" android:layout_width="fill_parent" android:text="@string/patient_details_label" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvPatientDetail" android:nestedScrollingEnabled="false" style="@style/Widget.Uikit.RecyclerView" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalAmountTv" android:layout_marginTop="@dimen/_16sdp" app:lv_label="@string/amount_npr_text" app:lv_label_text_color="@color/uikit_ec_color_text_dark" app:lv_value_text_color="@color/uikit_ec_color_text_dark" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

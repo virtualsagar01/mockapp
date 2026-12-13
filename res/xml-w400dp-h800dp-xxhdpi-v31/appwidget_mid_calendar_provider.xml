@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/cal_widget_esewa_events_calendar" android:minWidth="300.0dip" android:minHeight="110.0dip" android:updatePeriodMillis="21600000" android:initialLayout="@layout/appwidget_provider_calendar_midview" android:previewImage="@drawable/uikit_img_widget_calendar_midview" android:resizeMode="horizontal|vertical" android:minResizeWidth="131.0dip" android:minResizeHeight="118.0dip" android:widgetCategory="home_screen" android:widgetFeatures="configuration_optional|reconfigurable" android:maxResizeWidth="400.0dip" android:maxResizeHeight="300.0dip" android:targetCellWidth="4" android:targetCellHeight="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

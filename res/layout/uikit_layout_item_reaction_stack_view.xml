@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/frame1" android:background="@drawable/uikit_vd_oval" android:padding="@dimen/_1sdp" android:visibility="visible" android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" android:backgroundTint="@color/uikit_ec_color_white" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.ShapeableImageView.50Percent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/image1" android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" android:scaleType="centerCrop" app:srcCompat="@drawable/uikit_ic_placeholder_square" style="@style/Widget.Uikit.ShapeableImageView.50Percent" />
+</FrameLayout>

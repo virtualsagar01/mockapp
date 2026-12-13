@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/custom_toolbar_new" />
+    <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" android:layout_above="@id/bottomViewLL" style="@style/match_parent_wrap_content">
+            <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+                <RelativeLayout android:paddingTop="@dimen/_12sdp" android:paddingBottom="0.0dip" android:layout_height="fill_parent" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+                    <LinearLayout android:id="@id/emptyStateLL" android:visibility="visible" style="@style/Widget.App.EmptyState.Container">
+                        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_es_ticket" style="@style/Widget.App.EmptyState.Image" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/noTicketsTitleTV" android:text="@string/no_tickets_title_msg" style="@style/Widget.App.EmptyState.Title" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/noTicketsMsgTV" android:text="@string/no_tickets_msg" style="@style/Widget.App.EmptyState.Body" />
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" app:srcCompat="@drawable/ic_dotted_curved_arrow" style="@style/wrap_content" />
+                    </LinearLayout>
+                    <com.google.android.material.card.MaterialCardView android:id="@id/infoLayout" android:layout_marginBottom="@dimen/_8sdp" android:layout_below="@id/emptyStateLL" style="@style/match_parent_wrap_content">
+                        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconIV1" android:layout_width="@dimen/icon_size_small" android:layout_height="@dimen/icon_size_small" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_info" />
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:text="@string/to_view_ticket_details_please_click_on_the_ticket_below" android:layout_marginStart="@dimen/_8sdp" style="@style/wrap_content" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/myTicketTitleTV" android:visibility="gone" android:layout_width="wrap_content" android:text="@string/my_tickets_label" android:layout_below="@id/infoLayout" android:layout_alignBaseline="@id/totalTicketsTV" style="@style/TextAppearance.Uikit.Headline6" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorOnPrimary" android:gravity="center" android:id="@id/totalTicketsTV" android:background="@drawable/uikit_vd_rectangle_medium_rounded_corner" android:paddingLeft="@dimen/_8sdp" android:paddingTop="@dimen/_2sdp" android:paddingRight="@dimen/_8sdp" android:paddingBottom="@dimen/_2sdp" android:visibility="gone" android:layout_width="wrap_content" android:layout_marginTop="@dimen/_2sdp" android:layout_marginBottom="@dimen/_12sdp" android:text="@string/number_zero_label" android:includeFontPadding="false" android:layout_below="@id/infoLayout" android:layout_marginStart="@dimen/_6sdp" android:layout_toEndOf="@id/myTicketTitleTV" android:backgroundTint="@color/uikit_ec_color_primary" android:paddingHorizontal="@dimen/_8sdp" android:paddingVertical="@dimen/_2sdp" style="@style/TextAppearance.Uikit.Headline4" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/ticketListRV" android:visibility="gone" android:layout_below="@id/totalTicketsTV" android:layout_alignParentBottom="true" style="@style/match_parent_wrap_content" />
+                </RelativeLayout>
+            </androidx.core.widget.NestedScrollView>
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        <LinearLayout android:gravity="center" android:id="@id/bottomViewLL" android:background="@color/uikit_ec_color_card_bg" android:padding="@dimen/_12sdp" android:layout_alignParentBottom="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/selectable_text_color_green" android:layout_marginTop="0.0dip" android:text="@string/buy_tickets_label" android:drawablePadding="@dimen/_8sdp" app:drawableStartCompat="@drawable/uikit_28dp_ic_ticket" style="@style/TextAppearance.Uikit.Headline4" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

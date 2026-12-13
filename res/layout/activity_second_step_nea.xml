@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/customerDetailsTV" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/customer_details_title" style="@style/TextAppearance.Uikit.Headline6.SemiBold" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/neaConfirmationRecylerview" style="@style/Widget.Uikit.RecyclerView" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/billDetailsTV" android:layout_marginTop="@dimen/_16sdp" android:text="@string/bill_details_title" style="@style/TextAppearance.Uikit.Headline6.SemiBold" />
+        <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.CardView.Medium.NoPadding.Outlined">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <LinearLayout style="@style/Widget.Uikit.Table.Row">
+                    <androidx.appcompat.widget.AppCompatTextView android:text="@string/due_date_text" android:layout_weight="1.3" style="@style/Widget.Uikit.Table.Header.Small" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/customFontTextView8" android:text="@string/bill_amount" style="@style/Widget.Uikit.Table.Header.Small" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/rebateTH" android:text="@string/rebate_fine" android:layout_weight="1.3" style="@style/Widget.Uikit.Table.Header.Small" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/customFontTextView12" android:text="@string/payable_amount" style="@style/Widget.Uikit.Table.Header.Small" />
+                </LinearLayout>
+                <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/payableDetailRecView" style="@style/Widget.Uikit.RecyclerView" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/advancePaymentCb" android:layout_marginTop="@dimen/uikit_margin_medium" android:text="@string/advance_payment_text" style="@style/Widget.Uikit.CheckBox" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountET" style="@style/Widget.Uikit.MaterialEditText.Amount" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalAmountTv" android:layout_marginTop="@dimen/_16sdp" app:lv_label="@string/amount_npr_text" app:lv_label_text_color="@color/uikit_ec_color_text_dark" app:lv_value_text_color="@color/uikit_ec_color_text_dark" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:clipToPadding="false" style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:layout_gravity="center" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/uikit_margin_medium" android:layout_marginRight="@dimen/uikit_margin_medium" android:layout_marginHorizontal="@dimen/uikit_margin_medium" app:contentPadding="0.0dip" style="@style/Widget.Uikit.CardView">
+        <FrameLayout style="@style/match_parent">
+            <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/progressBar" style="@style/wrap_content" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView" android:scaleType="fitXY" app:srcCompat="@drawable/uikit_ic_placeholder_landscape" style="@style/match_parent" />
+        </FrameLayout>
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

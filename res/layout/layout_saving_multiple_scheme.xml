@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvSchemeTitle" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_4sdp" android:textAllCaps="true" android:layout_marginStart="@dimen/_6sdp" app:layout_constraintEnd_toStartOf="@id/ivViewMore" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Overline.Medium" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivViewMore" android:visibility="gone" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_6sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/tvSchemeTitle" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_view_more_right" />
+    <LinearLayout android:id="@id/bankListLayout" android:layout_marginLeft="@dimen/_6sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginRight="@dimen/_6sdp" android:layout_marginHorizontal="@dimen/_6sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvSchemeTitle" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <include android:id="@id/bankListOne" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_8sdp" layout="@layout/row_saving_multiple_scheme" />
+        <include android:id="@id/bankListTwo" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/row_saving_multiple_scheme" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.flexbox.FlexboxLayout app:alignItems="baseline" app:flexWrap="wrap" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/labelTV" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/asteriskTV" style="@style/Widget.Uikit.CustomComponent.OptionalLabel" />
+    </com.google.android.flexbox.FlexboxLayout>
+    <androidx.appcompat.widget.AppCompatEditText android:id="@id/editTextView" style="@style/Widget.Uikit.CustomComponent.InputTextView" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/errorMsgTV" style="@style/Widget.Uikit.CustomComponent.ErrorMessage" />
+</merge>

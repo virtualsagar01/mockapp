@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/ghamPowerSpinnerCounter" app:cs_floatingLabelText="@string/counter_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/etGhamPowerCustomerName" app:cet_floatingLabelText="@string/customer_name_placeholder" style="@style/Widget.Uikit.CustomEditText.FullName" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/etGhamPowerAccountId" android:inputType="number" app:cet_floatingLabelText="@string/customer_Id_label_text" app:cet_hint="@string/invalid_name_message" app:cet_maxLength="20" style="@style/Widget.Uikit.CustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/etGhamPowerMobileNumber" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spnrGhamPowerPackage" app:cs_floatingLabelText="@string/package_gham_power_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountTV" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" app:lv_value="@string/amount_default_text" style="@style/match_parent_wrap_content" />
+            <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

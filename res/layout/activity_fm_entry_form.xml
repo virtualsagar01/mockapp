@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/container" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layoutCustomToolbarNew">
+        <FrameLayout style="@style/Widget.Uikit.NoClip">
+            <View android:background="@color/uikit_ec_color_appbar_bg_top" android:layout_height="@dimen/_44sdp" style="@style/match_parent_wrap_content" />
+            <LinearLayout android:paddingLeft="@dimen/uikit_margin_medium" android:paddingRight="@dimen/uikit_margin_medium" android:paddingBottom="@dimen/uikit_margin_medium" android:paddingHorizontal="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip">
+                <com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView">
+                    <LinearLayout android:gravity="center_horizontal" android:id="@id/parentLayout" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/title" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="@dimen/_10sdp" android:text="@string/txn_amount" android:layout_marginVertical="@dimen/_10sdp" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+                        <androidx.constraintlayout.widget.ConstraintLayout style="@style/wrap_content">
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/prefixRu" android:text="@string/ru" android:layout_marginEnd="@dimen/_4sdp" app:layout_constraintBottom_toBottomOf="@id/editTextView" app:layout_constraintEnd_toStartOf="@id/editTextView" app:layout_constraintTop_toTopOf="@id/editTextView" style="@style/TextAppearance.Uikit.Headline4" />
+                            <androidx.appcompat.widget.AppCompatEditText android:textColorHint="@color/uikit_ec_color_input_placeholder" android:ellipsize="end" android:id="@id/editTextView" android:background="@color/uikit_color_transparent" android:hint="@string/uikit_amount_placeholder" android:maxLines="1" android:digits="@string/digits_numbers_dot" android:inputType="numberDecimal" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline2.Medium" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                        <com.google.android.material.divider.MaterialDivider android:id="@id/divider" android:layout_marginBottom="@dimen/_16sdp" style="@style/Widget.Uikit.Divider" />
+                        <include android:id="@id/formExpense" layout="@layout/layout_fm_entry_form_expense" />
+                        <include android:id="@id/formIncome" layout="@layout/layout_fm_entry_form_income" />
+                        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/etRemarks" app:cet_maxLength="100" app:cet_regex="@string/regex_characters_3_100" style="@style/Widget.Uikit.CustomEditText.Remarks.Alphanumeric.Multiline" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_width="fill_parent" android:layout_marginTop="@dimen/uikit_margin_medium" android:text="@string/save_label_text" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+            </LinearLayout>
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+    <View android:id="@id/anchor" android:layout_width="wrap_content" android:layout_height="@dimen/_1sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

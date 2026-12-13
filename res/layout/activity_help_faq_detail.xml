@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/container" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.ScrollView">
+        <FrameLayout style="@style/match_parent_wrap_content">
+            <com.google.android.material.card.MaterialCardView android:id="@id/helpAndFaqCard" android:layout_margin="@dimen/uikit_margin_medium" android:layout_marginLeft="@dimen/_10sdp" android:layout_marginRight="@dimen/_10sdp" android:layout_marginBottom="@dimen/_10sdp" android:layout_marginHorizontal="@dimen/_10sdp" style="@style/Widget.Uikit.CardView">
+                <FrameLayout style="@style/match_parent_wrap_content">
+                    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                        <com.google.android.material.card.MaterialCardView android:id="@id/imageCard" app:cardElevation="0.0dip" app:contentPadding="0.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView.NoPadding">
+                            <com.google.android.material.imageview.ShapeableImageView android:id="@id/imageview" android:layout_width="fill_parent" android:layout_height="wrap_content" android:adjustViewBounds="true" />
+                        </com.google.android.material.card.MaterialCardView>
+                        <com.google.android.material.divider.MaterialDivider android:id="@id/view" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/imageCard" style="@style/Widget.Uikit.Divider" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/titleTextview" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:maxLines="2" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/view" style="@style/TextAppearance.Uikit.Headline5.SemiBold" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/descriptionTV" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/titleTextview" style="@style/TextAppearance.Uikit.Body2" />
+                        <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/helpAndFaqList" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:layout_marginStart="@dimen/_8sdp" android:layout_marginEnd="@dimen/_8sdp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/descriptionTV" />
+                        <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView android:id="@id/youtube_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" app:enableAutomaticInitialization="false" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/helpAndFaqList" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                    <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmerHelpFaqLayout" android:visibility="gone" style="@style/match_parent_wrap_content">
+                        <LinearLayout android:orientation="vertical" style="@style/match_parent_wrap_content">
+                            <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="fill_parent" android:layout_height="@dimen/_140sdp" android:layout_marginTop="@dimen/_6sdp" />
+                            <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="fill_parent" android:layout_height="@dimen/_15sdp" android:layout_marginTop="@dimen/_16sdp" />
+                            <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="fill_parent" android:layout_height="@dimen/_10sdp" android:layout_marginTop="@dimen/_5sdp" />
+                            <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="fill_parent" android:layout_height="@dimen/_10sdp" android:layout_marginTop="@dimen/_2sdp" />
+                            <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="fill_parent" android:layout_height="@dimen/_10sdp" android:layout_marginTop="@dimen/_2sdp" />
+                            <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="fill_parent" android:layout_height="@dimen/_10sdp" android:layout_marginTop="@dimen/_2sdp" />
+                            <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="fill_parent" android:layout_height="@dimen/_100sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginEnd="@dimen/_10sdp" />
+                        </LinearLayout>
+                    </com.facebook.shimmer.ShimmerFrameLayout>
+                </FrameLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

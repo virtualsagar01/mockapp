@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/main" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.pageheader.title.TitlePageHeader android:layout_marginStart="@dimen/_minus16sdp" app:tph_title="Customer Details" style="@style/match_parent_wrap_content" />
+        <LinearLayout android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.google.android.material.checkbox.MaterialCheckBox android:enabled="true" android:id="@id/checkForMySelf" style="@style/Widget.Uikit.CheckBox" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:text="@string/register_for_myself" android:layout_marginStart="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Body2" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/fullName" android:hint="@string/full_name_hint" app:mat_floatingLabelText="@string/customer_name" style="@style/Widget.Uikit.MaterialEditText.FullName.Dot" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/phoneNumberTV" android:hint="@string/mobile_number_text" app:mat_floatingLabelText="@string/mobile_number_text" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/startingDate" android:hint="@string/select_start_date" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/etEmailId" app:mat_floatingLabelText="@string/starting_date" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.Calendar" />
+        <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/endDate" android:hint="@string/select_end_date" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/etEmailId" app:mat_floatingLabelText="@string/ending_date" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.Calendar" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_warning_text" android:id="@id/dateExpiryWarningText" android:text="@string/expiry_date_should_be_less_than_7_days" style="@style/TextAppearance.Uikit.Caption" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

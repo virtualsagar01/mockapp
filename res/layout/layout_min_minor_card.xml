@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:padding="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <FrameLayout android:id="@id/icon" android:background="@drawable/uikit_vd_rectangle_shape_large" android:padding="@dimen/_8sdp" android:layout_width="@dimen/_96sdp" android:layout_height="@dimen/_96sdp" android:backgroundTint="@color/uikit_ec_color_secondary_bg_light" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.ProductImageView.RoundedSquare">
+            <com.google.android.material.imageview.ShapeableImageView android:id="@id/profileImage" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:srcCompat="@drawable/uikit_28dp_multi_ic_fill_user_grey" style="@style/Widget.Uikit.ShapeableImageView.Corner12dp" />
+        </FrameLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/nameTv" android:layout_marginTop="@dimen/_10sdp" style="@style/TextAppearance.Uikit.Body.Medium" />
+        <LinearLayout android:gravity="center_vertical" android:layout_marginTop="@dimen/_6sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal.WrapContent">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" app:srcCompat="@drawable/uikit_brand_logo_ic_colored_transparent" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_marginLeft="@dimen/_6sdp" android:layout_marginRight="@dimen/_6sdp" android:text="@string/minor_id_prefix" android:layout_marginHorizontal="@dimen/_6sdp" style="@style/TextAppearance.Uikit.Headline6" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_success_text" android:id="@id/esewaIdTv" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

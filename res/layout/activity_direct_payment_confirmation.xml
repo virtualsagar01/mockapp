@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/messageCV" android:visibility="gone" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/messageTV" style="@style/match_parent_wrap_content" />
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_10sdp" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecylerview" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEdittext" android:visibility="gone" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerPackage" android:visibility="gone" app:cs_floatingLabelText="@string/package_gham_power_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerSubPackage" android:visibility="gone" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/progress_bar" android:visibility="gone" style="@style/Widget.Uikit.CircularProgressIndicator.Small" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerChildPackage" android:visibility="gone" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountET" android:visibility="gone" app:cet_text="@string/zero_text" style="@style/Widget.Uikit.CustomEditText.Amount" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountLayout" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

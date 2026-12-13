@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/serviceName" android:paddingLeft="@dimen/_8sdp" android:paddingRight="@dimen/_8sdp" android:layout_marginTop="@dimen/_8sdp" android:paddingHorizontal="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Headline5" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/banksRecyclerview" android:padding="@dimen/_4sdp" android:clipChildren="false" android:clipToPadding="false" app:spanCount="3" style="@style/Widget.Uikit.RecyclerView.Grid" />
+</LinearLayout>

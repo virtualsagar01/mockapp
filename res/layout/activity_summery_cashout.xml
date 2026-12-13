@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/inbuiltPaymentLl" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textStyle="bold" android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/cashout_summary" style="@style/wrap_content_match_parent" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/cashOutRV" style="@style/match_parent_wrap_content" />
+            <LinearLayout android:id="@id/totalPayingAmountView" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <View android:id="@id/line" style="@style/Widget.Uikit.View.Divider.Dotted.Horizontal" />
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalCashOutAmountTv" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/total_paying_amount_npr" app:lv_label_maxLines="2" app:lv_label_text_size="@dimen/_12ssp" app:lv_value_maxLines="4" app:lv_value_text_size="@dimen/_13ssp" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_10sdp" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textStyle="bold" android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/cash_point_details" style="@style/wrap_content_match_parent" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/enter_the_cash_point_id_below" style="@style/wrap_content_match_parent" />
+            <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/agentID" android:layout_width="0.0dip" android:layout_marginEnd="@dimen/_8sdp" app:catv_floatingLabelText="@string/cash_point_esewa_id" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/agentQRIDIV" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CustomAutoCompleteTextView.EsewaIdPicker" />
+                <com.google.android.material.button.MaterialButton android:id="@id/agentQRIDIV" app:icon="@drawable/uikit_28dp_ic_scan_pay" app:layout_constraintBottom_toBottomOf="@id/agentID" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/agentID" style="@style/Widget.Uikit.Buttons.Primary.Contained.Icon" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <include android:id="@id/formButtonsNew" layout="@layout/proceed_clear_button_layout" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/layout_default_padding" android:text="@string/or_label_text" android:textAllCaps="true" style="@style/TextAppearance.Uikit.Overline" />
+    <com.google.android.material.card.MaterialCardView android:id="@id/locationPlaceHolder" android:visibility="gone" style="@style/match_parent_wrap_content">
+        <LinearLayout android:gravity="center_horizontal" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_es_cashpoint" style="@style/Widget.App.EmptyState.Image" />
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/nearby_cashpoint" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/layout_default_padding" android:text="@string/please_enable_your_device_location_to_find_the_cash_points_near_you" style="@style/TextAppearance.Uikit.Body2" />
+            <com.google.android.material.button.MaterialButton android:id="@id/tryAgain" android:layout_width="fill_parent" android:text="@string/enable_location" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <LinearLayout android:id="@id/emptyStateLL" android:layout_height="wrap_content" style="@style/Widget.App.EmptyState.Container">
+        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_cashpoint_available_at_the_moment" style="@style/Widget.App.EmptyState.Title" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/nearbyCashPointLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/nearby_cashpoint" style="@style/TextAppearance.Uikit.Headline5" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/cashPointRv" android:visibility="gone" style="@style/match_parent_wrap_content" />
+    <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" android:visibility="gone" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <include layout="@layout/shimmer_row_cashpoint" />
+            <include layout="@layout/shimmer_row_cashpoint" />
+            <include layout="@layout/shimmer_row_cashpoint" />
+            <include layout="@layout/shimmer_row_cashpoint" />
+            <include layout="@layout/shimmer_row_cashpoint" />
+            <include layout="@layout/shimmer_row_cashpoint" />
+        </LinearLayout>
+    </com.facebook.shimmer.ShimmerFrameLayout>
+</LinearLayout>

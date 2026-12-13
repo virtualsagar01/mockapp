@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecylerview" style="@style/match_parent_wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/tv_list" style="@style/TextAppearance.Uikit.Body" />
+        <LinearLayout android:background="@drawable/background_with_border" android:layout_marginBottom="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:padding="@dimen/_4sdp" app:lv_background_color="@color/uikit_ec_color_body_bg" app:lv_label="@string/setup_box_no_label" app:lv_label_text_color="@color/uikit_ec_color_text_dark" app:lv_value="@string/smart_card_label" app:lv_value_text_color="@color/uikit_ec_color_text_dark" style="@style/match_parent_wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center_horizontal" android:id="@id/dataNotAvailableTv" android:padding="@dimen/_16sdp" android:visibility="gone" android:text="@string/na_text" style="@style/wrap_content" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/detailRecyclerView" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

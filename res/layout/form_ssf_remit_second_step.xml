@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecyclerView" style="@style/Widget.Uikit.RecyclerView" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/contributorNameET" app:mat_floatingLabelText="@string/contributor_name_label" style="@style/Widget.Uikit.MaterialEditText" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/passportNoET" android:maxLength="30" app:mat_floatingLabelText="@string/passport_no_label" app:mat_isRequired="false" style="@style/Widget.Uikit.MaterialEditText.Passport" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountET" app:mat_floatingLabelText="@string/amount_label" style="@style/Widget.Uikit.MaterialEditText.Amount.Decimal" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountTV" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" app:lv_value="@string/amount_default_text" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

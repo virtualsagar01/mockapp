@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/uikit_vd_rectangle_medium_rounded_corner_with_card_bg" android:padding="@dimen/_8sdp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="@dimen/_10sdp" android:backgroundTint="@color/uikit_ec_color_secondary"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivIcon" android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" android:src="@drawable/uikit_15dp_ic_smile" android:tint="@color/uikit_ec_color_white" android:layout_marginEnd="4.0dip" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textStyle="bold" android:textColor="@color/uikit_ec_color_white" android:id="@id/tvValue" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.SubCaption" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textColor="@color/uikit_ec_color_white" android:id="@id/tvContributionValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/uikit_contribution_label" android:layout_marginStart="@dimen/_4sdp" style="@style/TextAppearance.Uikit.SubCaption" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_11ssp" android:textColor="@color/uikit_ec_color_white" android:id="@id/tvDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_20sdp" style="@style/TextAppearance.Uikit.SubCaption2" />
+</LinearLayout>

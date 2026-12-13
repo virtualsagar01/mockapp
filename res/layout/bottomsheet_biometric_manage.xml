@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingTop="@dimen/uikit_margin_medium" android:paddingBottom="@dimen/uikit_margin_medium" android:paddingVertical="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.SwitchCompat android:id="@id/biometricSwitch" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/biometric_selection_title" style="@style/Widget.Switch" />
+    <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+    <RelativeLayout android:id="@id/optionForLogin" style="@style/Widget.App.List.Clickable.Background">
+        <com.esewa.uikit.image.ProductImageView android:id="@id/loginIV" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" android:layout_centerVertical="true" style="@style/Widget.ProductImageView" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:text="@string/for_credential_text" android:layout_centerVertical="true" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/loginIV" style="@style/wrap_content" />
+        <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/forLogin" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.Uikit.CheckBox" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/optionForPayment" style="@style/Widget.App.List.Clickable.Background">
+        <com.esewa.uikit.image.ProductImageView android:id="@id/paymentIV" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" android:layout_centerVertical="true" style="@style/Widget.ProductImageView" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:id="@id/tvTitle" android:text="@string/for_transaction_text" android:layout_centerVertical="true" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/paymentIV" style="@style/wrap_content" />
+        <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/forTransaction" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.Uikit.CheckBox" />
+    </RelativeLayout>
+    <com.google.android.material.button.MaterialButton android:id="@id/doneButton" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_24sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/done_text" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+</LinearLayout>

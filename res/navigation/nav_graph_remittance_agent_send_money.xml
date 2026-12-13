@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_remittance_agent_send_money" app:startDestination="@id/remitSendMoneyTransactionFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="RemitSendMoneyTransactionFragment" android:name="com.f1soft.esewa.paymentforms.remittance.agent.send.ui.RemitSendMoneyTransactionFragment" android:id="@id/remitSendMoneyTransactionFragment">
+        <action android:id="@id/action_remitSendMoneyTransactionFragment_to_remitSendMoneySenderFragment" app:destination="@id/remitSendMoneySenderFragment" />
+    </fragment>
+    <fragment android:label="RemitSendMoneySenderFragment" android:name="com.f1soft.esewa.paymentforms.remittance.agent.send.ui.RemitSendMoneySenderFragment" android:id="@id/remitSendMoneySenderFragment">
+        <action android:id="@id/action_remitSendMoneySenderFragment_to_remitSendMoneyReceiverFragment" app:destination="@id/remitSendMoneyReceiverFragment" />
+    </fragment>
+    <fragment android:label="RemitSendMoneyReceiverFragment" android:name="com.f1soft.esewa.paymentforms.remittance.agent.send.ui.RemitSendMoneyReceiverFragment" android:id="@id/remitSendMoneyReceiverFragment" />
+</navigation>

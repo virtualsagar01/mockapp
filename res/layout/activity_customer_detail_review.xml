@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRv" style="@style/Widget.Uikit.RecyclerView" />
+        <View android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" android:layout_marginVertical="@dimen/_16sdp" style="@style/Widget.Uikit.View.Divider.Dotted.Horizontal" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="horizontal" android:id="@id/amountTv" app:lv_label="@string/amount_label" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

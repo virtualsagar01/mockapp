@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolbarLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/custom_toolbar_new" />
+    <ScrollView android:layout_height="fill_parent" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <LinearLayout android:id="@id/addNotificationIdInLoginLinearlayout" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:text="@string/notification_id_add_text" android:layout_centerVertical="true" android:layout_toStartOf="@id/buttonSkipAddNotificationId" android:layout_alignParentStart="true" style="@style/Widget.App.TextView.Title" />
+                    <com.google.android.material.button.MaterialButton android:id="@id/buttonSkipAddNotificationId" android:text="@string/skip_text" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+                </RelativeLayout>
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/add_notification_id_info" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/parentLL" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/notificationIdEmailEdittext" app:catv_hint="@string/enter_esewa_id" app:cet_drawableRightCompat="@null" app:cet_floatingLabelText="@string/notification_id_label" style="@style/Widget.Uikit.CustomEditText.EsewaId" />
+                <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

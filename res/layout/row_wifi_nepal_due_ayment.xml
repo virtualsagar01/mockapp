@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.Table.Row"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/sNoTV" android:layout_weight="0.6" style="@style/Widget.Uikit.Table.Body.Small" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/particularTV" android:maxLines="2" android:layout_weight="1.4" style="@style/Widget.Uikit.Table.Body.Small" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/amountTV" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:layout_weight="1.0" android:layout_marginHorizontal="@dimen/_4sdp" style="@style/Widget.Uikit.Table.Amount.Small" />
+</LinearLayout>

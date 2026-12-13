@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerPackage" app:ms_floatingLabelText="@string/tax_type_label" style="@style/Widget.Uikit.CustomSpinner" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecyclerView" style="@style/match_parent_wrap_content" />
+        <View android:id="@id/lineBreak" android:background="@android:color/darker_gray" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/_10sdp" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountLayout" android:paddingTop="@dimen/_10sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" app:lv_label_style="bold" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/termsCB" android:layout_marginTop="@dimen/_10sdp" android:text="@string/shangrila_disclaimer" app:check_required="true" style="@style/Widget.Uikit.CheckBox" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

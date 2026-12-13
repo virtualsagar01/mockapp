@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@color/uikit_ec_color_card_bg" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/toolbar" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/backButton" android:layout_marginStart="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.Icon.Back.Black" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/searchCard" android:layout_width="0.0dip" android:layout_margin="@dimen/layout_default_padding" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/backButton" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView.NoPadding.Outlined">
+            <androidx.appcompat.widget.SearchView android:id="@id/searchView" app:closeIcon="@drawable/uikit_28dp_ic_cancel" app:iconifiedByDefault="false" app:queryBackground="@color/uikit_color_transparent" app:queryHint="@string/search_label_text" app:searchIcon="@drawable/uikit_28dp_ic_search" app:submitBackground="@color/uikit_color_transparent" style="@style/match_parent_wrap_content" />
+        </com.google.android.material.card.MaterialCardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/chooseLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/listRV" style="@style/Widget.Uikit.RecyclerView" />
+</LinearLayout>

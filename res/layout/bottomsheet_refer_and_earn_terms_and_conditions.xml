@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:text="@string/terms_and_conditions_text" style="@style/TextAppearance.Uikit.Headline4" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/termsContentTV" android:padding="@dimen/_4sdp" android:layout_width="fill_parent" android:text="@string/terms_conditions" style="@style/TextAppearance.Uikit.Headline5" />
+    <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+</LinearLayout>

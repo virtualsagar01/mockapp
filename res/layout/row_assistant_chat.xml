@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="@dimen/_16sdp" android:paddingRight="@dimen/_16sdp" android:layout_marginTop="@dimen/_16sdp" android:paddingHorizontal="@dimen/_16sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineV1" android:layout_width="wrap_content" android:layout_height="fill_parent" app:layout_constraintGuide_percent="0.85" />
+    <FrameLayout android:id="@id/ivChatHead" android:background="@drawable/uikit_vd_oval_secondary" android:padding="@dimen/_3sdp" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintBottom_toBottomOf="@id/frameLL" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="1.0">
+        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/uikit_brand_logo_ic_colored_transparent" style="@style/match_parent" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/frameLL" android:background="@drawable/background_row_esewa_assistant_chat" android:padding="@dimen/_12sdp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_4sdp" app:layout_constraintBottom_toTopOf="@id/timeStamp" app:layout_constraintEnd_toStartOf="@id/guidelineV1" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toEndOf="@id/ivChatHead" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" app:layout_constraintVertical_chainStyle="packed" app:layout_constraintWidth_max="wrap">
+        <WebView android:id="@id/wvChat" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+    </FrameLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/timeStamp" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_4sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="@id/guidelineV1" app:layout_constraintStart_toStartOf="@id/frameLL" app:layout_constraintTop_toBottomOf="@id/frameLL" style="@style/TextAppearance.Uikit.SubCaption2" />
+</androidx.constraintlayout.widget.ConstraintLayout>

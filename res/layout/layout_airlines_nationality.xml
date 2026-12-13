@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup app:dividerDrawable="@drawable/uikit_vd_divider_blank_space_medium" app:flexWrap="wrap" app:showDivider="middle" style="@style/Widget.Uikit.RadioGroup"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/nepaleseRB" android:text="@string/label_nepalese" style="@style/Widget.Uikit.RadioButton.Button" />
+    <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/indianRB" android:text="@string/label_indian" style="@style/Widget.Uikit.RadioButton.Button" />
+</com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup>

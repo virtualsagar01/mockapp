@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:id="@id/topLinearLayout" android:layout_width="0.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <com.esewa.uikit.image.ProductImageView android:id="@id/ivProductImage" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.ProductImageView.RoundedSquare" />
+                    <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:layout_gravity="center" android:id="@id/tvSipTitle" android:padding="@dimen/_8sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/nibl_sahabahita_fund" android:maxLines="1" style="@style/TextAppearance.Uikit.Body2" />
+                </LinearLayout>
+                <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/infoRv" style="@style/Widget.Uikit.RecyclerView" />
+            </LinearLayout>
+            <com.google.android.material.divider.MaterialDivider android:id="@id/divider" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_10sdp" app:layout_constraintTop_toBottomOf="@id/topLinearLayout" style="@style/Widget.Uikit.Divider" />
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="0.0dip" android:layout_marginTop="@dimen/_10sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/divider" style="@style/match_parent_wrap_content">
+                <FrameLayout android:id="@id/billCard" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent_wrap_content">
+                    <LinearLayout android:id="@id/billContent" android:visibility="visible" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                            <androidx.appcompat.widget.AppCompatTextView android:id="@id/billTitle" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/title_due_installment" app:layout_constraintBaseline_toBaselineOf="@id/selectAllCb" app:layout_constraintStart_toEndOf="@id/selectAllCb" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6" />
+                            <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/selectAllCb" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CheckBox" />
+                            <androidx.appcompat.widget.AppCompatImageView android:id="@id/ic_view_more" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:src="@drawable/uikit_28dp_ic_view_more" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/installmentListRv" android:layout_marginTop="@dimen/_8sdp" android:nestedScrollingEnabled="true" style="@style/Widget.Uikit.RecyclerView" />
+                        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/RemarksEt" app:cet_isRequired="false" app:cet_maxLength="100" style="@style/Widget.Uikit.CustomEditText.Remarks.Alphanumeric" />
+                        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTV" android:visibility="gone" android:layout_marginTop="@dimen/_4sdp" app:lv_label="@string/total_amount_label" app:lv_value="0.0" style="@style/match_parent_wrap_content" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/placeholderLayout" style="@style/Widget.App.EmptyState.Container">
+                        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/ic_es_sip_installment_placeholder" style="@style/Widget.App.EmptyState.Image" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/secondaryMessageTitle" android:visibility="visible" android:text="@string/label_sip_installment" style="@style/Widget.App.EmptyState.Title" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/secondaryMessageBody" android:visibility="visible" android:layout_marginBottom="@dimen/_20sdp" android:text="@string/empty_sip_installment_message" style="@style/Widget.App.EmptyState.Body" />
+                    </LinearLayout>
+                </FrameLayout>
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/expandIV" android:tag="less" android:visibility="gone" android:layout_width="@dimen/_18sdp" android:layout_height="@dimen/_18sdp" android:elevation="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="@id/billCard" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/billCard" app:srcCompat="@drawable/ic_circle_arrow_up" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <LinearLayout android:gravity="center_horizontal" android:background="@drawable/uikit_vd_rectangle_medium_rounded_corner_with_balance_bg_light_grey_tint" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:srcCompat="@drawable/uikit_28dp_multi_ic_tick_filled" />
+                        <com.google.android.flexbox.FlexboxLayout android:id="@id/profileAssignedLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" app:alignItems="baseline" app:flexWrap="wrap">
+                            <androidx.appcompat.widget.AppCompatTextView android:text="@string/npr_text" android:layout_marginEnd="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Headline5.Bold" />
+                            <androidx.appcompat.widget.AppCompatTextView android:id="@id/amountTv" style="@style/TextAppearance.Uikit.Headline4.SemiBold" />
+                        </com.google.android.flexbox.FlexboxLayout>
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/postFixMessageTV" android:textAlignment="center" style="@style/TextAppearance.Uikit.Caption" />
+                    </LinearLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/statementRv" android:layout_marginTop="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.RecyclerView" />
+                    <View android:layout_marginTop="@dimen/uikit_margin_small" android:layout_marginBottom="@dimen/uikit_margin_small" android:layout_marginVertical="@dimen/uikit_margin_small" style="@style/Widget.Uikit.View.Divider.Dotted.Horizontal" />
+                    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/key_textview" android:text="@string/your_current_balance" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintHorizontal_chainStyle="spread_inside" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6.SemiBold" />
+                        <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@id/balanceProgressBar" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/currentBalanceTv" app:layout_constraintHorizontal_bias="1.0" app:layout_constraintStart_toEndOf="@id/key_textview" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CircularProgressIndicator.ExtraSmall" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/currentBalanceTv" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6.SemiBold" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.button.MaterialButton android:id="@id/finishButton" android:layout_marginTop="@dimen/uikit_margin_medium" android:layout_marginBottom="@dimen/_28sdp" android:text="@string/done_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

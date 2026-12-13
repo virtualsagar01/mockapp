@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:id="@id/llEmptyView" android:background="@color/uikit_ec_color_surface_bg" android:visibility="gone" android:layout_height="0.0dip" android:layout_marginTop="@dimen/_12sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/uikit_ic_es_empty_box" style="@style/Widget.App.EmptyState.Image" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_marginTop="@dimen/_16sdp" android:text="@string/app_saving_no_withdraw_history_label" style="@style/TextAppearance.Uikit.Body2.Medium" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvWithdrawHistory" android:background="@color/uikit_ec_color_surface_bg" android:padding="@dimen/_16sdp" android:visibility="gone" android:layout_height="0.0dip" android:layout_marginTop="@dimen/_12sdp" app:layout_constraintBottom_toTopOf="@id/lottieLoader" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.RecyclerView" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/lottieLoader" android:visibility="gone" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/Widget.Uikit.Lottie.Loading" />
+</androidx.constraintlayout.widget.ConstraintLayout>

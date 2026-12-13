@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <RelativeLayout android:clipChildren="false" android:clipToPadding="false" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent">
+        <View style="@style/Widget.Uikit.Toolbar.Overhang" />
+        <androidx.core.widget.NestedScrollView android:layout_alignParentBottom="true" style="@style/Widget.Uikit.ScrollView">
+            <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.google.android.material.card.MaterialCardView android:clipChildren="false" android:clipToPadding="false" android:layout_margin="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                    <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/detailRv" android:layout_marginTop="@dimen/_10sdp" android:nestedScrollingEnabled="false" style="@style/match_parent_wrap_content" />
+                        <LinearLayout android:id="@id/frontDocumentContainer" android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <androidx.appcompat.widget.AppCompatTextView android:id="@id/frontDocumentLabel" android:text="@string/label_document_photo_front" style="@style/match_parent_wrap_content" />
+                            <androidx.constraintlayout.widget.ConstraintLayout android:layout_marginTop="@dimen/_4sdp" style="@style/match_parent_wrap_content">
+                                <LinearLayout android:gravity="center_vertical" android:id="@id/frontDocumentUploadContainer" android:background="@drawable/background_white_bg_dotted_border" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toTopOf="@id/frontDocumentSelectedContainer" app:layout_constraintDimensionRatio="H,13:4" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                                    <androidx.appcompat.widget.AppCompatImageView android:padding="@dimen/_10sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/img_doc_placeholder" style="@style/wrap_content_match_parent" />
+                                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:padding="@dimen/_8sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/front_doc_placeholder_text" style="@style/TextAppearance.Uikit.Body2" />
+                                </LinearLayout>
+                                <FrameLayout android:id="@id/frontDocumentSelectedContainer" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="H,13:4" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent">
+                                    <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/frontDocumentShimmer" app:shimmer_auto_start="false" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent">
+                                        <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" style="@style/match_parent" />
+                                    </com.facebook.shimmer.ShimmerFrameLayout>
+                                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/frontDocumentImageView" android:layout_margin="@dimen/_4sdp" android:adjustViewBounds="true" android:elevation="@dimen/_16sdp" android:outlineProvider="bounds" style="@style/wrap_content" />
+                                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/frontDocumentRemoveImageIv" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_36sdp" android:layout_height="@dimen/_36sdp" app:srcCompat="@drawable/uikit_28dp_ic_cancel" />
+                                </FrameLayout>
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+                        </LinearLayout>
+                        <LinearLayout android:id="@id/backDocumentContainer" android:layout_marginTop="@dimen/_32sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <androidx.appcompat.widget.AppCompatTextView android:id="@id/backDocumentLabel" android:text="@string/label_document_photo_back" style="@style/match_parent_wrap_content" />
+                            <androidx.constraintlayout.widget.ConstraintLayout android:layout_marginTop="@dimen/_4sdp" style="@style/match_parent_wrap_content">
+                                <LinearLayout android:gravity="center_vertical" android:id="@id/backDocumentUploadContainer" android:background="@drawable/background_white_bg_dotted_border" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toTopOf="@id/backDocumentSelectedContainer" app:layout_constraintDimensionRatio="H,13:4" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                                    <androidx.appcompat.widget.AppCompatImageView android:padding="@dimen/_10sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/img_doc_placeholder" style="@style/wrap_content_match_parent" />
+                                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:padding="@dimen/_8sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/back_doc_placeholder_text" style="@style/TextAppearance.Uikit.Body2" />
+                                </LinearLayout>
+                                <FrameLayout android:id="@id/backDocumentSelectedContainer" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="H,13:4" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/backDocumentUploadContainer">
+                                    <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/backDocumentShimmer" app:shimmer_auto_start="false" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent">
+                                        <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" style="@style/match_parent" />
+                                    </com.facebook.shimmer.ShimmerFrameLayout>
+                                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/backDocumentImageView" android:layout_margin="@dimen/_4sdp" android:adjustViewBounds="true" android:elevation="@dimen/_16sdp" android:outlineProvider="bounds" style="@style/wrap_content" />
+                                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/backDocumentRemoveImageIv" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_36sdp" android:layout_height="@dimen/_36sdp" app:srcCompat="@drawable/uikit_28dp_ic_cancel" />
+                                </FrameLayout>
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <include android:id="@id/formButtons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" layout="@layout/proceed_clear_button_layout" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </RelativeLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

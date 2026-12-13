@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView style="@style/Widget.Uikit.ScrollView.WrapContent">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <RelativeLayout style="@style/match_parent_wrap_content">
+                <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@id/progressbar" android:visibility="gone" android:layout_margin="@dimen/_50sdp" android:layout_centerInParent="true" style="@style/wrap_content" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/fcmIV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:adjustViewBounds="true" android:maxHeight="@dimen/_300sdp" />
+            </RelativeLayout>
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/fcmTitleTV" style="@style/TextAppearance.Uikit.Headline4" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/bodyTV" android:layout_marginTop="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Body2" />
+                <com.google.android.material.button.MaterialButton android:id="@id/redirectButton" android:visibility="gone" android:text="@string/click_here_to_view_more" android:textAllCaps="false" android:layout_marginStart="@dimen/_minus8sdp" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+                <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/acceptCB" android:visibility="gone" android:layout_marginTop="@dimen/uikit_margin_medium" android:layout_marginBottom="@dimen/uikit_margin_medium" android:text="@string/dont_show_again_label" android:layout_marginVertical="@dimen/uikit_margin_medium" app:check_required="true" style="@style/Widget.Uikit.CheckBox" />
+                <com.google.android.material.button.MaterialButton android:id="@id/okButton" android:layout_width="fill_parent" android:text="@string/close_button_label" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

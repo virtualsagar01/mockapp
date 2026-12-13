@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/client_details" style="@style/TextAppearance.Uikit.Headline6" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecyclerView" android:layout_marginBottom="@dimen/_8sdp" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEt" style="@style/Widget.Uikit.CustomEditText.Amount.Decimal" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/RemarksEt" app:cet_isRequired="false" app:cet_maxLength="100" style="@style/Widget.Uikit.CustomEditText.Remarks.Alphanumeric" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

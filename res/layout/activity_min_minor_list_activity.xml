@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="H,375:311" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" app:srcCompat="@drawable/app_gradient_surface_to_transparent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:id="@id/toolbar" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:background="@color/uikit_ec_color_surface_bg" android:layout_height="@dimen/_56sdp" style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivBack" android:layout_marginStart="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.Icon.Back.Black" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+            <LinearLayout android:id="@id/container" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvTitle" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_12sdp" android:layout_marginRight="@dimen/_16sdp" android:text="@string/minor_child_accounts_title" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Headline3.SemiBold" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvDescription" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:text="@string/minor_child_accounts_description" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Headline6" />
+                <androidx.recyclerview.widget.RecyclerView android:gravity="center" android:id="@id/recyclerView" android:visibility="gone" android:layout_marginTop="@dimen/_16sdp" android:nestedScrollingEnabled="false" style="@style/Widget.Uikit.RecyclerView.MatchParent" />
+                <com.google.android.material.card.MaterialCardView android:id="@id/emptyState" android:visibility="gone" android:layout_margin="@dimen/_16sdp" style="@style/match_parent_wrap_content">
+                    <LinearLayout android:gravity="center_horizontal" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" app:srcCompat="@drawable/uikit_ic_bg_family_mother_son" />
+                        <androidx.appcompat.widget.AppCompatTextView android:gravity="center_horizontal" android:id="@id/emptyStateTitle" android:layout_marginTop="@dimen/_16sdp" android:text="@string/minor_child_empty_state_title" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="center_horizontal" android:id="@id/emptyStateDescription" android:layout_marginTop="@dimen/_8sdp" android:text="@string/minor_child_empty_state_description" style="@style/TextAppearance.Uikit.Body2" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.airbnb.lottie.LottieAnimationView android:id="@id/lottieLoader" android:visibility="visible" android:layout_marginTop="@dimen/_100sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/Widget.Uikit.Lottie.Loading" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</FrameLayout>

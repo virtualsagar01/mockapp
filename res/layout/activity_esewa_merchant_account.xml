@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/merchantLinkedList" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.RecyclerView" />
+    <com.google.android.material.card.MaterialCardView android:id="@id/emptyStateLL" android:visibility="gone" android:layout_height="fill_parent" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/layout_default_padding" app:contentPadding="@dimen/_40sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView.Sharp">
+        <LinearLayout android:layout_gravity="center" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/emptyStateImage" app:srcCompat="@drawable/uikit_ic_es_empty_image_list" style="@style/Widget.App.EmptyState.Image" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:gravity="center" android:id="@id/emptyStateTitle" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:gravity="center" android:id="@id/emptyStateDescription" android:layout_width="fill_parent" style="@style/TextAppearance.Uikit.Caption" />
+            <com.google.android.material.button.MaterialButton android:layout_gravity="center" android:id="@id/linkNowButton" android:layout_marginTop="@dimen/_16sdp" android:text="@string/link_now_text" app:icon="@drawable/uikit_16dp_ic_plus" app:iconSize="@dimen/_16sdp" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

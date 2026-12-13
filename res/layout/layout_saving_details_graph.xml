@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/uikit_ec_color_card_bg" android:paddingLeft="@dimen/_16sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_12sdp" android:paddingHorizontal="@dimen/_16sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/disableInfoLayout" android:visibility="gone" android:layout_marginTop="@dimen/_12sdp" android:backgroundTint="@color/uikit_ec_color_warning_bg_light" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/iconIV" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:src="@drawable/uikit_18dp_ic_danger_filled_color_warning" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_warning_text" android:id="@id/disableInfoText" android:layout_marginStart="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Body2" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/savingActivityTV" android:layout_marginTop="@dimen/_12sdp" android:text="@string/app_saving_title_saving_activity" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/disableInfoLayout" style="@style/TextAppearance.Uikit.Body2.Medium" />
+    <com.github.mikephil.charting.charts.LineChart android:id="@id/barChart" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintDimensionRatio="H,301:160" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/savingActivityTV" />
+    <LinearLayout android:id="@id/cardsLayouts" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/barChart" style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip">
+        <include android:id="@id/infoCard" layout="@layout/layout_saving_info_card" />
+        <include android:id="@id/savingDetailsItems" layout="@layout/layout_saving_details_row_item" />
+        <include android:id="@id/amountCard" layout="@layout/layout_saving_amount_card" />
+        <include android:id="@id/withdrawToWalletCard" layout="@layout/layout_saving_withdraw_to_wallet_card" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

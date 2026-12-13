@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/main" style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" />
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layoutCustomToolbarNew">
+        <androidx.core.widget.NestedScrollView android:id="@id/nestedSrollView" style="@style/Widget.Uikit.ScrollView">
+            <FrameLayout android:id="@id/fflayout" style="@style/Widget.Uikit.NoClip">
+                <View android:background="@color/uikit_ec_color_appbar_bg_top" android:layout_height="@dimen/_44sdp" style="@style/match_parent_wrap_content" />
+                <LinearLayout android:id="@id/linearLayoutContainer" android:paddingLeft="@dimen/uikit_margin_medium" android:paddingRight="@dimen/uikit_margin_medium" android:paddingBottom="@dimen/uikit_margin_medium" android:paddingHorizontal="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip">
+                    <include android:id="@id/topBar" layout="@layout/layout_fm_dashboard_top_bar" />
+                    <include android:id="@id/expenseByCategories" layout="@layout/layout_fm_dashboard_expense_categories" />
+                    <include android:id="@id/balanceTrend" layout="@layout/layout_fm_dashboard_expense_trend" />
+                    <View android:id="@id/extraSpace" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/_270sdp" />
+                </LinearLayout>
+            </FrameLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <View android:id="@id/anchor" android:layout_width="wrap_content" android:layout_height="@dimen/_1sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <com.esewa.uikit.fabmenu.FabMenuContainerView android:id="@id/fabMenuContainer" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

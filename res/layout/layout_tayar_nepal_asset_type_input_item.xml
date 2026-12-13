@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEt" android:visibility="gone" android:layout_marginTop="@dimen/_4sdp" app:cet_digits="@string/digits_alphanumeric_comma_space" app:cet_floatingLabelText="@string/label_other_assets" app:cet_hint="@string/hint_enter_text" app:cet_isRequired="true" app:cet_maxLength="300" app:cet_multiline="true" style="@style/match_parent_wrap_content" />
+    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/normalInputEt" app:cet_hint="@string/enter_amount_hint" style="@style/Widget.Uikit.CustomEditText.Amount" />
+</LinearLayout>

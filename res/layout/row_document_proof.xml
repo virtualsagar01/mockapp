@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_marginTop="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" android:layout_marginVertical="@dimen/_4sdp" style="@style/wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/img_frame" android:background="@color/uikit_ec_color_secondary_bg_light" android:layout_width="@dimen/_94sdp" android:layout_height="@dimen/_80sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/ivHoldDocument" android:adjustViewBounds="true" android:outlineProvider="bounds" style="@style/match_parent" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

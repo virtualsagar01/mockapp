@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/usernameCardView" app:cardElevation="0.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+            <FrameLayout android:id="@id/img_frame" android:background="@drawable/background_grey_border" android:layout_width="@dimen/_34sdp" android:layout_height="@dimen/_34sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/_6sdp" app:srcCompat="@drawable/uikit_28dp_ic_car" />
+            </FrameLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/vehicleNumberTV" android:layout_width="0.0dip" android:maxLines="2" android:layout_marginStart="@dimen/_12sdp" app:layout_constraintEnd_toStartOf="@id/editIV" app:layout_constraintStart_toEndOf="@id/img_frame" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:ellipsize="end" android:id="@id/accountNumberTV" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_2sdp" android:maxLines="2" android:layout_marginStart="@dimen/_12sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/editIV" app:layout_constraintStart_toEndOf="@id/img_frame" app:layout_constraintTop_toBottomOf="@id/vehicleNumberTV" style="@style/TextAppearance.Uikit.Headline6" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/editIV" android:layout_width="@dimen/_20sdp" android:layout_height="@dimen/_20sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_20dp_multi_ic_edit_filled_circle" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/vehicleDetailCard" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/usernameCardView" style="@style/Widget.Uikit.CardView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountET" android:hint="@string/enter_amount_hint" android:maxLength="10" android:imeOptions="actionDone" app:mat_floatingLabelText="@string/recharge_amount_label" style="@style/Widget.Uikit.MaterialEditText.Amount" />
+            <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/amountRV" android:clipToPadding="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

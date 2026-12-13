@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/container" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.google.android.material.card.MaterialCardView android:layout_margin="@dimen/layout_default_padding" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_otp_verification" style="@style/TextAppearance.Uikit.Headline3" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_48sdp" android:text="@string/description_otp_verification" style="@style/TextAppearance.Uikit.Body2" />
+                    <FrameLayout android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_warning_text" android:layout_gravity="end" android:id="@id/otpExpiryCounterTv" android:visibility="visible" style="@style/TextAppearance.Uikit.Body.Italic" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_danger_text" android:layout_gravity="end" android:id="@id/otpExpiredTv" android:visibility="gone" android:text="@string/otp_expired" style="@style/TextAppearance.Uikit.Body.Italic" />
+                    </FrameLayout>
+                    <LinearLayout android:id="@id/esewaOtpView" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/codeLabel" android:text="@string/enter_otp_label" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+                        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/firstET" android:layout_marginStart="0.0dip" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/secondET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/thirdET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/forthET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/fifthET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/sixthET" android:layout_marginEnd="0.0dip" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                        </LinearLayout>
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/errorMessageTV" android:layout_marginTop="@dimen/_minus12sdp" android:text="@string/required_label" style="@style/Widget.Uikit.CustomComponent.ErrorMessage" />
+                    </LinearLayout>
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/unknownOtp" android:visibility="gone" app:cet_floatingLabelText="@string/enter_otp_label" style="@style/Widget.Uikit.CustomEditText" />
+                    <LinearLayout android:layout_gravity="center_horizontal" android:id="@id/resendTokenLayout" android:layout_width="wrap_content" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/otp_not_received_label" style="@style/wrap_content" />
+                        <com.google.android.material.button.MaterialButton android:id="@id/resendOtpTV" android:text="@string/resend_now_label" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <include android:id="@id/formButtons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/layout_default_padding" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

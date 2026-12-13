@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:ellipsize="end" android:gravity="center" android:background="@drawable/uikit_vd_rectangle_shape_medium" android:padding="@dimen/_4sdp" android:visibility="invisible" android:maxLines="1" android:includeFontPadding="false" android:backgroundTint="@color/uikit_ec_color_primary_bg_light" style="@style/TextAppearance.Uikit.SubCaption2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

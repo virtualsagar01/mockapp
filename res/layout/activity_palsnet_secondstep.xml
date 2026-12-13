@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+        <androidx.appcompat.widget.AppCompatTextView android:textAppearance="@style/TextAppearance.Uikit.Headline6" android:textStyle="bold" android:id="@id/customerDetailsRvTitle" android:visibility="visible" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/label_text_customer_details" style="@style/wrap_content_match_parent" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/customerDetailsRv" android:layout_marginBottom="@dimen/_16sdp" style="@style/match_parent_wrap_content" />
+        <LinearLayout android:orientation="vertical" android:id="@id/serviceDetailsView" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:textAppearance="@style/TextAppearance.Uikit.Headline6" android:textStyle="bold" android:id="@id/serviceDetailsRvTitle" android:visibility="visible" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/label_text_service_details" style="@style/wrap_content_match_parent" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/serviceDetailsRv" android:layout_marginBottom="@dimen/_8sdp" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/packagesSpinner" app:cs_floatingLabelText="@string/label_text_packages" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/amount_npr_text" app:lv_value="0.0" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

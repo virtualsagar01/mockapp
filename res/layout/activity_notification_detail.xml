@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <RelativeLayout android:id="@id/imageRL" style="@style/match_parent_wrap_content">
+                <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@id/progressbar" android:visibility="gone" android:layout_margin="@dimen/_50sdp" android:layout_centerInParent="true" style="@style/wrap_content" />
+                <RelativeLayout android:id="@id/noImageLL" android:background="@color/uikit_ec_color_primary" android:visibility="visible" android:layout_height="@dimen/_150sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:srcCompat="@drawable/ic_fcm_pattern" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_18ssp" android:textColor="@color/uikit_ec_color_white" android:layout_margin="@dimen/_16sdp" android:text="@string/app_name" android:layout_alignParentBottom="true" style="@style/wrap_content" />
+                </RelativeLayout>
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/fcmIV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:adjustViewBounds="true" android:maxHeight="@dimen/_260sdp" />
+                <LinearLayout android:id="@id/cancelLL" android:background="@drawable/background_green_circle_border" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_36sdp" android:layout_height="@dimen/_36sdp" android:layout_margin="@dimen/uikit_margin_medium" android:layout_alignParentEnd="true">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/cancelIV" app:srcCompat="@drawable/uikit_28dp_single_ic_cancel_filled_white" app:tint="@color/uikit_ec_color_white" style="@style/match_parent" />
+                </LinearLayout>
+            </RelativeLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/llDigitalDakshinaContent" android:padding="@dimen/_8sdp" android:layout_height="fill_parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.airbnb.lottie.LottieAnimationView android:id="@id/lavDigitalDakshinaAnimation" android:layout_width="0.0dip" android:layout_height="wrap_content" android:scaleType="fitCenter" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" app:lottie_autoPlay="true" app:lottie_loop="true" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tvAnimationTitle" android:layout_marginTop="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/lavDigitalDakshinaAnimation" style="@style/TextAppearance.Uikit.Body2.Medium" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tvAnimationBody" android:layout_marginTop="@dimen/_8sdp" android:maxEms="15" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvAnimationTitle" style="@style/TextAppearance.Uikit.Body2" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout android:id="@id/llPrimary" android:padding="@dimen/uikit_margin_medium" android:layout_height="fill_parent" android:layout_marginTop="@dimen/_20sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/fcmTitleTV" style="@style/TextAppearance.Uikit.Headline3" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/bodyTV" android:layout_marginTop="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Body" />
+                <com.google.android.material.button.MaterialButton android:id="@id/redirectButton" android:visibility="gone" android:text="@string/view_more_text" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@id/homeButton" android:layout_margin="@dimen/_12sdp" android:contentDescription="@string/go_home_text" app:layout_anchor="@id/imageRL" app:layout_anchorGravity="end|bottom|center" app:srcCompat="@drawable/uikit_28dp_ic_home" style="@style/wrap_content" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" style="@style/wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/imageContainer" android:background="@drawable/uikit_vd_oval" android:padding="@dimen/_4sdp" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:backgroundTint="@color/uikit_ec_color_secondary_bg_light" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="1:1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <FrameLayout android:background="@drawable/uikit_vd_oval" android:padding="@dimen/_4sdp" android:backgroundTint="@color/uikit_ec_color_surface_bg" style="@style/match_parent">
+            <com.google.android.material.imageview.ShapeableImageView android:id="@id/imageProfile" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:srcCompat="@drawable/uikit_ic_pp_image_placeholder" style="@style/Widget.Uikit.ShapeableImageView.50Percent" />
+        </FrameLayout>
+    </FrameLayout>
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineV" android:layout_width="wrap_content" android:layout_height="fill_parent" app:layout_constraintGuide_percent="0.85" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineH" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.85" />
+    <FrameLayout android:id="@id/buttonEditPicture" android:background="@drawable/uikit_vd_oval" android:padding="@dimen/_6sdp" android:focusable="true" android:clickable="true" android:layout_width="@dimen/_32sdp" android:layout_height="@dimen/_32sdp" android:backgroundTint="@color/uikit_ec_color_success" app:layout_constraintBottom_toBottomOf="@id/guidelineH" app:layout_constraintEnd_toEndOf="@id/guidelineV" app:layout_constraintStart_toStartOf="@id/guidelineV" app:layout_constraintTop_toTopOf="@id/guidelineH">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconEditPicture" android:src="@drawable/uikit_ic_illustrate_camera" style="@style/match_parent" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView android:clipChildren="false" android:clipToPadding="false" android:paddingStart="@dimen/_16sdp" android:paddingEnd="@dimen/_8sdp" style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.chip.ChipGroup android:id="@id/filterChipGroup" app:chipSpacingHorizontal="@dimen/_4sdp" app:chipSpacingVertical="@dimen/_4sdp" style="@style/Widget.Uikit.ChipGroup.SingleOptional">
+        <com.google.android.material.chip.Chip android:id="@id/chipTwoMonthsAgo" style="@style/Widget.Uikit.ChipChoice.Square" />
+        <com.google.android.material.chip.Chip android:id="@id/chipPreviousMonth" android:layout_marginLeft="@dimen/_6sdp" android:layout_marginRight="@dimen/_6sdp" android:layout_marginHorizontal="@dimen/_6sdp" style="@style/Widget.Uikit.ChipChoice.Square" />
+        <com.google.android.material.chip.Chip android:id="@id/chipThisMonth" android:checked="true" style="@style/Widget.Uikit.ChipChoice.Square" />
+    </com.google.android.material.chip.ChipGroup>
+</HorizontalScrollView>

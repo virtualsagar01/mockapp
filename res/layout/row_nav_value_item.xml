@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/navItemTv" android:paddingTop="@dimen/_8sdp" android:paddingBottom="@dimen/_8sdp" app:lv_label_maxLines="1" app:lv_label_text_size="@dimen/_12ssp" app:lv_value_maxLines="1" app:lv_value_style="bold" app:lv_value_text_size="@dimen/_12ssp" style="@style/match_parent_wrap_content" />
+</LinearLayout>

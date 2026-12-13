@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent">
+        <FrameLayout style="@style/match_parent">
+            <RelativeLayout android:id="@id/noReferralRL" android:background="@color/uikit_ec_color_card_bg" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/_10sdp" app:srcCompat="@drawable/ic_bg_referral_empty" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_15ssp" android:textStyle="bold" android:textColor="@color/uikit_ec_color_secondary_text" android:id="@id/noReferralTV1" android:text="@string/referral_error_message" android:layout_above="@id/noReferralTV2" android:layout_centerHorizontal="true" style="@style/wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/noReferralTV2" android:layout_marginTop="@dimen/_5sdp" android:layout_marginBottom="@dimen/_30sdp" android:text="@string/referral_invitation_is_not_available" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="@style/wrap_content" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/referralLL" style="@style/match_parent">
+                <RelativeLayout android:id="@id/referrInfoRL" android:padding="@dimen/_3sdp" style="@style/match_parent_wrap_content">
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/infoTV" android:layout_marginLeft="@dimen/_3sdp" android:layout_marginRight="@dimen/_3sdp" android:text="@string/all_referrals_message" android:layout_centerInParent="true" android:layout_toStartOf="@id/crossIV" style="@style/match_parent_wrap_content" />
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/crossIV" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+                </RelativeLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:layout_below="@id/referrInfoRL" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+            </RelativeLayout>
+        </FrameLayout>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:id="@id/filterOption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_16sdp" android:text="@string/filter_text" app:icon="@drawable/uikit_28dp_ic_filter" app:layout_anchor="@id/pullToRefresh" app:layout_anchorGravity="end|bottom|center" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

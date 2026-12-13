@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/sipAmtET" android:hint="@string/app_sip_enter_sip_amount" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:mat_floatingLabelText="@string/app_sip_amount" style="@style/Widget.Uikit.MaterialEditText" />
+    <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/intervalACTV" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/sipAmtET" app:mat_floatingLabelText="@string/app_sip_interval" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/modeTV" android:text="@string/app_sip_mode_label" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/intervalACTV" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+    <com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup android:id="@id/radioGroup" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/modeTV" style="@style/Widget.Uikit.RadioGroup">
+        <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/limitedRB" android:text="@string/app_sip_limited_label" style="@style/Widget.Uikit.RadioGroup" />
+        <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/unlimitedRB" android:text="@string/app_sip_unlimited_label" style="@style/Widget.Uikit.RadioGroup" />
+    </com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup>
+    <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/sipPeriodET" android:visibility="gone" android:hint="@string/app_sip_enter_in_years" android:maxLength="2" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/radioGroup" app:mat_floatingLabelText="@string/app_sip_period" style="@style/Widget.Uikit.MaterialEditText.Number" />
+</androidx.constraintlayout.widget.ConstraintLayout>

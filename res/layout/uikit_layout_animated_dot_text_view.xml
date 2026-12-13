@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/text_to_show" style="@style/TextAppearance.Uikit.Body2" />
+    <com.esewa.uikit.dottextview.DotAnimatedTextView android:gravity="start|bottom|center" android:id="@id/progress_dots_txt" android:maxLines="1" style="@style/TextAppearance.Uikit.Body2" />
+</LinearLayout>

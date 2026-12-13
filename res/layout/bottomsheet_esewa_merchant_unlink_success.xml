@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingLarge">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/cancelIcon" android:padding="@dimen/_4sdp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/uikit_28dp_ic_cancel" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/uikit_ic_es_unlink" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:gravity="center" android:id="@id/alertMessage" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_42sdp" android:text="@string/merchant_account_removed_title" style="@style/TextAppearance.Uikit.Headline4.Medium" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:gravity="center" android:id="@id/alertMessageBody" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:text="@string/merchant_account_removed_body" style="@style/TextAppearance.Uikit.Headline6" />
+        <include android:id="@id/buttonLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_32sdp" layout="@layout/uikit_layout_proceed_clear_button" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

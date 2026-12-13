@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:clipChildren="false" android:clipToPadding="false" style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView">
+            <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" app:srcCompat="@drawable/uikit_img_banner_otp" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:gravity="center" android:id="@id/otpTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" android:text="@string/otp_verification_text" android:layout_marginVertical="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Body2" />
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/esewaOtpView" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/codeLabel" android:text="@string/enter_code_here" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+                    <FrameLayout android:layout_gravity="end" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/codeLabel" app:layout_constraintTop_toTopOf="parent">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_warning_text" android:layout_gravity="end" android:id="@id/otpExpiryCounterTv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="0.0dip" android:paddingEnd="@dimen/_2sdp" style="@style/TextAppearance.Uikit.Caption.Italic" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_danger_text" android:layout_gravity="end" android:id="@id/otpExpiredTv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/otp_expired" android:paddingStart="0.0dip" android:paddingEnd="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Caption.Italic" />
+                    </FrameLayout>
+                    <LinearLayout android:id="@id/mpin" android:layout_marginTop="@dimen/_minus14sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/codeLabel" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/firstET" style="@style/Widget.Uikit.MaterialEditText.Box.Mpin" />
+                        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/secondET" style="@style/Widget.Uikit.MaterialEditText.Box.Mpin" />
+                        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/thirdET" style="@style/Widget.Uikit.MaterialEditText.Box.Mpin" />
+                        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/forthET" style="@style/Widget.Uikit.MaterialEditText.Box.Mpin" />
+                        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/fifthET" style="@style/Widget.Uikit.MaterialEditText.Box.Mpin" />
+                        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/sixthET" android:layout_marginEnd="0.0dip" style="@style/Widget.Uikit.MaterialEditText.Box.Mpin" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/errorMessageTV" android:visibility="gone" android:layout_width="wrap_content" android:layout_marginTop="@dimen/_minus16sdp" android:text="@string/required_label" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/mpin" style="@style/Widget.Uikit.CustomComponent.ErrorMessage" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

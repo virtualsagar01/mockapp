@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/clDate" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="6.0dip" app:layout_alignSelf="center"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/todayDateLayout" android:background="@drawable/uikit_vd_appwidget_rectangle_shape_corner_tiny_surface" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="18.0dip" android:backgroundTint="@color/uikit_ec_color_primary">
+        <RelativeLayout android:id="@id/holidayDateLayout" android:background="@drawable/uikit_vd_appwidget_rectangle_shape_corner_tiny_surface" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:backgroundTint="@color/uikit_ec_color_danger" />
+        <TextView android:textColor="@color/uikit_ec_color_white" android:gravity="center" android:id="@id/tvTodayNepaliDate" android:minWidth="22.0dip" android:layout_centerHorizontal="true" style="@style/TextAppearance.Uikit.Caption.Widget" />
+        <TextView android:textSize="5.0dip" android:textColor="@color/uikit_ec_color_white" android:gravity="center" android:id="@id/tvTodayEnglishDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_alignParentBottom="true" android:layout_marginEnd="1.0dip" android:layout_alignParentEnd="true" style="@style/TextAppearance.Uikit.SubCaption.Widget" />
+    </RelativeLayout>
+    <TextView android:textColor="@color/uikit_ec_color_text_dark" android:gravity="center" android:id="@id/tvNepaliDate" android:minWidth="22.0dip" android:layout_centerHorizontal="true" style="@style/TextAppearance.Uikit.Caption.Widget" />
+    <TextView android:textSize="5.0dip" android:textColor="@color/uikit_ec_color_text_dark" android:gravity="center" android:id="@id/tvEnglishDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" style="@style/TextAppearance.Uikit.SubCaption.Widget" />
+</RelativeLayout>

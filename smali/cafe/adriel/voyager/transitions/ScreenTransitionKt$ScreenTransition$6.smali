@@ -1,0 +1,159 @@
+.class final Lcafe/adriel/voyager/transitions/ScreenTransitionKt$ScreenTransition$6;
+.super Lkotlin/jvm/internal/Lambda;
+.source "r8-map-id-af440316e7b988c2b9fd3d29947eb8fa88a0db4c59afb4eb31a48241ee927a4d"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcafe/adriel/voyager/transitions/ScreenTransitionKt;->ScreenTransition(Lcafe/adriel/voyager/navigator/Navigator;Lcafe/adriel/voyager/transitions/ScreenTransition;Landroidx/compose/ui/Modifier;FLandroidx/compose/ui/Alignment;ZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function4;Landroidx/compose/runtime/Composer;II)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Lcafe/adriel/voyager/core/screen/Screen;",
+        "Ljava/lang/String;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    k = 0x3
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcafe/adriel/voyager/transitions/ScreenTransitionKt$ScreenTransition$6;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcafe/adriel/voyager/transitions/ScreenTransitionKt$ScreenTransition$6;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcafe/adriel/voyager/transitions/ScreenTransitionKt$ScreenTransition$6;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcafe/adriel/voyager/transitions/ScreenTransitionKt$ScreenTransition$6;->INSTANCE:Lcafe/adriel/voyager/transitions/ScreenTransitionKt$ScreenTransition$6;
+
+    .line 7
+    .line 8
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 9
+    check-cast p1, Lcafe/adriel/voyager/core/screen/Screen;
+
+    invoke-virtual {p0, p1}, Lcafe/adriel/voyager/transitions/ScreenTransitionKt$ScreenTransition$6;->invoke(Lcafe/adriel/voyager/core/screen/Screen;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invoke(Lcafe/adriel/voyager/core/screen/Screen;)Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-interface {p1}, Lcafe/adriel/voyager/core/screen/Screen;->getKey()Ljava/lang/String;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    return-object p0
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+.end method

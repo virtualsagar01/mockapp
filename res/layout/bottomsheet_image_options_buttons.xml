@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/downloadTV" android:text="@string/download_text" style="@style/Widget.App.List.Clickable.TextView" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/editTV" android:visibility="gone" android:text="@string/edit_text" style="@style/Widget.App.List.Clickable.TextView" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/viewTV" android:text="@string/view_image_text" style="@style/Widget.App.List.Clickable.TextView" />
+    <com.google.android.material.button.MaterialButton android:layout_gravity="end" android:id="@id/cancelButton" android:text="@string/cancel_placeholder" style="@style/Widget.Uikit.Buttons.Primary.Text" />
+</LinearLayout>

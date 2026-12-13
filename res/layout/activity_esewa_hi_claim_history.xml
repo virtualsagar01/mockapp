@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolBar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" />
+    <com.google.android.material.card.MaterialCardView android:id="@id/cvFilter" app:cardElevation="0.0dip" app:contentPaddingBottom="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolBar" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+        <com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup android:id="@id/rGroupStatusChip" android:paddingLeft="@dimen/_16sdp" android:paddingRight="@dimen/_16sdp" android:layout_marginTop="@dimen/_8sdp" android:paddingHorizontal="@dimen/_16sdp" app:dividerDrawable="@drawable/uikit_vd_divider_blank_space_medium" app:fbrg_checkedButton="@id/rBtnAll" app:flexWrap="wrap" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:showDivider="middle" style="@style/match_parent_wrap_content">
+            <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/rBtnAll" android:text="@string/all" style="@style/Widget.Uikit.RadioButton.Button" />
+            <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/rBtnSettled" android:text="@string/app_hi_text_title_settled" style="@style/Widget.Uikit.RadioButton.Button" />
+            <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/rBtnCancelled" android:text="@string/cancelled" style="@style/Widget.Uikit.RadioButton.Button" />
+        </com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup>
+    </com.google.android.material.card.MaterialCardView>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvClaimHistory" android:paddingTop="@dimen/_10sdp" android:paddingBottom="@dimen/_10sdp" android:layout_width="@dimen/_0sdp" android:layout_height="@dimen/_0sdp" android:paddingVertical="@dimen/_10sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/cvFilter" style="@style/Widget.Uikit.RecyclerView" />
+</androidx.constraintlayout.widget.ConstraintLayout>

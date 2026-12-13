@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_height="fill_parent" style="@style/Widget.Uikit.NoClip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/errorMessageCard" android:visibility="gone" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/filterRecyclerView" style="@style/Widget.Uikit.ScrollView">
+        <com.google.android.material.card.MaterialCardView android:layout_marginLeft="@dimen/uikit_margin_medium" android:layout_marginTop="@dimen/uikit_margin_small" android:layout_marginRight="@dimen/uikit_margin_medium" android:layout_marginBottom="@dimen/uikit_margin_small" android:layout_marginHorizontal="@dimen/uikit_margin_medium" android:layout_marginVertical="@dimen/uikit_margin_small" style="@style/match_parent_wrap_content">
+            <LinearLayout android:gravity="center" android:layout_gravity="center" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/errorMsgImage" app:srcCompat="@drawable/ic_img_statement_empty_state" style="@style/Widget.App.EmptyState.Image" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/errorText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Headline5" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/subErrorText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/would_you_like_to_use_manage_fund_transfer" style="@style/TextAppearance.Uikit.Caption" />
+                <com.google.android.material.button.MaterialButton android:id="@id/stRedirectButton" android:layout_marginTop="@dimen/_8sdp" android:text="@string/secured_transfer" style="@style/Widget.Uikit.Buttons.Primary.Contained.Light" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </ScrollView>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/sfRecyclerView" android:layout_height="0.0dip" android:layout_marginTop="@dimen/uikit_margin_small" android:layout_marginStart="@dimen/uikit_margin_medium" android:layout_marginEnd="@dimen/uikit_margin_medium" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/filterRecyclerView" style="@style/Widget.Uikit.RecyclerView" />
+    <HorizontalScrollView android:id="@id/fundStatusHS" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.ScrollView.WrapContent">
+        <RadioGroup style="@style/Widget.Uikit.RadioGroup.Tab">
+            <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/allRB" android:text="@string/all" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+            <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/pendingRB" android:text="@string/pending_label" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+            <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/underReviewRB" android:text="@string/under_review" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+            <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/completedRB" android:text="@string/completed" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+            <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/cancelledRB" android:text="@string/cancelled" style="@style/Widget.Uikit.RadioButton.Button.Tab" />
+        </RadioGroup>
+    </HorizontalScrollView>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/filterRecyclerView" android:paddingLeft="@dimen/_16sdp" android:paddingRight="@dimen/_16sdp" android:clipChildren="false" android:clipToPadding="false" android:paddingHorizontal="@dimen/_16sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/fundStatusHS" style="@style/Widget.Uikit.RecyclerView.Horizontal" />
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:id="@id/fab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/_16sdp" android:text="@string/filter_text" app:icon="@drawable/uikit_28dp_ic_filter" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+    <FrameLayout android:id="@id/overlayProgressView" android:background="@color/uikit_color_screen" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="0.0dip" android:layout_height="0.0dip" android:elevation="@dimen/_20sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" style="@style/Widget.Uikit.CircularProgressIndicator.Large" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

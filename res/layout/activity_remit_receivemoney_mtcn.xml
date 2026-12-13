@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <RelativeLayout android:clipChildren="false" android:clipToPadding="false" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent">
+        <View style="@style/Widget.Uikit.Toolbar.Overhang" />
+        <androidx.core.widget.NestedScrollView android:layout_alignParentBottom="true" style="@style/Widget.Uikit.ScrollView">
+            <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.google.android.material.card.MaterialCardView android:layout_margin="@dimen/layout_default_padding" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                            <LinearLayout android:id="@id/stepNoLayout" android:background="@drawable/circle_background_green" app:layout_constraintBaseline_toBaselineOf="@id/pageLabel" app:layout_constraintLeft_toLeftOf="parent" style="@style/wrap_content">
+                                <androidx.appcompat.widget.AppCompatTextView android:id="@id/stepNo" android:layout_width="@dimen/icon_size_x_small" android:layout_height="@dimen/icon_size_x_small" android:text="@string/number_one_label" style="@style/Widget.Circle_Info_Text.NoBGGreen" />
+                            </LinearLayout>
+                            <androidx.appcompat.widget.AppCompatTextView android:id="@id/pageLabel" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:text="@string/enter_mtcn" app:layout_constraintBottom_toTopOf="@id/nextPageLabel" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintLeft_toRightOf="@id/stepNoLayout" app:layout_constraintRight_toLeftOf="@id/stepArc" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" style="@style/TextAppearance.Uikit.Headline5" />
+                            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/nextPageLabel" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:text="@string/next_transaction_details" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintLeft_toRightOf="@id/stepNoLayout" app:layout_constraintRight_toLeftOf="@id/stepArc" app:layout_constraintTop_toBottomOf="@id/pageLabel" style="@style/TextAppearance.Uikit.Caption" />
+                            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/stepArc" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+                                <androidx.appcompat.widget.AppCompatTextView android:id="@id/stepLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_step" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                                <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:textColor="@color/uikit_ec_color_primary" android:id="@id/numberLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/number_one_label" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/ofLabel" app:layout_constraintTop_toBottomOf="@id/stepLabel" />
+                                <androidx.appcompat.widget.AppCompatTextView android:id="@id/ofLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/of_4_label" android:layout_marginStart="@dimen/_2sdp" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintLeft_toRightOf="@id/numberLabel" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/stepLabel" />
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                        <LinearLayout android:id="@id/parentLl" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/mtcnET" android:layout_marginTop="@dimen/_16sdp" android:hint="@string/enter_mtcn_hint" android:maxLength="30" android:digits="@string/digits_alphanumeric" app:mat_floatingLabelText="@string/mctn_number" style="@style/Widget.Uikit.MaterialEditText" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <include android:id="@id/formButtons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" layout="@layout/proceed_clear_button_layout" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </RelativeLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

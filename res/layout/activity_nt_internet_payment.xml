@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/subscriberNoET" android:layout_marginTop="0.0dip" app:cet_floatingLabelText="@string/subscriber_no_label_text" app:cet_maxLength="9" style="@style/Widget.Uikit.CustomEditText.Number" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEditText" style="@style/Widget.Uikit.CustomEditText.Amount" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

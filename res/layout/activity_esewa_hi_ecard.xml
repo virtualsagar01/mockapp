@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolBar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="@dimen/_0sdp" android:layout_height="@dimen/_0sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolBar">
+        <com.google.android.material.card.MaterialCardView android:id="@id/mCVNoSubscription" android:visibility="gone" android:layout_width="@dimen/_0sdp" android:layout_height="@dimen/_0sdp" android:layout_margin="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView">
+            <LinearLayout android:layout_gravity="center" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/_200sdp" android:layout_height="@dimen/_200sdp" app:srcCompat="@drawable/uikit_ic_es_no_policy" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_gravity="center" android:id="@id/noSubscriptionTitle" android:layout_marginTop="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Headline4.Medium" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:gravity="center" android:id="@id/noSubscriptionInfo" android:layout_marginTop="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Body2" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvEcard" android:background="@color/uikit_ec_color_surface_bg" android:paddingTop="@dimen/_8sdp" android:paddingBottom="@dimen/_8sdp" android:paddingVertical="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.RecyclerView" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="airlines_answers_list_cashback_and_reward_points">
+        <item>After any successful transaction, the cash back will be updated within a few seconds. If it’s been more than that, you can contact our support team.</item>
+        <item>Reward points are the extra value given to eSewa users when you use eSewa services. You can redeem them after reaching certain points.</item>
+        <item>The more you use eSewa services the more points you can collect in your account.</item>
+    </string-array>
+    <string-array name="airlines_answers_list_changes">
+        <item>You can contact to the concern airlines or our customer support to cancel it.</item>
+        <item>There will be airline cancellation charges, which vary depending on the airline and the time of cancellation. Please check the airline’s policy or contact our customer support for more details.</item>
+        <item>You can cancel your flight up to 2 hours before the scheduled departure time. If you need to cancel within 2 hours of departure, please contact the airline directly first. After the airline confirms the cancellation, contact eSewa so we can cancel the booking in our system. Once the airline’s confirmation is received, we will process the cancellation on our end and initiate any applicable refund.</item>
+        <item>We accept date modifications before 2 Hrs. of flights departure.</item>
+        <item>You can contact to airlines reservation or our support team to change traveler details. You need to pay the charge for doing such changes.</item>
+    </string-array>
+    <string-array name="airlines_answers_list_post">
+        <item>After the transaction is completed, you will get the option to get your ticket in your Mail, SMS or from eSewa statement-Save as PDF.</item>
+        <item>No, confirmation of flight reservations is no longer required. Your ticket is a sufficient confirmation of your booking. However, you are advised to check-in on the airline website or at the airline check-in counter at the airport(s).</item>
+        <item>All the details are provided in the statement of your transaction, which you can forward via SMS/email or download the details.</item>
+        <item>You need to show your ticket confirmation email/SMS/PDF file at the check–in counter. The airline representative will issue your boarding pass at that time.</item>
+        <item>Yes, you should carry the ticket confirmation email/SMS/PDF with you. Some airports do not allow entry past security without a printout of your ticket, so be sure to carry one with you.</item>
+        <item>It is mandatory to carry a photo ID, such as a Citizenship/ PAN card/driver’s license/passport for travel.</item>
+        <item>" Baggage information is provided in your ticket details. "&lt;br/> &lt;br/> Keep these pointers in mind: &lt;br/> &lt;br/> Remember to find out checked–in and hand baggage allowances. &lt;br/> &lt;br/> Don’t pack valuables in your checked–in baggage. &lt;br/> &lt;br/> Carry medication, money and important documents in your hand baggage. &lt;br/> &lt;br/> Most airport security regulations permit limited quantities of liquids, gels or pastes that must be carried in containers not exceeding 100ml. This includes medicines, shampoo, creams, hair gel, hair spray, suntan lotions, toothpaste, liquid or aerosol deodorants, perfumes, cosmetics, water and other drinks, soups and syrups etc. &lt;br/> &lt;br/> The containers must be carried in a separate clear plastic, zip–top or re–sealable bag. &lt;br/> &lt;br/>" Some countries do not permit any liquids in your hand luggage. "</item>
+        <item>In such cases, you can contact to the concern airlines or our customer support. You may be charge some amount at that time.</item>
+        <item>" Go to Statement. "&lt;br/> &lt;br/> Click on the transaction. &lt;br/> &lt;br/> Down below you will see the option to send your ticket in your mobile number, email or you can also save it in PDF format. &lt;br/> &lt;br/>" Take a printout of it. "</item>
+        <item>You can view the status of your payment. In some cases, payment may be successful or in the timeout status.</item>
+        <item>Currently we do not offer this service online. The full payment has to be made at the time of booking.</item>
+        <item>No, you cannot make a booking for a child travelling alone. There has to be at least 1 adult in the booking.</item>
+        <item>Yes, you will find the different space to write your first and middle name.</item>
+    </string-array>
+    <string-array name="airlines_answers_list_pre">
+        <item>As a child under 2 years of age does not legally require a seat to fly, it’s really up to you to decide whether the infant should have a seat or not. The children over the age of 2 must have their own seat. To book a seat for an infant, please select child at the time of search and the cost will be provided.</item>
+        <item>A maximum of 10 seats can be booked at one time. If you need to book for more than 10 travelers, you will have to repeat the booking process for the additional travelers.</item>
+        <item>It will only take few seconds to confirm your booking.</item>
+        <item>Yes, just enter the details of the traveler you want to book for when you’re asked to enter traveler–details at the time of booking.</item>
+    </string-array>
+    <string-array name="airlines_answers_list_refund_and_payment">
+        <item>Oops! If the ticket fails and amount is deducted, don’t worry. eSewa refunds the entire amount of failed ticket back to your eSewa Wallet within few minutes.</item>
+        <item>If the amount is not credited in your eSewa Wallet, then we request you to call our support team.</item>
+        <item>It depends on the airlines and the class of the ticket.</item>
+        <item>No, you will only be able to get your airport tax amount.</item>
+        <item>In case of flight cancellations, you will get full refund of the ticket price.</item>
+        <item>Yes, you will get your full refund amount in your eSewa wallet.</item>
+    </string-array>
+    <string-array name="airlines_questions_list_cashback_and_reward_points">
+        <item>Cashback not received?</item>
+        <item>What is Reward point?</item>
+        <item>How does the Reward point increases?</item>
+    </string-array>
+    <string-array name="airlines_questions_list_changes">
+        <item>How do I cancel a flight reservation?</item>
+        <item>What are the cancellation charges?</item>
+        <item>If I need to cancel my flight, what’s the latest I can do this by?</item>
+        <item>How can I reschedule my flight ticket booking?</item>
+        <item>Can I change traveler details after booking is done?</item>
+    </string-array>
+    <string-array name="airlines_questions_list_post">
+        <item>How do I know my reservation was booked?</item>
+        <item>Do I need to confirm my flight reservation before I fly?</item>
+        <item>How do I get my flight ticket details?</item>
+        <item>How do I get a boarding pass for a ticket?</item>
+        <item>Do I have to show my ticket confirmation email/SMS/PDF at the airline check–in counter?</item>
+        <item>Do I have to show ID proof at the time of check–in?</item>
+        <item>How much baggage can I carry?</item>
+        <item>I misspelled my name while booking a ticket. How do I get it changed?</item>
+        <item>How do I print my ticket?</item>
+        <item>Can I check to see that the payment for my ticket has been successful?</item>
+        <item>Can I book my ticket online and pay later?</item>
+        <item>Can I make an online booking for a child traveling alone?</item>
+        <item>Do I have to write my first name and middle name in separate?</item>
+    </string-array>
+    <string-array name="airlines_questions_list_pre">
+        <item>Can I book a seat for an infant (2 years under)?</item>
+        <item>What is the maximum number of seats that I can book?</item>
+        <item>How much time does it take to confirm my booking?</item>
+        <item>Is it possible to book tickets for another person through my account?</item>
+    </string-array>
+    <string-array name="airlines_questions_list_refund_and_payment">
+        <item>Amount deducted but ticket failed</item>
+        <item>Refund not received</item>
+        <item>Will I get a full refund if I cancel only some tickets in my booking?</item>
+        <item>I missed my flight, will I get a full refund?</item>
+        <item>My flight got cancelled, will I get full refund?</item>
+        <item>I cancelled my ticket with the airlines directly, will I get a full refund?</item>
+    </string-array>
+    <string-array name="assume_strong_biometrics_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
+    <string-array name="beema_samiti_inquiry_type_array">
+        <item>Agent Payment</item>
+        <item>Surveyor Payment</item>
+    </string-array>
+    <string-array name="booking_type_array">
+        <item>New Appointment</item>
+        <item>Follow-up Ticket</item>
+    </string-array>
+    <string-array name="bs_ad_format">
+        <item>BS</item>
+        <item>AD</item>
+    </string-array>
+    <string-array name="calendar_array">
+        <item>Years</item>
+        <item>Months</item>
+        <item>Days</item>
+    </string-array>
+    <string-array name="cashpoints_answer_list">
+        <item>Cash IN is a service which allows you to receive money in your wallet from our agents.</item>
+        <item>You can easily identify our authorized Cash Points simply on the basis of Signage Boards, Billboards, Glow Sign Boards, Side Boards or any other print outs having our logo with CASH POINT mentioned on it.</item>
+        <item>Yes, load from cash point is FREE for up to 20,000 per month.</item>
+        <item>" - Minimum Cash IN amount per transaction is NRS 100. "&lt;br/> - Maximum Cash IN amount per transaction is NRS 5,000. &lt;br/> - Maximum Cash IN amount per day is NRS 15,000. &lt;br/>" - Maximum Cash IN amount per month is NRS 25,000. "</item>
+        <item>If you cross the limit of NPR 20,000 nominal service will be charged from your own account.</item>
+        <item>There are no specific criteria to meet as an eSewa user to do Cash IN.</item>
+    </string-array>
+    <string-array name="cashpoints_question_list">
+        <item>What is Cash IN?</item>
+        <item>How to identify a Cash Points?</item>
+        <item>Is load money from cash point free?</item>
+        <item>What is the minimum and maximum Cash IN amount?</item>
+        <item>What if I cross the limit of NPR 20,000?</item>
+        <item>Are there any criteria that I must meet as an eSewa user to do Cash IN?</item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_dev_plotline">
+        <item>MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTAeFw0wODA0MTUyMzM2NTZaFw0zNTA5MDEyMzM2NTZaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvbbR24kT9ixcOd9W+EaBPWW+wPPKQmsHxajtWjmQwWfna8mZuSeJS48LIgAZlKkpFeVyxW0qMBujb8X8ETrWy550NaFtI6t9+u7hZeTfHwqNvacKhp1RbE6dBRGWynwMVX8XW8N1+UjFaq6GCJukT4qmpN2afb8sCjUigq0GuMwYXrFVee74bQgLHWGJwPmvmLHC69EH6kWr22ijx4OKXlSIx2xT1AsSHee70w5iDBiK4aph27yH3TxkXy9V89TDdexAcKk/cVHYNnDBapcavl7y0RiQ4biu8ymM8Ga/nmzhRKya6G0cGw8CAQOjgfwwgfkwHQYDVR0OBBYEFI0cxb6VTEM8YYY6FbBMvAPyT+CyMIHJBgNVHSMEgcEwgb6AFI0cxb6VTEM8YYY6FbBMvAPyT+CyoYGapIGXMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbYIJANWFuGx90071MAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEEBQADggEBABnTDPEF+3iSP0wNfdIjIz1AlnrPzgAIHVvXxunW7SBrDhEglQZBbKJEk5kT0mtKoOD1JMrSu1xuTKEBahWRbqHsXclaXjoBADb0kkjVEJu/Lh5hgYZnOjvlba8Ld7HCKePCVePoTJBdI4fvugnL8TsgK05aIskyY0hKI9L8KfqfGTl1lzOv2KoWD0KWwtAWPoGChZxmQ+nBli+gwYMzM1vAkP+aayLe0a1EQimlOalO762r0GXO0ks+UeXde2Z4e+8S/pf7pITEI/tP+MxJTALw9QUWEv9lKTk+jkbqxbsh8nfBUapfKqYn0eidpwq2AzVp3juYl7//fKnaPhJD9gs=</item>
+    </string-array>
+    <array name="com_google_android_gms_fonts_certs_plotline">
+        <item>@array/com_google_android_gms_fonts_certs_dev_plotline</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod_plotline</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_prod_plotline">
+        <item>MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJZ2JORland2qSGT2y5b+3JKkedxiLDmpHpDsz2WCbdxgxRczfey5YZnTJ4VZbH0xqWVW/8lGmPav5xVwnIiJS6HXk+BVKZF+JcWjAsb/GEuq/eFdpuzSqeYTcfi6idkyugwfYwXFU1+5fZKUaRKYCwkkFQVfcAs1fXA5V+++FGfvjJ/CxURaSxaBvGdGDhfXE28LWuT9ozCl5xw4Yq5OGazvV24mZVSoOO0yZ31j7kYvtwYK6NeADwbSxDdJEqO4k//0zOHKrUiGYXtqw/A0LFFtqoZKFjnkCAQOjgdkwgdYwHQYDVR0OBBYEFMd9jMIhF1Ylmn/Tgt9r45jk14alMIGmBgNVHSMEgZ4wgZuAFMd9jMIhF1Ylmn/Tgt9r45jk14aloXikdjB0MQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLR29vZ2xlIEluYy4xEDAOBgNVBAsTB0FuZHJvaWQxEDAOBgNVBAMTB0FuZHJvaWSCCQDC4IdGZEowjTAMBgNVHRMEBTADAQH/MA0GCSqGSIb3DQEBBAUAA4IBAQBt0lLO74UwLDYKqs6Tm8/yzKkEu116FmH4rkaymUIE0P9KaMftGlMexFlaYjzmB2OxZyl6euNXEsQH8gjwyxCUKRJNexBiGcCEyj6z+a1fuHHvkiaai+KL8W1EyNmgjmyy8AW7P+LLlkR+ho5zEHatRbM/YAnqGcFh5iZBqpknHf1SKMXFh4dd239FJ1jWYfbMDMy3NS5CTMQ2XFI1MvcyUTdZPErjQfTbQe3aDQsQcafEQPD+nqActifKZ0Np0IS9L9kR/wbNvyz6ENwPiTrjV2KRkEjH78ZMcUQXg0L3BYHJ3lc69Vs5Ddf9uUGGMYldX3WfMBEmh/9iFBDAaTCK</item>
+    </string-array>
+    <string-array name="common_dakshina">
+        <item>5005</item>
+        <item>1005</item>
+        <item>505</item>
+        <item>205</item>
+        <item>105</item>
+        <item>55</item>
+    </string-array>
+    <string-array name="course_humanities_st_xaviers_college">
+        <item>11</item>
+        <item>Bachelors in Arts</item>
+    </string-array>
+    <string-array name="course_management_st_xaviers_college">
+        <item>11</item>
+        <item>12</item>
+        <item>BBS</item>
+        <item>BIM</item>
+        <item>MBS</item>
+    </string-array>
+    <string-array name="course_science_st_xaviers_college">
+        <item>11(AS)</item>
+        <item>12(AS)</item>
+        <item>BSC</item>
+        <item>MSC</item>
+    </string-array>
+    <string-array name="course_social_work_st_xaviers_college">
+        <item>BSW</item>
+    </string-array>
+    <array name="crypto_fingerprint_fallback_prefixes" />
+    <string-array name="crypto_fingerprint_fallback_vendors">
+        <item>samsung</item>
+    </string-array>
+    <string-array name="delay_showing_prompt_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
+    <string-array name="dishhome_account">
+        <item>CAS</item>
+        <item>Chip</item>
+        <item>Account</item>
+    </string-array>
+    <string-array name="document_type_array">
+        <item>@string/citizenship_text</item>
+        <item>@string/passport_text</item>
+        <item>@string/license_text</item>
+        <item>@string/voter_id_text</item>
+    </string-array>
+    <string-array name="ecommerce_answers_list">
+        <item>" Login into the e-commerce website and select the products you want to purchase. "&lt;br/> &lt;br/> Goto payment option as eSewa and click pay now and it will redirect to the eSewa payment gateway page. &lt;br/> &lt;br/>" Login eSewa account and make payment make sure you hold enough balance. "</item>
+        <item>To view the product details, we advise to visit at e-commerce site. You can view the ecommerce websites at eSewa web/app.</item>
+        <item>To purchase/order any products, log in to e-commerce website, and to make the payment, log in to your eSewa account.</item>
+        <item>All the personal sent during the payment process is encrypted. So, your information is totally safe.</item>
+        <item>Yes, in order to make payments via eSewa, you are need to have eSewa account.</item>
+        <item>No, eSewa does not facilitates delivery service.</item>
+    </string-array>
+    <string-array name="ecommerce_questions_list">
+        <item>Can we purchase goods on eCommerce site through eSewa?</item>
+        <item>Where shall I visit to view the product details eSewa site or e-commerce site?</item>
+        <item>Where shall I login to purchase product into eSewa or the eCommerce website?</item>
+        <item>Is my personal information safe while making payment of goods through eSewa?</item>
+        <item>Is it necessary to have the eSewa account for the payments?</item>
+        <item>Does eSewa facilitates the delivery service?</item>
+    </string-array>
+    <string-array name="empty_array">
+        <item></item>
+    </string-array>
+    <string-array name="english_month_array">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+    <string-array name="english_year_spinner_array">
+        <item>2018</item>
+    </string-array>
+    <string-array name="faculty_nccs_paknajol">
+        <item>BHM</item>
+        <item>BIM</item>
+        <item>BSc.CSIT</item>
+    </string-array>
+    <string-array name="faculty_st_lawrence_college">
+        <item>Science</item>
+        <item>Management</item>
+        <item>Humanities</item>
+    </string-array>
+    <string-array name="faculty_st_xaviers_college">
+        <item>Humanities</item>
+        <item>Management</item>
+        <item>Science</item>
+        <item>Social Work</item>
+    </string-array>
+    <string-array name="fee_payment_class_name">
+        <item>Nursery</item>
+        <item>LKG</item>
+        <item>UKG</item>
+        <item>One</item>
+        <item>Two</item>
+        <item>Three</item>
+        <item>Four</item>
+        <item>Five</item>
+        <item>Six</item>
+        <item>Seven</item>
+        <item>Eight</item>
+        <item>Nine</item>
+        <item>Ten</item>
+        <item>Eleven</item>
+        <item>Twelve</item>
+    </string-array>
+    <string-array name="fee_type_ica_college">
+        <item>Course Fee</item>
+        <item>Other Fee</item>
+    </string-array>
+    <string-array name="fees_answers_list">
+        <item>"Yes, you can make payment of school's fee from eSewa account. It's easy and convenient payments processes."</item>
+        <item>Yes, there is a service charge when paying school fees via eSewa. A nominal service fee of Rs. 10 plus 13% VAT applies, making the total charge Rs. 11.30 per transaction.</item>
+        <item>"
+To pay school fees using eSewa, please follow these simple steps:
+&lt;br>
+&lt;br>1. Log in to your eSewa ID.
+&lt;br>2. Go to Utility &amp; Bill Payments.
+&lt;br>3. Tap on Education Fee.
+&lt;br>4. Select School Fee Payment.
+&lt;br>5. Choose your School Name from the list.
+&lt;br>6. Fill in the required details such as student name, class, and amount.
+&lt;br>7. Click Proceed to complete the payment.
+&lt;br>You will receive a Payment Successful notification once the transaction is completed.
+"</item>
+        <item>eSewa is known for instant settlements. Generally, it takes less than a minute.</item>
+        <item>Yes! If you’ve enabled notifications in your eSewa app settings, you’ll receive an in-app or email notification confirming your payment. You can also view your payment details anytime in the Statement section of the app.</item>
+        <item>Major details are mandatory but in case, if there is any mistake you will instantly receive an error message. For further details contact our customer support</item>
+    </string-array>
+    <string-array name="fees_questions_list">
+        <item>"Can I make a payment of school's fee from eSewa account?"</item>
+        <item>Is there any charge for paying school fee?</item>
+        <item>How can I make school fee payment?</item>
+        <item>How long does it take to complete a transaction?</item>
+        <item>Will I receive payment notifications?</item>
+        <item>"What do I need to do if I make mistake on student's detail?"</item>
+    </string-array>
+    <string-array name="gender_array">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="hgi_no_of_family">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+    </string-array>
+    <string-array name="hide_fingerprint_instantly_prefixes">
+        <item>SM-A50</item>
+        <item>SM-G973</item>
+        <item>SM-G975</item>
+        <item>SM-G977</item>
+        <item>SM-G770</item>
+        <item>SM-N970</item>
+        <item>SM-N971</item>
+        <item>SM-N975</item>
+        <item>SM-N976</item>
+        <item>SM-N770</item>
+        <item>SC-03L</item>
+        <item>SC-04L</item>
+        <item>SC-05L</item>
+        <item>SC-01M</item>
+        <item>SCV41</item>
+        <item>SCV42</item>
+        <item>SCV45</item>
+    </string-array>
+    <string-array name="income_source">
+        <item>Business Transaction</item>
+        <item>Saving</item>
+        <item>Sales of assets</item>
+        <item>Salary</item>
+        <item>Lend/Borrow</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="itahari_nepali_months_array">
+        <item>All</item>
+        <item>Baisakh</item>
+        <item>Jestha</item>
+        <item>Ashad</item>
+        <item>Shrawan</item>
+        <item>Bhadra</item>
+        <item>Ashwin</item>
+        <item>Kartik</item>
+        <item>Mangsir</item>
+        <item>Poush</item>
+        <item>Magh</item>
+        <item>Falgun</item>
+        <item>Chaitra</item>
+    </string-array>
+    <string-array name="kanchan_vidhya_mandir_samudayik_college_Level">
+        <item>BBS 1st Year</item>
+        <item>BBS 2nd Year</item>
+        <item>BBS 3rd Year</item>
+        <item>BBS 4th Year</item>
+    </string-array>
+    <string-array name="kyc_answers_list">
+        <item>KYC (Know your Customer) is a standard process to identify and verify the eSewa users.</item>
+        <item>Every eSewa users should complete the KYC process. KYC is a mandatory, A one-time verification process guided by NRB regulation.</item>
+        <item>It means you are advised to complete your eSewa profile (KYC) by providing the details and documents.</item>
+        <item>"
+Completing your KYC (Know Your Customer) helps us keep your account secure and gives you access to a wider range of services. After KYC verification, you can:
+&lt;br>1. Perform transactions in eSewa
+&lt;br>2. Transfer money to Bank
+&lt;br>3. Receive money directly through remittances
+&lt;br>4. Participate and win prizes in campaigns
+&lt;br>It’s a one-time process that ensures both your identity and safety while using eSewa.
+"</item>
+        <item>" To proceed, go to your profile; fill up the personal details, upload your verification document and tap submit verification. "&lt;br/> &lt;br/>" Further details Contact our customer service team or watch the tutorial video "</item>
+        <item>Yes, KYC verification is free of cost.</item>
+        <item>"
+To complete your KYC (Know Your Customer) verification, you’ll need to provide:
+&lt;br>1. Personal Details
+&lt;br>2. Address Details
+&lt;br>3. Document Details
+&lt;br>4. Clear live photo
+
+Make sure to upload clear photos of one of the following original documents:
+&lt;br>1. Citizenship
+&lt;br>2. Driving License
+&lt;br>3. Passport
+&lt;br>4. National Identity Card
+&lt;br>5. Voter’s Card"</item>
+        <item>The required document size should not be exceeded 10MB and must be JPEG/JPG format.</item>
+        <item>" Please resend the verification request by making the necessary adjustments to your details as mentioned in the verification section. "&lt;br/> &lt;br/> Possible reason(s) behind the verification rejection include: &lt;br/> Photograph with stamps or signatures, images showing only a partial face (e.g., only ear), or with hats/caps obscuring identity. &lt;br/> Blurry or unclear photographs or documents taken against a colorful or distracting background. &lt;br/>" Submission of only one side of the citizenship/passport, or documents where information is erased, blurred, or altered. "</item>
+    </string-array>
+    <string-array name="kyc_questions_list">
+        <item>What is KYC?</item>
+        <item>Who needs to complete KYC?</item>
+        <item>My account status shows \"unverified\" what does this mean?</item>
+        <item>Why do I need to complete KYC?</item>
+        <item>How to proceed and submit KYC?</item>
+        <item>Is KYC verification free of cost?</item>
+        <item>What are the Information Details and list of documents needed?</item>
+        <item>What is the file size and format to upload the documents?</item>
+        <item>My KYC was unaccepted. What shall I do now?</item>
+    </string-array>
+    <string-array name="level_st_lawrence_college">
+        <item>11</item>
+        <item>12</item>
+    </string-array>
+    <string-array name="login_answer_list">
+        <item>"If you can't remember your password, reset it using phone number or email address. To know the procedure &lt;a href=https://blog.esewa.com.np/forgot-password>Click Here&lt;/a>."</item>
+        <item>If you lost access to your email address/mobile number of eSewa account, please &lt;a href=tel:16600102121>contact us&lt;/a>.</item>
+        <item>No, they are different. We advised to insert individual app with respective MPINs.</item>
+        <item>If you enter the wrong MPIN multiple times, your MPIN will be temporarily blocked. Please reset or &lt;a href=tel:16600102121>contact us&lt;/a>.</item>
+    </string-array>
+    <string-array name="login_questions_list">
+        <item>What can I do if I forgot my password?</item>
+        <item>"What Shall I do if I've lost access to the email/phone number I logged in with?"</item>
+        <item>Are my eSewa account and mobile/internet MPINs same?</item>
+        <item>What happens if I enter wrong MPIN multiple times?</item>
+    </string-array>
+    <string-array name="money_transfer_answers_list">
+        <item>"
+You can easily load money into your eSewa account using any of the following methods:
+&lt;br>1. Mobile Banking
+&lt;br>2. Internet Banking
+&lt;br>3. Transfer from another eSewa user
+&lt;br>4. Load via Card
+&lt;br>5. Linked Bank Account
+"</item>
+        <item>No, there is no need to have a bank account to use eSewa.</item>
+        <item>Yes, you can transfer money to another registered eSewa user anytime.</item>
+        <item>No, since laws and regulations in Nepal require licensed banks and financial institutions to collect and hold money from the general public, eSewa has duly appointed an “A” class Financial Institution as a settlement bank from the very first day.</item>
+        <item>Yes, you can transfer money into bank account from eSewa account anytime instantly.</item>
+        <item>Once you transfer money from your respective bank account, it will be updated within 5 minutes but if it fails, there might be some issues. In such case, please contact our support team.</item>
+    </string-array>
+    <string-array name="money_transfer_questions_list">
+        <item>How can I load/add money into eSewa account ID?</item>
+        <item>Do I need a bank account to use eSewa?</item>
+        <item>Can I transfer money to another eSewa user?</item>
+        <item>Does eSewa hold money on its own bank account?</item>
+        <item>Can I transfer money from my eSewa account into bank account?</item>
+        <item>I had transferred some amount in my eSewa account through mobile banking/internet banking, but it has not updated. What can I do?</item>
+    </string-array>
+    <string-array name="movie_answers_list">
+        <item>Yes, you are advised to create separate login credential to the respective movies companies Although registering is not compulsion, since it allows to see your purchase history and avail exciting offers.</item>
+        <item>Apart from time, you can earn eSewa reward points, which can be redeem and made available by eSewa and also earn loyalty points such as Goji loyalty points from QFX.</item>
+        <item>eSewa does not charge an additional price other than the stated ticket price, when you pay for tickets via eSewa. Instead for every transaction made, you will earn reward points, which you can later redeem for different gifts made available by eSewa.</item>
+        <item>You are allowed to purchase 10 tickets at maximum per transaction.</item>
+        <item>The cut–off time for buying tickets online vary from one company to another. However, the general cut–off time is usually 1–2 hours before the show time.</item>
+        <item>"This rarely happens. If in case, you did not get any confirmation for your purchase, contact our customer team or reach out respective movie theaters.
+&lt;br/>&lt;br/>QFX: &lt;a href=tel:9813876466>9813876466&lt;/a>
+&lt;br/>BSR Movies: &lt;a href=tel:014362712>01-4362712&lt;/a>
+&lt;br/>Big Movies: &lt;a href=tel:012112233>01-2112233&lt;/a>
+&lt;br/>FCube: &lt;a href=tel:014468700>01-4468700&lt;/a>
+&lt;br/>Q's Cinemas: &lt;a href=tel:014169201>01-4169201&lt;/a>
+&lt;br/>MidTown: &lt;a href=tel:061530781>061-530781&lt;/a>"</item>
+        <item>"No, you don't need to take print of your ticket. You can show the PDF from your mobile phone."</item>
+        <item>Once you have received confirmation for your final payment of ticket purchase, there is no privilege to revise the ticketing details.</item>
+    </string-array>
+    <string-array name="movie_questions_list">
+        <item>Do I need to register with movie theaters to buy movie tickets online?</item>
+        <item>What are the benefits of buying tickets from eSewa?</item>
+        <item>Do you charge for buying tickets online?</item>
+        <item>What is the maximum number of tickets that I can purchase in one transaction?</item>
+        <item>What is the cut-off time for buying tickets online?</item>
+        <item>I had purchase tickets via eSewa but did not receive any confirmation. What should I do?</item>
+        <item>Do I need to take a print of my ticket?</item>
+        <item>Can I reschedule or cancel my movie ticket?</item>
+    </string-array>
+    <string-array name="mpin_criteria">
+        <item>Be 4-digit number</item>
+        <item>Not be a number pattern (sequential or repetitive)</item>
+        <item>Not be the first four or last four digits of your eSewa ID</item>
+    </string-array>
+    <string-array name="name_title">
+        <item>Mr.</item>
+        <item>Mrs.</item>
+        <item>Miss.</item>
+    </string-array>
+    <string-array name="nepali_months_array">
+        <item>Baisakh</item>
+        <item>Jestha</item>
+        <item>Ashad</item>
+        <item>Shrawan</item>
+        <item>Bhadra</item>
+        <item>Ashwin</item>
+        <item>Kartik</item>
+        <item>Mangsir</item>
+        <item>Poush</item>
+        <item>Magh</item>
+        <item>Falgun</item>
+        <item>Chaitra</item>
+    </string-array>
+    <string-array name="nettv_type">
+        <item>Packages</item>
+        <item>Top up Balance</item>
+    </string-array>
+    <string-array name="payment_answers_list">
+        <item>You will be notified from an instant notification in SMS-mobile number and email address-email address eSewa account holders.</item>
+        <item>Every payment is real time. Generally, it takes less than a minute.</item>
+        <item>"
+ If you mistakenly sent money to the wrong number using the ‘Send Money’ feature in the eSewa app, don’t worry — here’s what you should do:
+&lt;br>1. Contact our Customer Support as soon as possible.
+&lt;br>– You can either create a support ticket from the eSewa app,
+&lt;br>– Or call us at our toll–free numbers:
+&lt;br>1660–01–02121 (NTC users)
+&lt;br>1810–21–02121 (Ncell users) 
+ &lt;br> 2. Provide all the necessary details about the mistaken transaction.
+ &lt;br> 3. Our support team will reach out to the receiver to verify the mistaken transfer. If verified successfully, the amount will be credited back to your eSewa account. 
+"</item>
+        <item>"Tap on the \"Statement\" option to view information for the product for which you've made a payment."</item>
+    </string-array>
+    <string-array name="payment_questions_list">
+        <item>How will I be notified after each transaction?</item>
+        <item>How long does it take to complete a transaction?</item>
+        <item>What shall I do in case I send money to a wrong number?</item>
+        <item>"Where I can view information for product I've made payment?"</item>
+    </string-array>
+    <string-array name="premium_calendar_selectable_nep_years">
+        <item>२०८१</item>
+        <item>२०८२</item>
+        <item>२०८३</item>
+        <item>२०८४</item>
+        <item>२०८५</item>
+        <item>२०८६</item>
+        <item>२०८७</item>
+        <item>२०८८</item>
+        <item>२०८९</item>
+    </string-array>
+    <string-array name="purpose_array">
+        <item>Business</item>
+        <item>Lend/Repay</item>
+        <item>Family Expenses</item>
+        <item>Health</item>
+        <item>Education</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="registration_answers_list">
+        <item>"Established in 2009 AD, eSewa is Nepal’s first and leading online Payment Service Provider (PSP) licensed by Nepal Rastra bank. eSewa has been at the forefront of fostering financial inclusion and creating a digital economy. With eSewa ID you can:
+&lt;br>1. Pay utility bills
+&lt;br>2. Recharge mobile number
+&lt;br>3. Buy domestic and international airlines tickets
+&lt;br>4. Book a hotel
+&lt;br>5. Online shopping and QR payments
+&lt;br>6. Send, transfer money and many more
+"</item>
+        <item>"
+Anyone who meets the following criteria can register/open an eSewa account:
+&lt;br>1. Must be 16 years or older
+&lt;br>2. Must have an active NTC or Ncell SIM card
+&lt;br>3. Nepalese or foreign national
+&lt;br>4. Must have a valid ID:
+&lt;br>
+– Citizenship, Passport, National ID, or Driving License
+&lt;br>For foreign nationals visiting Nepal:
+&lt;br>You’ll need to upload a copy of your Passport and Visa document.
+&lt;br>For Indian nationals residing in Nepal:
+&lt;br>You'll need to upload Embassy letter along with your Aadhaar Card or Voter Card.
+"</item>
+        <item>Yes, you need a mobile number to register with eSewa.</item>
+        <item>Yes, Registration is completely free.</item>
+        <item>Yes. We send you a mobile number verification code during registration to the respective number to authenticate /verify mobile number.</item>
+        <item>"Verification token will be sent to your registered mobile number, please check if your mobile phone is out of service or blocking incoming messages. The wait may take up to 5 minutes.
+&lt;br>&lt;br>Don't guess the code. If this issue still can't be resolved, please contact our customer service team."</item>
+        <item>Mobile Personal Identification number, it works as a password when you perform any transaction using eSewa application. It is a 4-digit, secret code similar to the ATM PIN.</item>
+        <item>Your eSewa ID is your mobile number or email ID.</item>
+        <item>No, you cannot transact immediately after registration. You need to verify your KYC (Know Your Customer) first to start making transactions. Once your KYC is approved, you can enjoy all the features and services of eSewa.</item>
+        <item>Yes, you can make payment with eSewa anytime instantly.</item>
+        <item>"
+You can easily load money into your eSewa account using any of the following methods:
+&lt;br>1. Mobile Banking
+&lt;br>2. Internet Banking
+&lt;br>3. Transfer from another eSewa user
+&lt;br>4. Load via Card
+&lt;br>5. Linked Bank Account"</item>
+        <item>"You don’t need a bank account to use all the features of eSewa, but having one makes things easier!
+You’ll need a bank account to load money into your eSewa wallet. Linking your bank account also allows you to make direct
+payments easily and you can enjoy free withdrawals.
+&lt;br>
+So, while it’s not mandatory, having your bank account and linking with your eSewa ID gives you a smoother experience!"</item>
+        <item>This usually happens when you had already registered with eSewa. If this is the case, you can reset your MPIN (for mobile) or password (for web).</item>
+        <item>"
+Your eSewa account will remain as it is, and you can access it anytime using your previous
+login credentials. However, if your account has been inactive for over 2 years, it may go
+into a dormant state. In that case you can log in, but you won’t be able to perform transactions.
+To reactivate it, you’ll need to submit a live photo of yourself holding your citizenship card.
+&lt;br>
+&lt;br>
+Also, since new features may have been added, we recommend updating your eSewa app to enjoy the latest services."</item>
+        <item>No, you can only use one mobile number per eSewa account. Your registered mobile number is your eSewa ID, and multiple numbers cannot be added to a single account.</item>
+        <item>" eSewa aims to facilitate your payment process and to save time, empowering you to accomplish more in limited time. "&lt;br/> &lt;br/> Other advantages of using eSewa: &lt;br/> Earn Cash back, rewards point and save up to NRS 500-2000 &lt;br/> Monthly payments with 24*7 service availability and support &lt;br/> Largest bank and merchant networks &lt;br/> Safe and Secure &lt;br/> Email/SMS payment confirmations after each transaction &lt;br/>" One Platform to complete utility payment "</item>
+    </string-array>
+    <string-array name="registration_questions_list">
+        <item>What is eSewa?</item>
+        <item>Who can register/open an eSewa ID?</item>
+        <item>Do I need a mobile number to register?</item>
+        <item>Is eSewa registration free?</item>
+        <item>Do you send any mobile number verification code?</item>
+        <item>I did not receive a 6-digit verification code. What shall I do?</item>
+        <item>What does MPIN mean?</item>
+        <item>What will be my eSewa ID?</item>
+        <item>Can I transact immediately after registration?</item>
+        <item>Can I make payment 24/7 with eSewa?</item>
+        <item>How can I load/add money into registered eSewa ID?</item>
+        <item>Why am I notified to add notification ID?</item>
+        <item>"I can't register and shows user 98******** already exist, what shall I do?"</item>
+        <item>If I were inactive in eSewa for a long period, what happens to my eSewa ID?</item>
+        <item>Can I add multiple mobile numbers under the existing eSewa ID?</item>
+        <item>Why should I use eSewa?</item>
+    </string-array>
+    <string-array name="relationship_array">
+        <item>Spouse</item>
+        <item>Mother</item>
+        <item>Father</item>
+        <item>Brother</item>
+        <item>Friend</item>
+        <item>Relatives</item>
+    </string-array>
+    <string-array name="school_fee_payemnt_remarks_array">
+        <item>Tuition Fee</item>
+        <item>Exam Fee</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="security_tips_list_contents">
+        <item>"Do not leave your mobile unattended. Please ensure that your mobile 's locking features have been enabled."</item>
+        <item>Please make sure to download application through our official eSewa website &lt;a href=https://esewa.com.np/mobileapps target=_blank>(esewa.com.np/mobileapps)&lt;/a> or &lt;a href=https://play.google.com/store/apps/details?id=com.f1soft.esewa>Google Play Store&lt;/a>. Keep your eSewa application up to date. Make sure you have the latest version installed. Turn on automatic updates on your mobile device if that option is available.</item>
+        <item>Make payments to verified merchants only.</item>
+        <item>Never share or reveal your login credentials/MPIN.</item>
+        <item>Change your password regularly. Set a strong password that is difficult to guess. Never use the same password twice.</item>
+        <item>Never use the eSewa application on public/free Wi-Fi.</item>
+        <item>Contact us if anything seems suspicious so we can help you protect yourself from fraudulent charges against your account.</item>
+    </string-array>
+    <string-array name="select_payment_type">
+        <item>Internet</item>
+        <item>TV</item>
+        <item>Offer</item>
+    </string-array>
+    <string-array name="select_payment_type_outstanding">
+        <item>Internet</item>
+        <item>TV</item>
+        <item>Offer</item>
+        <item>Outstanding</item>
+    </string-array>
+    <string-array name="shift_st_lawrence_college">
+        <item>Morning</item>
+        <item>Day</item>
+    </string-array>
+    <string-array name="student_type_ica_college">
+        <item>Registered Students</item>
+        <item>Non Registered Students</item>
+    </string-array>
+    <string-array name="student_type_st_xaviers_college">
+        <item>Non-Alumni Students</item>
+        <item>Alumni Students</item>
+    </string-array>
+    <string-array name="subisu_service_type">
+        <item>Internet Service</item>
+        <item>TV Cable Service</item>
+    </string-array>
+    <string-array name="term_lists">
+        <item>2.5</item>
+        <item>3</item>
+        <item>3.5</item>
+        <item>4</item>
+        <item>4.5</item>
+        <item>5</item>
+        <item>5.5</item>
+        <item>6</item>
+    </string-array>
+    <string-array name="texas_international_college_Level">
+        <item>BSc. CSIT 1st Semester</item>
+        <item>BSc. CSIT 2nd Semester</item>
+        <item>BSc. CSIT 3rd Semester</item>
+        <item>BSc. CSIT 4th Semester</item>
+        <item>BSc. CSIT 5th Semester</item>
+        <item>BSc. CSIT 6th Semester</item>
+        <item>BSc. CSIT 7th Semester</item>
+        <item>BSc. CSIT 8th Semester</item>
+    </string-array>
+    <integer-array name="uikit_checkbox3_cycleAll">
+        <item>1</item>
+        <item>1</item>
+        <item>1</item>
+        <item>1</item>
+    </integer-array>
+    <integer-array name="uikit_checkbox3_cycleCheckedIndeterminateOnly">
+        <item>1</item>
+        <item>1</item>
+        <item>0</item>
+        <item>0</item>
+    </integer-array>
+    <integer-array name="uikit_checkbox3_cycleCheckedUncheckedOnly">
+        <item>1</item>
+        <item>0</item>
+        <item>1</item>
+        <item>0</item>
+    </integer-array>
+    <integer-array name="uikit_checkbox3_cycleIndeterminate">
+        <item>1</item>
+        <item>1</item>
+        <item>1</item>
+        <item>0</item>
+    </integer-array>
+    <integer-array name="uikit_checkbox3_cycleUncheckedIndeterminateOnly">
+        <item>0</item>
+        <item>0</item>
+        <item>1</item>
+        <item>1</item>
+    </integer-array>
+    <string-array name="uikit_empty_array">
+        <item></item>
+    </string-array>
+    <integer-array name="uikit_range_slider_initial_value">
+        <item>10</item>
+        <item>80</item>
+    </integer-array>
+    <string-array name="uikit_url_links">
+        <item>links.esewa.com.np</item>
+        <item>rc-links.esewa.com.np</item>
+        <item>qa-links.esewa.com.np</item>
+        <item>uat-links.esewa.com.np</item>
+        <item>dev-links.esewa.com.np</item>
+        <item>d</item>
+    </string-array>
+    <string-array name="url_links">
+        <item>links.esewa.com.np</item>
+        <item>rc-links.esewa.com.np</item>
+        <item>qa-links.esewa.com.np</item>
+        <item>uat-links.esewa.com.np</item>
+        <item>dev-links.esewa.com.np</item>
+        <item>d</item>
+    </string-array>
+    <string-array name="year_spinner_array">
+        <item>2074</item>
+        <item>2075</item>
+    </string-array>
+    <string-array name="year_st_xaviers_college">
+        <item>2017</item>
+        <item>2018</item>
+    </string-array>
+</resources>

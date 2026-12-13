@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolBar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" />
+    <ScrollView android:layout_height="0.0dip" app:layout_constraintBottom_toTopOf="@id/checkboxCard" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolBar" style="@style/Widget.Uikit.ScrollView">
+        <com.google.android.material.card.MaterialCardView android:layout_margin="@dimen/_16sdp" style="@style/Widget.Uikit.CardView.Medium">
+            <WebView android:id="@id/webView" android:scrollbars="none" android:overScrollMode="never" style="@style/match_parent" />
+        </com.google.android.material.card.MaterialCardView>
+    </ScrollView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/checkboxCard" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/Widget.Uikit.CardView.Sharp">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/Widget.Uikit.NoClip">
+            <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/customCheckbox" android:layout_width="0.0dip" android:text="@string/app_saving_title_terms_and_condition" android:layout_marginEnd="@dimen/_16sdp" app:check_required="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/continueButton" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CheckBox" />
+            <com.google.android.material.button.MaterialButton android:id="@id/continueButton" android:text="@string/continue_text" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/wrap_content" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_minor_link_child" app:startDestination="@id/minorLoadingFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="com.f1soft.esewa.refactor.mf.minorapproval.ui.approval.MinMinorLoadingFragment" android:id="@id/minorLoadingFragment">
+        <action android:id="@id/action_minorLoadingFragment_to_minorDeclineFragment" app:destination="@id/minorDeclineFragment" />
+        <action android:id="@id/action_minorLoadingFragment_to_minorApprovalFragment" app:destination="@id/minorApprovalFragment" />
+    </fragment>
+    <fragment android:name="com.f1soft.esewa.refactor.mf.minorapproval.ui.approval.MinMinorDeclineFragment" android:id="@id/minorDeclineFragment">
+        <action android:id="@id/action_minorDeclineFragment_to_minorActionStatusFragment" app:destination="@id/minorActionStatusFragment" />
+    </fragment>
+    <fragment android:name="com.f1soft.esewa.refactor.mf.minorapproval.ui.approval.MinMinorApprovalFragment" android:id="@id/minorApprovalFragment">
+        <action android:id="@id/action_minorApprovalFragment_to_minorConfirmFragment" app:destination="@id/minorConfirmFragment" />
+    </fragment>
+    <fragment android:name="com.f1soft.esewa.refactor.mf.minorapproval.ui.approval.MinMinorConfirmFragment" android:id="@id/minorConfirmFragment">
+        <action android:id="@id/action_minorConfirmFragment_to_minorActionStatusFragment" app:destination="@id/minorActionStatusFragment" />
+    </fragment>
+    <fragment android:name="com.f1soft.esewa.refactor.mf.minorapproval.ui.approval.MinMinorActionStatusFragment" android:id="@id/minorActionStatusFragment" />
+</navigation>

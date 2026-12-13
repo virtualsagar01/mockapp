@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:id="@id/parentGL" android:layout_width="wrap_content" android:layout_marginLeft="@dimen/_3sdp" android:layout_marginTop="@dimen/_5sdp" android:layout_marginRight="@dimen/_3sdp" android:layout_marginBottom="@dimen/_5sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/doctorImage" android:layout_width="@dimen/icon_size_x_large" android:layout_height="@dimen/icon_size_x_large" style="@style/Widget.Uikit.ShapeableImageView" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_9ssp" android:textColor="@color/uikit_ec_color_secondary_text" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/doctorNameTv" android:layout_width="@dimen/_64sdp" android:layout_marginTop="@dimen/_4sdp" android:maxWidth="@dimen/_80sdp" android:maxLines="2" android:minLines="2" style="@style/wrap_content" />
+</LinearLayout>

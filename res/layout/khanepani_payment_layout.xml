@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollViewBodyLayout" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/khanepaniCustomerId" android:maxLength="20" app:cet_floatingLabelText="@string/customer_Id_label_text" app:cet_maxLength="20" style="@style/Widget.Uikit.CustomEditText" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/khanepaniPaymentAmount" app:cet_minimum="20" style="@style/Widget.Uikit.CustomEditText.Amount" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/khanepaniCustomerMobileNo" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+            <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:id="@id/parentLL" style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <com.google.android.material.card.MaterialCardView android:background="@color/uikit_ec_color_card_bg" style="@style/match_parent_wrap_content">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/amountET" style="@style/Widget.Uikit.MaterialEditText.Amount.Decimal" />
+                <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/amountRV" android:clipToPadding="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+                <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/purposeSpinner" app:ms_floatingLabelText="@string/purpose_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+                <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/remarksET" app:mat_floatingLabelText="@string/remarks_label_text" style="@style/Widget.Uikit.MaterialEditText" />
+                <com.google.android.material.button.MaterialButton android:id="@id/promoCodeButton" android:visibility="gone" android:layout_marginTop="@dimen/_10sdp" android:text="@string/have_promo_code_label" style="@style/Widget.Uikit.Buttons.Primary.Outlined.Small" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <include android:id="@id/promoCodeSuccess" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" layout="@layout/custom_view_promo_code_applied" />
+        <include android:id="@id/promoCodeCommission" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layout_default_padding" layout="@layout/custom_view_promo_code_commission" />
+        <include android:id="@id/layoutCommissionCalculationView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layout_default_padding" layout="@layout/layout_commission_view" />
+        <include android:id="@id/formButtons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

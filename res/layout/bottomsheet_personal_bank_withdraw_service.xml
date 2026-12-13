@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/goodNewsTitleTV" android:layout_width="fill_parent" android:text="@string/good_news" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/infoTextTV2" android:layout_margin="@dimen/_5sdp" style="@style/TextAppearance.Uikit.Caption" />
+        <LinearLayout android:id="@id/bankAccountListLayout" android:layout_marginTop="@dimen/_5sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/otherAccountsRV" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+            <LinearLayout android:gravity="center_vertical" android:id="@id/dividerWithOr" android:layout_marginLeft="@dimen/_7sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_7sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.google.android.material.divider.MaterialDivider android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.Divider" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:layout_marginLeft="@dimen/_7sdp" android:layout_marginRight="@dimen/_7sdp" android:text="@string/or_text" style="@style/Widget.Circle_Info_Text" />
+                <com.google.android.material.divider.MaterialDivider android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/Widget.Uikit.Divider" />
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_15ssp" android:textColor="@color/selectable_text_color_green" android:layout_gravity="center_horizontal" android:id="@id/addBankAccountTVDialog" android:layout_marginTop="@dimen/_7sdp" style="@style/wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/noteTextTV1" android:layout_marginLeft="@dimen/_5sdp" android:layout_marginRight="@dimen/_5sdp" android:layout_marginBottom="@dimen/_5sdp" style="@style/TextAppearance.Uikit.Caption" />
+        <include android:id="@id/diaglogBtns" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

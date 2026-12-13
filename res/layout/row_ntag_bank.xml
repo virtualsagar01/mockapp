@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/rowParentLL" android:background="?android:selectableItemBackground" android:padding="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/materialCardView4" android:layout_width="@dimen/_34sdp" android:layout_height="@dimen/_34sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView.Medium.Outlined">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/bankLogo" android:layout_width="fill_parent" android:layout_height="fill_parent" app:srcCompat="@drawable/uikit_ic_placeholder_square" />
+    </com.google.android.material.card.MaterialCardView>
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/bankName" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:maxLines="1" android:layout_marginStart="@dimen/_12sdp" android:layout_marginVertical="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/materialCardView4" app:layout_constraintTop_toTopOf="@id/materialCardView4" style="@style/TextAppearance.Uikit.Headline6" />
+</androidx.constraintlayout.widget.ConstraintLayout>

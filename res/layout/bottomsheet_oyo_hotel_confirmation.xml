@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:id="@id/nsvDialog" style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_15ssp" android:textColor="@color/uikit_ec_color_secondary_text" android:text="@string/payment_confirmation_text" style="@style/match_parent_wrap_content" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:text="@string/booking_details_text" style="@style/Widget.App.TextView.Title" />
+        <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" style="@style/Widget.Uikit.Divider" />
+        <include android:id="@id/roomLayout" layout="@layout/room_info_layout" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:layout_marginTop="@dimen/_16sdp" android:text="@string/contact_person" style="@style/Widget.App.TextView.Title" />
+        <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" style="@style/Widget.Uikit.Divider" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <LinearLayout android:layout_marginTop="@dimen/_4sdp" android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/nameTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_2sdp" app:lv_label="@string/name_text" />
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/phoneTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/_2sdp" app:lv_label="@string/mobile_text" />
+            </LinearLayout>
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/emailTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" app:lv_label="@string/email_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+        <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

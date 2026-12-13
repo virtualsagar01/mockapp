@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium.NoClip">
+        <include android:id="@id/alertCard" android:visibility="gone" layout="@layout/uikit_layout_alert_card_activity" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/recentFundTransferCard" android:visibility="gone" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/Widget.Uikit.CardView.NoPadding">
+            <LinearLayout android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" android:layout_marginVertical="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:text="@string/recent_fund_transfer" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Headline6.SemiBold" />
+                <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/recentFundTransferRv" android:paddingLeft="@dimen/_8sdp" android:paddingRight="@dimen/_8sdp" android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/_8sdp" android:paddingHorizontal="@dimen/_8sdp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <include android:id="@id/tabLayoutInclude" layout="@layout/layout_login_tab" />
+                <View android:id="@id/divider" android:background="@color/uikit_ec_color_body_bg" android:layout_width="fill_parent" android:layout_height="@dimen/_1sdp" android:layout_marginBottom="@dimen/_14sdp" />
+                <LinearLayout android:id="@id/rootViewLayout" android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/emailId" android:visibility="gone" android:nextFocusLeft="@id/esewaId" android:nextFocusUp="@id/esewaId" app:cet_floatingLabelText="@string/esewa_id" app:cet_hint="@string/email_address_text" style="@style/Widget.Uikit.CustomEditText.Email" />
+                    <com.esewa.uikit.textfield.custom.CountryCodeCustomEditText android:id="@id/esewaIdCountryEditText" android:nextFocusLeft="@id/esewaId" android:nextFocusUp="@id/esewaId" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cccet_floatingLabelText="@string/esewa_id" app:cccet_hint="@string/mobile_number_label_text" app:cccet_isRequired="true" app:cccet_maxLength="10" style="@style/Widget.Uikit.CountryCodeCustomEditText.ContactPicker" />
+                    <include android:id="@id/formButtons" layout="@layout/proceed_clear_button_layout" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon" android:layout_width="@dimen/icon_size_small" android:layout_height="@dimen/icon_size_small" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_request" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/secure_your_fund_transfer" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintEnd_toStartOf="@id/iconDot" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toEndOf="@id/icon" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline5" />
+                <View android:id="@id/iconDot" android:background="@drawable/notification_badge_background_green" android:visibility="gone" android:layout_width="@dimen/_8sdp" android:layout_height="@dimen/_8sdp" android:layout_marginStart="@dimen/_2sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toEndOf="@id/title" app:layout_constraintTop_toTopOf="@id/title" />
+                <androidx.constraintlayout.widget.Barrier android:id="@id/barrier2" android:layout_width="wrap_content" android:layout_height="wrap_content" app:barrierDirection="bottom" app:barrierMargin="@dimen/_8sdp" app:constraint_referenced_ids="title" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/greetingTv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/barrier2" style="@style/TextAppearance.Uikit.Headline6" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/body" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/do_you_wish_to_manage_your_fund_transfer" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/greetingTv" style="@style/TextAppearance.Uikit.Body2" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/body2" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/greetingTv" style="@style/TextAppearance.Uikit.Body2" />
+                <androidx.constraintlayout.widget.Barrier android:id="@id/barrier" android:layout_width="wrap_content" android:layout_height="wrap_content" app:barrierDirection="bottom" app:constraint_referenced_ids="body,body2" />
+                <com.google.android.material.button.MaterialButton android:id="@id/stRedirectButton" android:layout_marginTop="@dimen/_8sdp" android:text="@string/secured_transfer_history" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/barrier" style="@style/Widget.Uikit.Buttons.Primary.Contained.Light" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

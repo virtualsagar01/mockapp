@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <LinearLayout android:layout_width="wrap_content" android:layout_alignParentStart="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/transactionSymbolNo" android:text="@string/number_one_label" style="@style/Widget.Circle_Info_Text" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/transactionTV" android:text="@string/transaction_text" style="@style/Widget.App.Text.Black" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_centerHorizontal="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/customerSymbolNo" android:text="@string/number_two_label" style="@style/Widget.Circle_Info_Text.Grey" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/customerTV" android:text="@string/sender_text" style="@style/Widget.App.Text.Grey" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_alignParentEnd="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/receiverSymbolNo" android:text="@string/number_three_label" style="@style/Widget.Circle_Info_Text.Grey" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/receiverTV" android:text="@string/receiver_text" style="@style/Widget.App.Text.Grey" />
+            </LinearLayout>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <LinearLayout android:id="@id/parentLayout" android:layout_marginTop="@dimen/_10sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.google.android.material.card.MaterialCardView android:id="@id/layoutKycInfo" android:visibility="gone" android:layout_marginBottom="@dimen/_10sdp" style="@style/match_parent_wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconIV" android:layout_width="@dimen/_32sdp" android:layout_height="@dimen/_32sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_kyc_info" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4sdp" android:text="@string/information_label" android:layout_marginStart="@dimen/_8sdp" android:layout_marginEnd="@dimen/_4sdp" app:layout_constraintLeft_toRightOf="@id/iconIV" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline5" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/kycInfoTV" android:layout_marginTop="@dimen/_4sdp" android:text="@string/remittance_verify_msg" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iconIV" style="@style/match_parent_wrap_content" />
+                <com.google.android.material.button.MaterialButton android:id="@id/kycUpdateButton" android:layout_marginTop="@dimen/_8sdp" android:text="@string/verify_text" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/kycInfoTV" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Light" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/districtET" app:catv_floatingLabelText="@string/district_label_text" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+                <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/transferAmount" app:mat_floatingLabelText="@string/transfer_amount_label" style="@style/Widget.Uikit.MaterialEditText.Amount" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</LinearLayout>

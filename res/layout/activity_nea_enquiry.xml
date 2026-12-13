@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.material.MaterialAutoCompleteTextView android:id="@id/counterAutoCompleteSpinner" app:mat_floatingLabelText="@string/counter_label_text" style="@style/Widget.Uikit.MaterialAutoCompleteTextView.DownArrow" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/scnoEditText" android:visibility="gone" android:hint="@string/scno_label_text" android:maxLength="50" android:digits="@string/digits_alphanumeric_dot_dash_slash_asterisk" app:mat_floatingLabelText="@string/scno_label_text" style="@style/Widget.Uikit.MaterialEditText" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/customerIdEditText" android:visibility="gone" android:hint="@string/consumer_Id_label_text" android:maxLength="20" android:digits="@string/digits_alphanumeric" android:inputType="number" app:mat_floatingLabelText="@string/consumer_Id_label_text" style="@style/Widget.Uikit.MaterialEditText" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="1:1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0">
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineV1" app:layout_constraintGuide_percent="0.0" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineV2" app:layout_constraintGuide_percent="0.083" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineV3" app:layout_constraintGuide_percent="0.3" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineV4" app:layout_constraintGuide_percent="0.38" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineV5" app:layout_constraintGuide_percent="0.61" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineV6" app:layout_constraintGuide_percent="0.69" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineV7" app:layout_constraintGuide_percent="0.91" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineV8" app:layout_constraintGuide_percent="1.0" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineH1" app:layout_constraintGuide_percent="0.0" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineH2" app:layout_constraintGuide_percent="0.063" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineH3" app:layout_constraintGuide_percent="0.234" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineH4" app:layout_constraintGuide_percent="0.29" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineH5" app:layout_constraintGuide_percent="0.468" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineH6" app:layout_constraintGuide_percent="0.53" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineH7" app:layout_constraintGuide_percent="0.7" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineH8" app:layout_constraintGuide_percent="0.76" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineH9" app:layout_constraintGuide_percent="0.936" style="@style/wrap_content" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineH10" app:layout_constraintGuide_percent="1.0" style="@style/wrap_content" />
+        <FrameLayout android:id="@id/keyBackground1" app:layout_constraintBottom_toBottomOf="@id/guidelineH3" app:layout_constraintEnd_toEndOf="@id/guidelineV3" app:layout_constraintStart_toStartOf="@id/guidelineV2" app:layout_constraintTop_toTopOf="@id/guidelineH2" style="@style/Widget.Uikit.Numpad.Background.Surface">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/key1" android:text="@string/uikit_numpad_number_one_label" style="@style/Widget.Uikit.Numpad.Text.Surface" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/keyBackground2" app:layout_constraintBottom_toBottomOf="@id/guidelineH3" app:layout_constraintEnd_toEndOf="@id/guidelineV5" app:layout_constraintStart_toStartOf="@id/guidelineV4" app:layout_constraintTop_toTopOf="@id/guidelineH2" style="@style/Widget.Uikit.Numpad.Background.Surface">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/key2" android:text="@string/uikit_numpad_number_two_label" style="@style/Widget.Uikit.Numpad.Text.Surface" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/keyBackground3" app:layout_constraintBottom_toBottomOf="@id/guidelineH3" app:layout_constraintEnd_toEndOf="@id/guidelineV7" app:layout_constraintStart_toStartOf="@id/guidelineV6" app:layout_constraintTop_toTopOf="@id/guidelineH2" style="@style/Widget.Uikit.Numpad.Background.Surface">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/key3" android:text="@string/uikit_numpad_number_three_label" style="@style/Widget.Uikit.Numpad.Text.Surface" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/keyBackground4" app:layout_constraintBottom_toBottomOf="@id/guidelineH5" app:layout_constraintEnd_toEndOf="@id/guidelineV3" app:layout_constraintStart_toStartOf="@id/guidelineV2" app:layout_constraintTop_toTopOf="@id/guidelineH4" style="@style/Widget.Uikit.Numpad.Background.Surface">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/key4" android:text="@string/uikit_numpad_number_four_label" style="@style/Widget.Uikit.Numpad.Text.Surface" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/keyBackground5" app:layout_constraintBottom_toBottomOf="@id/guidelineH5" app:layout_constraintEnd_toEndOf="@id/guidelineV5" app:layout_constraintStart_toStartOf="@id/guidelineV4" app:layout_constraintTop_toTopOf="@id/guidelineH4" style="@style/Widget.Uikit.Numpad.Background.Surface">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/key5" android:text="@string/uikit_numpad_number_five_label" style="@style/Widget.Uikit.Numpad.Text.Surface" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/keyBackground6" app:layout_constraintBottom_toBottomOf="@id/guidelineH5" app:layout_constraintEnd_toEndOf="@id/guidelineV7" app:layout_constraintStart_toStartOf="@id/guidelineV6" app:layout_constraintTop_toTopOf="@id/guidelineH4" style="@style/Widget.Uikit.Numpad.Background.Surface">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/key6" android:text="@string/uikit_numpad_number_siz_label" style="@style/Widget.Uikit.Numpad.Text.Surface" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/keyBackground7" app:layout_constraintBottom_toBottomOf="@id/guidelineH7" app:layout_constraintEnd_toEndOf="@id/guidelineV3" app:layout_constraintStart_toStartOf="@id/guidelineV2" app:layout_constraintTop_toTopOf="@id/guidelineH6" style="@style/Widget.Uikit.Numpad.Background.Surface">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/key7" android:text="@string/uikit_numpad_number_seven_label" style="@style/Widget.Uikit.Numpad.Text.Surface" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/keyBackground8" app:layout_constraintBottom_toBottomOf="@id/guidelineH7" app:layout_constraintEnd_toEndOf="@id/guidelineV5" app:layout_constraintStart_toStartOf="@id/guidelineV4" app:layout_constraintTop_toTopOf="@id/guidelineH6" style="@style/Widget.Uikit.Numpad.Background.Surface">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/key8" android:text="@string/uikit_numpad_number_eight_label" style="@style/Widget.Uikit.Numpad.Text.Surface" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/keyBackground9" app:layout_constraintBottom_toBottomOf="@id/guidelineH7" app:layout_constraintEnd_toEndOf="@id/guidelineV7" app:layout_constraintStart_toStartOf="@id/guidelineV6" app:layout_constraintTop_toTopOf="@id/guidelineH6" style="@style/Widget.Uikit.Numpad.Background.Surface">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/key9" android:text="@string/uikit_numpad_number_nine_label" style="@style/Widget.Uikit.Numpad.Text.Surface" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/keyBackgroundDot" app:layout_constraintBottom_toBottomOf="@id/guidelineH9" app:layout_constraintEnd_toEndOf="@id/guidelineV3" app:layout_constraintStart_toStartOf="@id/guidelineV2" app:layout_constraintTop_toTopOf="@id/guidelineH8" style="@style/Widget.Uikit.Numpad.Background.Surface">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/keyDot" android:text="@string/uikit_numpad_dot_label" style="@style/Widget.Uikit.Numpad.Text.Surface" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/keyBackground0" app:layout_constraintBottom_toBottomOf="@id/guidelineH9" app:layout_constraintEnd_toEndOf="@id/guidelineV5" app:layout_constraintStart_toStartOf="@id/guidelineV4" app:layout_constraintTop_toTopOf="@id/guidelineH8" style="@style/Widget.Uikit.Numpad.Background.Surface">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/key0" android:text="@string/uikit_numpad_number_zero_label" style="@style/Widget.Uikit.Numpad.Text.Surface" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/keyBackgroundRemove" android:contentDescription="@string/uikit_numpad_number_content_description_delete" app:layout_constraintBottom_toBottomOf="@id/guidelineH9" app:layout_constraintEnd_toEndOf="@id/guidelineV7" app:layout_constraintStart_toStartOf="@id/guidelineV6" app:layout_constraintTop_toTopOf="@id/guidelineH8" style="@style/Widget.Uikit.Numpad.Background.Surface">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/keyRemove" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_36sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/uikit_28dp_ic_backspace" style="@style/Widget.Uikit.Numpad.Text.Surface" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

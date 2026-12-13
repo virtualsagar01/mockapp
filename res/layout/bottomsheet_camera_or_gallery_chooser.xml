@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingLarge">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_150sdp" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_16sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/ic_upload_placeholder" />
+        <androidx.appcompat.widget.AppCompatTextView android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/upload_your_picture" android:textAlignment="center" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.appcompat.widget.AppCompatTextView android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/please_select_your_option" android:textAlignment="center" style="@style/TextAppearance.Uikit.Headline6" />
+        <com.google.android.material.button.MaterialButton android:id="@id/optionCamera" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_16sdp" android:text="@string/take_a_photo" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+        <com.google.android.material.button.MaterialButton android:id="@id/optionGallery" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_8sdp" android:text="@string/choose_from_gallery" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+        <com.google.android.material.button.MaterialButton android:id="@id/dismissButton" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_16sdp" android:text="@string/cancel_placeholder" style="@style/Widget.Uikit.Buttons.Secondary.Contained" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

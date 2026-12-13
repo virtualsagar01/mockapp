@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.divider.MaterialDivider android:id="@id/divider" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Divider" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/titleTV" android:layout_marginTop="@dimen/_12sdp" android:text="@string/app_saving_title_transaction_frequency" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/divider" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+    <RadioGroup android:id="@id/durationFilter" android:layout_marginTop="@dimen/_12sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/titleTV" style="@style/Widget.Uikit.RadioGroup">
+        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/dailyRB" android:text="@string/app_saving_title_frequency_daily" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_8sdp" style="@style/Widget.Uikit.RadioButton.Button" />
+        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/weeklyRB" android:text="@string/app_saving_title_frequency_weekly" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_8sdp" style="@style/Widget.Uikit.RadioButton.Button" />
+        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/monthlyRB" android:text="@string/app_saving_title_frequency_monthly" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton.Button" />
+    </RadioGroup>
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_info" android:id="@id/infoTV" android:paddingBottom="@dimen/_16sdp" android:layout_marginTop="@dimen/_12sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/durationFilter" style="@style/TextAppearance.Uikit.Caption.Italic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

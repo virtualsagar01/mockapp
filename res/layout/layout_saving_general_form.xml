@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/autoSavingLayout" android:background="@color/uikit_ec_color_card_bg" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <include android:id="@id/autoSavingSwitch" layout="@layout/layout_saving_enable_card" />
+        <include android:id="@id/savingTimeRG" android:visibility="gone" layout="@layout/layout_saving_general_auto_saving_items" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

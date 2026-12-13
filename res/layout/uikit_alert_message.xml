@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/match_parent_wrap_content" xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.card.MaterialCardView android:id="@id/miniAlertMessageCardViewFilled" app:cardBackgroundColor="@color/uikit_ec_color_primary_bg_light" app:cardCornerRadius="@dimen/_8sdp" app:cardElevation="0.0dip" style="@style/Widget.Uikit.CardView.NoPadding">
+        <LinearLayout android:padding="@dimen/_12sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/miniAlertImageView" android:layout_width="@dimen/_20sdp" android:layout_height="@dimen/_20sdp" android:layout_marginEnd="@dimen/_8sdp" app:srcCompat="@drawable/uikit_28dp_multi_ic_tick_filled" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_gravity="center" android:id="@id/issueDescriptionATV" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.SubCaption" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/miniAlertMessageCardViewError" app:cardBackgroundColor="@color/uikit_ec_color_danger_bg_light" app:cardCornerRadius="@dimen/_8sdp" app:cardElevation="0.0dip" style="@style/Widget.Uikit.CardView.NoPadding">
+        <LinearLayout android:padding="@dimen/_12sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:layout_width="@dimen/_20sdp" android:layout_height="@dimen/_20sdp" android:tint="@color/uikit_ec_color_danger" android:layout_marginEnd="@dimen/_8sdp" app:srcCompat="@drawable/uikit_28dp_multi_ic_info_filled" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_danger_text" android:layout_gravity="center" android:id="@id/issueErrorDescriptionATV" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.SubCaption" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

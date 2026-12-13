@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:baselineAligned="false" style="@style/Widget.Uikit.LinearLayout.Horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:padding="@dimen/_16sdp" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_14sdp" android:layout_marginBottom="@dimen/_5sdp" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <View android:id="@id/iconView" android:background="@drawable/uikit_vd_shimmer_oval" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_marginBottom="@dimen/_4sdp" />
+        <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_100sdp" android:layout_height="@dimen/_14sdp" android:layout_marginTop="@dimen/_8sdp" />
+        <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_150sdp" android:layout_height="@dimen/_14sdp" android:layout_marginTop="@dimen/_4sdp" />
+        <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_150sdp" android:layout_height="@dimen/_14sdp" android:layout_marginTop="@dimen/_4sdp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:padding="@dimen/_16sdp" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_14sdp" android:layout_marginBottom="@dimen/_5sdp" android:layout_weight="1.0" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <View android:id="@id/iconView2" android:background="@drawable/uikit_vd_shimmer_oval" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_4sdp" />
+        <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_100sdp" android:layout_height="@dimen/_14sdp" />
+        <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_150sdp" android:layout_height="@dimen/_14sdp" android:layout_marginTop="@dimen/_4sdp" />
+        <View android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_150sdp" android:layout_height="@dimen/_14sdp" android:layout_marginTop="@dimen/_4sdp" />
+    </LinearLayout>
+</LinearLayout>

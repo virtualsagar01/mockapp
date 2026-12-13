@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:background="@drawable/uikit_vd_surface_background_top_large_corner" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/contentLayout" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_4sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="@dimen/_60sdp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/imgInfo" android:background="@drawable/uikit_vd_oval" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:backgroundTint="@color/uikit_ec_color_secondary_bg_light" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_info" />
+            <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/bottomsheetTitle" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:maxLines="1" android:layout_marginHorizontal="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/btnCancel" app:layout_constraintStart_toEndOf="@id/imgInfo" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/btnCancel" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerviewEvents" style="@style/Widget.Uikit.RecyclerView.NoClip" />
+        <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/uikit_margin_medium" android:layout_marginBottom="@dimen/uikit_margin_medium" android:layout_marginVertical="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.Divider" />
+        <LinearLayout android:id="@id/itemDateAndTime" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_12sdp" app:srcCompat="@drawable/uikit_28dp_ic_calendar" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvDateAndTime" style="@style/TextAppearance.Uikit.Body2" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/itemRepeat" android:visibility="gone" android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_12sdp" app:srcCompat="@drawable/uikit_28dp_ic_update" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvRepeat" style="@style/TextAppearance.Uikit.Body2" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/itemNotification" android:visibility="gone" android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_12sdp" app:srcCompat="@drawable/uikit_28dp_ic_notify" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvNotification" style="@style/TextAppearance.Uikit.Body2" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/itemDescription" android:visibility="gone" android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_12sdp" app:srcCompat="@drawable/uikit_28dp_ic_text" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvDescription" style="@style/TextAppearance.Uikit.Body2" />
+        </LinearLayout>
+        <Space android:layout_width="fill_parent" android:layout_height="@dimen/_12sdp" />
+        <include android:id="@id/reminderToggleLayout" android:visibility="gone" layout="@layout/bottomsheet_ce_detail_reminder" />
+        <include android:id="@id/gridActionAndConfirmation" layout="@layout/bottomsheet_ce_detail_action_and_confirmation" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/lottieLoader" android:background="@color/uikit_color_dark_transparent" android:visibility="gone" style="@style/match_parent">
+        <com.airbnb.lottie.LottieAnimationView android:layout_marginTop="@dimen/_120sdp" android:layout_marginBottom="@dimen/_120sdp" android:layout_marginVertical="@dimen/_120sdp" style="@style/Widget.Uikit.Lottie.Loading" />
+    </FrameLayout>
+    <LinearLayout android:id="@id/lottieLoaderInitial" android:background="@color/uikit_ec_color_card_bg" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_4sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="@dimen/_60sdp">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/btnCancelLoading" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.airbnb.lottie.LottieAnimationView android:layout_marginTop="@dimen/_120sdp" android:layout_marginBottom="@dimen/_120sdp" android:layout_marginVertical="@dimen/_120sdp" style="@style/Widget.Uikit.Lottie.Loading" />
+    </LinearLayout>
+</FrameLayout>

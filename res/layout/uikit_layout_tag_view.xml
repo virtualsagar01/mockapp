@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:background="@drawable/uikit_vd_rectangle_shape_medium" android:padding="@dimen/_6sdp" android:backgroundTint="@color/uikit_ec_color_unknown_bg_light" style="@style/wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon" android:visibility="gone" android:layout_width="@dimen/_14sdp" android:layout_height="@dimen/_14sdp" android:layout_marginEnd="@dimen/_2sdp" app:srcCompat="@drawable/uikit_ic_placeholder_square" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_unknown_text" android:id="@id/textView" style="@style/TextAppearance.Uikit.Caption" />
+</LinearLayout>

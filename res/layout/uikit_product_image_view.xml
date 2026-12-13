@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/background_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineVL" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.1" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineVR" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.9" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineHT" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.1" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guidelineHB" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.9" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/product_image_view_icon" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toTopOf="@id/guidelineHB" app:layout_constraintEnd_toStartOf="@id/guidelineVR" app:layout_constraintStart_toStartOf="@id/guidelineVL" app:layout_constraintTop_toBottomOf="@id/guidelineHT" />
+    <View android:id="@id/ripple" android:background="@drawable/uikit_ripple_effect_rectangle" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</merge>

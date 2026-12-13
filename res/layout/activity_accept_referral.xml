@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/ThemeOverlay.Uikit.AppBarLayout" android:id="@id/app_bar_scrolling" android:background="@color/uikit_ec_color_card_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsing_toolbar_layout" android:background="@color/uikit_ec_color_card_bg" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent" app:contentScrim="@color/uikit_ec_color_card_bg" app:layout_scrollFlags="scroll|exitUntilCollapsed" app:titleEnabled="false">
+            <LinearLayout android:layout_marginTop="@dimen/toolbar_height" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <LinearLayout android:id="@id/infoLL" android:visibility="gone" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <LinearLayout android:gravity="center_vertical" android:id="@id/sloganLayout" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:text="@string/pay" android:textAllCaps="true" style="@style/TextAppearance.Uikit.Headline6" />
+                        <View android:background="@drawable/uikit_vd_oval_with_text_dark_tint" android:layout_width="@dimen/_4sdp" android:layout_height="@dimen/_4sdp" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:text="@string/send" android:textAllCaps="true" style="@style/TextAppearance.Uikit.Headline6" />
+                        <View android:background="@drawable/uikit_vd_oval_with_text_dark_tint" android:layout_width="@dimen/_4sdp" android:layout_height="@dimen/_4sdp" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:text="@string/receive" android:textAllCaps="true" style="@style/TextAppearance.Uikit.Headline6" />
+                    </LinearLayout>
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/infoTV" android:layout_marginTop="@dimen/_10sdp" style="@style/match_parent_wrap_content" />
+                    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/eventsRV" android:layout_marginLeft="@dimen/_20sdp" android:layout_marginTop="@dimen/_10sdp" android:layout_marginRight="@dimen/_20sdp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+            <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" app:contentInsetEnd="0.0dip" app:contentInsetStart="0.0dip" app:layout_collapseMode="pin" style="@style/Widget.Uikit.Toolbar.White">
+                <RelativeLayout android:layout_height="fill_parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/logoIV" android:padding="@dimen/_8sdp" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:adjustViewBounds="true" android:layout_above="@id/progressBar" app:srcCompat="@drawable/uikit_brand_logo_ic_full_colored" />
+                    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@id/progressBar" android:visibility="invisible" android:layout_alignParentBottom="true" style="@style/match_parent_wrap_content" />
+                </RelativeLayout>
+            </com.google.android.material.appbar.MaterialToolbar>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.core.widget.NestedScrollView android:padding="0.0dip" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <FrameLayout style="@style/match_parent">
+            <androidx.core.widget.NestedScrollView android:id="@id/layoutRegistration" android:visibility="gone" android:layout_height="fill_parent" style="@style/Widget.Uikit.ScrollView">
+                <LinearLayout android:id="@id/registrationLL" android:padding="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+                    <androidx.appcompat.widget.AppCompatTextView android:paddingLeft="@dimen/_2sdp" android:paddingTop="@dimen/_16sdp" android:paddingRight="@dimen/_2sdp" android:paddingBottom="@dimen/_16sdp" android:text="@string/quick_registration" style="@style/wrap_content" />
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumber" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/fullNameET" style="@style/Widget.Uikit.CustomEditText.FullName" />
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_4sdp" android:text="@string/gender_label_text" android:layout_marginStart="@dimen/_2sdp" style="@style/match_parent_wrap_content" />
+                    <RadioGroup android:layout_marginLeft="@dimen/_2sdp" android:layout_marginTop="@dimen/_2sdp" android:layout_marginRight="@dimen/_2sdp" style="@style/Widget.Uikit.RadioGroup">
+                        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/genderMale" android:layout_width="0.0dip" android:text="@string/male_text" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/genderFemale" android:layout_width="0.0dip" android:text="@string/female_text" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/genderOther" android:layout_width="0.0dip" android:text="@string/other_text" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                    </RadioGroup>
+                    <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_marginTop="@dimen/_24sdp" android:text="@string/proceed_button_text" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+            <androidx.core.widget.NestedScrollView android:id="@id/loadLL" android:visibility="gone" android:layout_height="fill_parent" style="@style/Widget.Uikit.ScrollView">
+                <LinearLayout android:paddingBottom="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:paddingLeft="@dimen/_8sdp" android:paddingTop="@dimen/_16sdp" android:paddingRight="@dimen/_8sdp" android:paddingBottom="@dimen/_16sdp" android:text="@string/choose_below_options_to_load_your_wallet" style="@style/wrap_content" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/contentRV" android:paddingTop="@dimen/_3sdp" android:visibility="gone" android:nestedScrollingEnabled="false" style="@style/match_parent_wrap_content" />
+                    <com.google.android.material.button.MaterialButton android:id="@id/goToHomePageBtn1" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_24sdp" android:layout_marginRight="@dimen/_16sdp" android:text="@string/proceed_button_text" style="@style/match_parent_wrap_content" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+            <LinearLayout android:id="@id/paymentLL" android:paddingTop="@dimen/_16sdp" android:paddingBottom="@dimen/_16sdp" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+                <include android:id="@id/layoutReferralOnboarding" layout="@layout/layout_referral_onboarding" />
+            </LinearLayout>
+            <RelativeLayout android:id="@id/allCompleteLL" android:padding="@dimen/_16sdp" android:visibility="gone" style="@style/match_parent">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/completeIV" android:layout_marginTop="@dimen/_16sdp" app:srcCompat="@drawable/ic_referral_complete" style="@style/match_parent_wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/titleTV" android:layout_marginTop="@dimen/_16sdp" android:text="@string/congratulations" android:layout_below="@id/completeIV" android:layout_centerHorizontal="true" style="@style/TextAppearance.Uikit.Headline4" />
+                <LinearLayout android:gravity="center_horizontal" android:id="@id/bodyLayout" android:paddingTop="@dimen/_8sdp" android:layout_width="wrap_content" android:layout_below="@id/titleTV" android:layout_centerHorizontal="true" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/titleTV" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:text="@string/finally_you_are" android:layout_marginEnd="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Body2" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:textColor="@color/uikit_ec_color_primary" android:text="@string/active_esewa_user" style="@style/TextAppearance.Uikit.Headline6" />
+                </LinearLayout>
+                <com.google.android.material.button.MaterialButton android:id="@id/goToHomePageBtn" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_40sdp" android:layout_marginRight="@dimen/_16sdp" android:text="@string/go_to_homepage" android:layout_below="@id/bodyLayout" style="@style/match_parent_wrap_content" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/unavailableLL" android:padding="@dimen/_16sdp" android:visibility="gone" style="@style/match_parent">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_13ssp" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/errorMessage" android:layout_marginTop="@dimen/_32sdp" android:layout_centerHorizontal="true" style="@style/wrap_content" />
+                <com.google.android.material.button.MaterialButton android:id="@id/retryTV" android:visibility="gone" android:text="@string/go_to_settings_to_enable_internet" android:layout_below="@id/errorMessage" android:layout_centerHorizontal="true" style="@style/Widget.Uikit.Buttons.Primary.Text" />
+                <com.google.android.material.button.MaterialButton android:id="@id/goToHomePageBtn3" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_40sdp" android:layout_marginRight="@dimen/_16sdp" android:text="@string/go_to_homepage" android:layout_below="@id/retryTV" style="@style/match_parent_wrap_content" />
+            </RelativeLayout>
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

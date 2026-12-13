@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/dateTV" android:background="@color/uikit_ec_color_body_bg" android:paddingLeft="@dimen/_10sdp" android:paddingTop="@dimen/_12sdp" android:paddingRight="@dimen/_10sdp" android:paddingBottom="@dimen/_6sdp" style="@style/match_parent_wrap_content" />
+    <FrameLayout android:paddingLeft="@dimen/layout_default_padding" android:paddingRight="@dimen/layout_default_padding" android:focusable="true" android:clickable="true" android:layout_marginBottom="@dimen/_5sdp" style="@style/match_parent_wrap_content">
+        <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+            <RelativeLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.esewa.uikit.image.ProductImageView android:id="@id/productIcon" android:visibility="gone" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" android:layout_marginEnd="@dimen/_8sdp" style="@style/Widget.ProductImageView.RoundedSquare" />
+                <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/receiverNameTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:layout_toStartOf="@id/statusTV" android:layout_toEndOf="@id/productIcon" style="@style/TextAppearance.Uikit.Body" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/esewaIdTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_2sdp" android:maxLines="1" android:layout_below="@id/receiverNameTV" android:layout_toStartOf="@id/statusTV" android:layout_toEndOf="@id/productIcon" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_success_text" android:id="@id/statusTV" android:background="@drawable/uikit_vd_rectangle_shape_small_with_success_bg_light_tint" android:paddingLeft="@dimen/_8sdp" android:paddingTop="@dimen/_2sdp" android:paddingRight="@dimen/_8sdp" android:paddingBottom="@dimen/_2sdp" android:layout_marginTop="@dimen/_4sdp" android:layout_marginStart="@dimen/_4sdp" android:layout_alignParentEnd="true" style="@style/wrap_content" />
+                <LinearLayout android:id="@id/amountLL" android:layout_marginTop="@dimen/_10sdp" android:layout_below="@id/esewaIdTV" android:layout_toEndOf="@id/productIcon" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <LinearLayout android:visibility="visible" android:layout_width="wrap_content" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/p2pTypeLabel" android:text="@string/cash_in_amount" style="@style/TextAppearance.Uikit.Caption" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/amountTV" style="@style/TextAppearance.Uikit.Headline6" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="end" android:visibility="visible" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/chargeLabel" android:text="@string/commission_label" style="@style/TextAppearance.Uikit.Caption" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/serviceChargeTV" style="@style/TextAppearance.Uikit.Headline6" />
+                    </LinearLayout>
+                </LinearLayout>
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/timeTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4sdp" android:layout_below="@id/amountLL" android:layout_marginEnd="@dimen/_2sdp" android:layout_toEndOf="@id/productIcon" style="@style/TextAppearance.Uikit.Caption" />
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </FrameLayout>
+</LinearLayout>

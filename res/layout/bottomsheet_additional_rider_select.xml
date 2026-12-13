@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/header" android:padding="@dimen/_10sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:id="@id/chooseLabel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/other_details" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/closeIv" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/closeIv" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/select_additional_benefits_rider_benefits" style="@style/TextAppearance.Uikit.Body2" />
+    </LinearLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:padding="@dimen/layout_default_padding" android:layout_above="@id/buttons" android:layout_below="@id/header" style="@style/Widget.Uikit.ScrollView">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/listRV" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+    </androidx.core.widget.NestedScrollView>
+    <include android:id="@id/buttons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/proceed_clear_button_layout" />
+</RelativeLayout>

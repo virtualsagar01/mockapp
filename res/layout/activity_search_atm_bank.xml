@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/constraint" android:visibility="visible" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/perferedBankTextView" android:background="@color/uikit_ec_color_card_bg" android:paddingLeft="@dimen/_24sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_24sdp" android:layout_width="fill_parent" android:singleLine="true" android:paddingHorizontal="@dimen/_24sdp" style="@style/TextAppearance.Uikit.Caption" />
+        <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/bankRecylerview" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/Widget.Uikit.RecyclerView" />
+    </LinearLayout>
+    <com.google.android.material.card.MaterialCardView android:id="@id/emptyStateLL" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.MaterialComponents.CardView">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/emptyStateImage" android:layout_width="@dimen/_200sdp" android:layout_height="@dimen/_200sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/no_search_result" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:layout_gravity="center" android:id="@id/emptyStateTitle" android:maxLines="4" style="@style/TextAppearance.Uikit.Label" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:layout_gravity="center" android:id="@id/emptyStateDescription" android:layout_marginTop="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Caption" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

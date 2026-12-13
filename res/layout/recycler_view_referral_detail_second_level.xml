@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <RelativeLayout android:id="@id/referralStatusLL" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/eventIconIV" android:layout_width="@dimen/_35sdp" android:layout_height="@dimen/_35sdp" android:layout_centerVertical="true" />
+            <LinearLayout android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:layout_centerVertical="true" android:layout_toStartOf="@id/referralRL" android:layout_toEndOf="@id/eventIconIV" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/contactNameTV" style="@style/TextAppearance.Uikit.Headline6" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/contacteNumberTV" style="@style/TextAppearance.Uikit.Body" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:id="@id/referralRL" android:layout_width="@dimen/_70sdp" android:layout_height="@dimen/_20sdp" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_color_referral_status_sent" android:id="@id/referStatusTV" style="@style/wrap_content" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:layout_marginStart="@dimen/_52sdp" style="@style/match_parent_wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:layout_marginBottom="@dimen/_8sdp" android:layout_centerVertical="true" android:layout_toStartOf="@id/amountLL" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center_vertical" android:text="@string/task" android:drawablePadding="@dimen/_2sdp" app:drawableStartCompat="@drawable/circle_background_green" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/eventNameTV" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Headline6" />
+                <LinearLayout android:gravity="center_vertical" android:id="@id/expiresOnLL" android:visibility="gone" android:layout_height="wrap_content" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <View android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" style="@style/Widget.Uikit.View.Divider.Solid.Vertical" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/expiresLabel" android:text="@string/expires_on" android:drawablePadding="@dimen/_2sdp" app:drawableStartCompat="@drawable/ic_referral_calendar" app:drawableTint="?colorPrimary" style="@style/TextAppearance.Uikit.Caption" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/expiredDateTV" android:layout_marginStart="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Headline6" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/amountLL" android:paddingLeft="@dimen/_8sdp" android:paddingRight="@dimen/_8sdp" android:paddingBottom="@dimen/_3sdp" android:visibility="gone" android:layout_width="wrap_content" android:baselineAligned="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:id="@id/nprTagTV" android:text="@string/npr_text" android:layout_marginEnd="@dimen/_2sdp" style="@style/TextAppearance.Uikit.Headline6" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:id="@id/amountTV" style="@style/TextAppearance.Uikit.Headline2" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+</LinearLayout>

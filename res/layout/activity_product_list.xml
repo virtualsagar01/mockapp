@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" />
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" android:layout_height="0.0dip" app:layout_constraintBottom_toTopOf="@id/dataCollectCV" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layoutCustomToolbarNew" style="@style/Widget.Uikit.ScrollView">
+        <FrameLayout android:id="@id/parentLL" style="@style/match_parent_wrap_content">
+            <LinearLayout android:layout_gravity="center" android:id="@id/emptyStateLL" android:visibility="gone" style="@style/Widget.Uikit.EmptyState.Container">
+                <androidx.appcompat.widget.AppCompatImageView app:srcCompat="@drawable/uikit_ic_es_empty_box" style="@style/Widget.Uikit.EmptyState.Image" />
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/no_data_message" style="@style/Widget.Uikit.EmptyState.Title" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/contentLayout" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.google.android.material.card.MaterialCardView android:id="@id/searchCard" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+                    <androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_8sdp" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+                        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/searchLayout" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_input_bg_tint" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/_12sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="@id/barrier" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                            <androidx.appcompat.widget.SearchView android:id="@id/cardSearchView" android:layout_width="0.0dip" android:layout_height="@dimen/_48sdp" android:layout_marginEnd="@dimen/_12sdp" app:iconifiedByDefault="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/searchButton" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:queryBackground="@android:color/transparent" app:queryHint="@string/search_anything" app:searchHintIcon="@null" app:searchIcon="@null" />
+                            <androidx.appcompat.widget.AppCompatImageView android:id="@id/searchButton" android:background="?selectableItemBackgroundBorderless" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_12sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_search" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                        <androidx.constraintlayout.widget.Barrier android:id="@id/barrier" android:layout_width="wrap_content" android:layout_height="wrap_content" app:barrierDirection="start" app:constraint_referenced_ids="listViewIcon,gridViewIcon" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/listViewIcon" android:visibility="gone" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:contentDescription="@string/app_content_description_change_view_type" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_list_view" />
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/gridViewIcon" android:visibility="gone" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:contentDescription="@string/app_content_description_change_view_type" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_grid_view" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <include android:id="@id/layout_recent_payments" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" layout="@layout/layout_recent_education_payments" />
+                <com.google.android.material.card.MaterialCardView android:id="@id/innerCard" android:layout_marginTop="@dimen/_12sdp" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+                    <androidx.constraintlayout.widget.ConstraintLayout style="@style/Widget.Uikit.NoClip">
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/headerImage" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/uikit_margin_medium" android:adjustViewBounds="true" app:layout_constraintBottom_toTopOf="@id/header_tv" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_ic_placeholder_landscape" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/header_tv" android:paddingTop="@dimen/_16sdp" android:paddingBottom="@dimen/_8sdp" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:paddingStart="@dimen/_16sdp" android:paddingEnd="0.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/headerImage" style="@style/TextAppearance.Uikit.Headline6.SemiBold" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/searchRV" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/header_tv" style="@style/Widget.Uikit.RecyclerView" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmerLayout" android:visibility="gone" style="@style/Widget.Uikit.Shimmer">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/uikit_vd_shimmer_rectangle_surface_color" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_12sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_12sdp" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_12sdp" style="@style/match_parent_wrap_content">
+                        <View android:background="@drawable/uikit_vd_shimmer_rectangle_large_rounded_corner" android:layout_width="0.0dip" android:layout_height="@dimen/_44sdp" android:layout_marginEnd="@dimen/_12sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/shimmerItem1" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                        <View android:id="@id/shimmerItem1" android:background="@drawable/uikit_vd_shimmer_rectangle_small_rounded_corner" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                    <LinearLayout android:background="@drawable/uikit_vd_shimmer_rectangle_surface_color" android:layout_marginTop="@dimen/_12sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <include layout="@layout/shimmer_row_recycler_view_product_grid_item_column" />
+                        <include layout="@layout/shimmer_row_recycler_view_product_grid_item_column" />
+                        <include layout="@layout/shimmer_row_recycler_view_product_grid_item_column" />
+                        <include layout="@layout/shimmer_row_recycler_view_product_grid_item_column" />
+                        <include layout="@layout/shimmer_row_recycler_view_product_grid_item_column" />
+                        <include layout="@layout/shimmer_row_recycler_view_product_grid_item_column" />
+                        <include layout="@layout/shimmer_row_recycler_view_product_grid_item_column" />
+                        <include layout="@layout/shimmer_row_recycler_view_product_grid_item_column" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.facebook.shimmer.ShimmerFrameLayout>
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+    <FrameLayout android:id="@id/overlayProgressView" android:background="@color/uikit_color_screen" android:focusable="true" android:focusableInTouchMode="true" android:visibility="gone" android:clickable="true" android:layout_width="0.0dip" android:layout_height="0.0dip" android:elevation="@dimen/_20sdp" app:layout_constraintBottom_toTopOf="@id/dataCollectCV" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layoutCustomToolbarNew">
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" style="@style/Widget.Uikit.CircularProgressIndicator" />
+    </FrameLayout>
+    <LinearLayout android:id="@id/dataCollectCV" android:background="@drawable/uikit_vd_surface_background_top_large_corner" android:paddingLeft="@dimen/layout_default_padding" android:paddingTop="@dimen/layout_default_half_padding" android:paddingRight="@dimen/layout_default_padding" android:paddingBottom="@dimen/layout_default_half_padding" android:visibility="gone" android:elevation="@dimen/_8sdp" android:paddingHorizontal="@dimen/layout_default_padding" android:paddingVertical="@dimen/layout_default_half_padding" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/dataCollectTV" android:text="@string/data_collect_schools_msg" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

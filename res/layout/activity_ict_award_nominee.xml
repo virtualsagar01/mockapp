@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:fitsSystemWindows="true" style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/ThemeOverlay.Uikit.AppBarLayout" android:id="@id/app_bar_scrolling" android:background="@color/uikit_ec_color_appbar_bg_tool" android:fitsSystemWindows="true" style="@style/match_parent_wrap_content">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsingToolbar" android:fitsSystemWindows="true" app:contentScrim="@color/uikit_ec_color_appbar_bg_tool" app:expandedTitleTextAppearance="@style/TextAppearance.Uikit.Headline5" app:layout_scrollFlags="scroll|exitUntilCollapsed" app:statusBarScrim="@android:color/transparent" app:titleEnabled="true" style="@style/match_parent">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/coverIV" android:layout_width="fill_parent" android:layout_height="@dimen/_200sdp" android:adjustViewBounds="true" app:layout_collapseMode="parallax" />
+            <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:background="@android:color/transparent" app:layout_collapseMode="pin" app:title="Nominee Information" app:titleTextColor="@color/uikit_ec_color_appbar_bg_bottom" style="@style/Widget.Uikit.Toolbar" />
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout app:behavior_overlapTop="@dimen/_20sdp" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+        <com.google.android.material.card.MaterialCardView android:id="@id/searchCard" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/searchLayout" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_input_bg_tint" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginHorizontal="@dimen/_16sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.SearchView android:id="@id/cardSearchView" android:layout_width="0.0dip" android:layout_height="@dimen/_48sdp" android:layout_marginEnd="@dimen/_12sdp" app:iconifiedByDefault="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/searchButton" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" app:queryBackground="@android:color/transparent" app:queryHint="@string/app_voting_title_search_nominee" app:searchHintIcon="@null" app:searchIcon="@null" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/searchButton" android:background="?selectableItemBackgroundBorderless" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_12sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_search" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <androidx.core.widget.NestedScrollView android:paddingTop="@dimen/layout_default_padding" android:layout_height="fill_parent" style="@style/Widget.Uikit.ScrollView">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <include android:id="@id/timerCardEmbeddedLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginHorizontal="@dimen/_16sdp" layout="@layout/layout_timer_card" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/contestantRV" style="@style/Widget.Uikit.RecyclerView" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

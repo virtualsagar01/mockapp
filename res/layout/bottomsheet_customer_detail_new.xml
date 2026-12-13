@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/kycOfTv" android:layout_width="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/imgBtnClose" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline3" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/imgBtnClose" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_12sdp" android:text="1. Personal Details" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:layout_marginBottom="@dimen/_10sdp" android:text="@string/kyc_subtitle_personal_information" style="@style/TextAppearance.Uikit.Headline6" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/customerName" android:padding="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" app:lv_label="@string/name" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/dob" android:padding="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" app:lv_label="@string/dob_label" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/genderTv" android:padding="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" app:lv_label="@string/gender_label_text" style="@style/match_parent_wrap_content" />
+            <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.Divider" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:layout_marginBottom="@dimen/_10sdp" android:text="Family Information" style="@style/TextAppearance.Uikit.Headline6" />
+        </LinearLayout>
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/fatherOrHusbandNameTv" android:padding="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" app:lv_label="@string/hashmap_key_fathers_or_husbands_name" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/motherNameTv" android:padding="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" app:lv_label="@string/hashmap_key_mothers_name" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/grandFatherOrFatherInLawNameTv" android:padding="@dimen/_4sdp" android:layout_marginBottom="@dimen/_4sdp" app:lv_label="@string/hashmap_key_grandfathers_or_father_in_laws_name" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/maritalStatusTv" android:padding="@dimen/_4sdp" app:lv_label="@string/marital_status" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/spouseNameTv" android:padding="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/spouse_name_label_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+        <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.Divider" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:layout_marginBottom="@dimen/_10sdp" android:text="Other Information" style="@style/TextAppearance.Uikit.Headline6" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/occupationTv" android:padding="@dimen/_4sdp" app:lv_label="@string/occupation_text" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/panNoTv" android:padding="@dimen/_4sdp" app:lv_label="@string/pan_no_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_12sdp" android:text="2. Address Details" style="@style/TextAppearance.Uikit.Headline4" />
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:layout_marginBottom="@dimen/_10sdp" android:text="@string/current_address_text" style="@style/TextAppearance.Uikit.Headline6" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/currentAddressTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:layout_marginBottom="@dimen/_10sdp" android:text="@string/permanent_address_text" style="@style/TextAppearance.Uikit.Headline6" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/permanentAddressTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:layout_marginBottom="@dimen/_10sdp" android:text="Alternate Contact Details" style="@style/TextAppearance.Uikit.Headline6" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:orientation="vertical" android:id="@id/alternateContactTv" android:padding="@dimen/_4sdp" app:lv_label="@string/contact_detail_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_12sdp" android:text="3. Document Details" style="@style/TextAppearance.Uikit.Headline4" />
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <LinearLayout android:id="@id/ppPhotoGroup" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:layout_marginBottom="@dimen/_4sdp" android:text="PP Photo" style="@style/TextAppearance.Uikit.Headline6" />
+                    <RelativeLayout android:background="@color/uikit_ec_color_secondary_bg_light" android:layout_width="fill_parent" android:layout_height="@dimen/_100sdp">
+                        <androidx.appcompat.widget.AppCompatImageView android:id="@id/ppPhotoIv" android:layout_width="200.0dip" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.Divider" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/docPhotosGroup" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:layout_marginTop="@dimen/_12sdp" android:layout_marginBottom="@dimen/_4sdp" android:text="Document Photos" style="@style/TextAppearance.Uikit.Headline6" />
+                    <LinearLayout android:id="@id/frontDocGroup" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/docTypeTv1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_2sdp" style="@style/TextAppearance.Uikit.Body" />
+                        <RelativeLayout android:background="@color/uikit_ec_color_secondary_bg_light" android:layout_width="fill_parent" android:layout_height="@dimen/_100sdp">
+                            <androidx.appcompat.widget.AppCompatImageView android:id="@id/docFrontIv" android:layout_width="200.0dip" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/backDocGroup" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/docTypeTv2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_2sdp" />
+                        <RelativeLayout android:background="@color/uikit_ec_color_secondary_bg_light" android:layout_width="fill_parent" android:layout_height="@dimen/_100sdp">
+                            <androidx.appcompat.widget.AppCompatImageView android:id="@id/docBackIv" android:layout_width="200.0dip" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                </LinearLayout>
+                <com.google.android.material.divider.MaterialDivider android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.Divider" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/detailsRv" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+        <include android:id="@id/dialogBtns" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/titleTV2" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_16sdp" android:text="@string/contact_us_label" android:layout_centerVertical="true" android:layout_marginStart="@dimen/_14sdp" android:layout_toStartOf="@id/iconExpandCollapse" android:layout_alignParentStart="true" android:layout_marginVertical="@dimen/_16sdp" style="@style/TextAppearance.Uikit.Headline5" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconExpandCollapse" android:layout_centerVertical="true" android:contentDescription="@string/app_content_description_dismiss" android:layout_alignParentEnd="true" app:srcCompat="@drawable/uikit_28dp_ic_down_view_more" style="@style/Widget.App.ImageView.Icon" />
+    </RelativeLayout>
+    <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvContactUs" style="@style/Widget.Uikit.RecyclerView" />
+</LinearLayout>

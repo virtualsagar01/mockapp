@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/uikit_vd_rectangle_shape_medium" android:paddingLeft="@dimen/_12sdp" android:paddingTop="@dimen/_8sdp" android:paddingRight="@dimen/_12sdp" android:paddingBottom="@dimen/_8sdp" android:backgroundTint="@color/uikit_ec_color_tooltip_bg" android:paddingHorizontal="@dimen/_12sdp" android:paddingVertical="@dimen/_8sdp" style="@style/wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_tooltip_fg" android:id="@id/label1" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Caption" />
+</FrameLayout>

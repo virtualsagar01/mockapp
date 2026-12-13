@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:layout_above="@id/dialogButtons" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <RelativeLayout android:id="@id/headerView" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_16ssp" android:id="@id/tvTitle" android:text="@string/label_add_property_address" android:layout_centerVertical="true" android:fontFamily="sans-serif-medium" android:layout_toStartOf="@id/closeDialogIv" app:fontFamily="sans-serif-medium" style="@style/match_parent_wrap_content" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/closeDialogIv" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+            </RelativeLayout>
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/provinceSpinner" app:cs_floatingLabelText="@string/province_label" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/districtSpinner" app:cs_floatingLabelText="@string/district_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/municipalitySpinner" app:cs_floatingLabelText="@string/label_municipality" style="@style/Widget.Uikit.CustomSpinner" />
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/toleEt" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_6sdp" app:cet_digits="@string/digits_alphanumeric" app:cet_floatingLabelText="@string/tole_placeholder" app:cet_hint="@string/hint_tole" app:cet_maxLength="50" style="@style/Widget.Uikit.CustomEditText" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/wardNoEt" android:visibility="visible" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:layout_weight="1.0" android:layout_marginStart="@dimen/_6sdp" app:cet_floatingLabelText="@string/ward_number_placeholder" app:cet_hint="@string/ward_number_placeholder" app:cet_maxLength="3" app:cet_minimum="1" style="@style/Widget.Uikit.CustomEditText.Number" />
+            </LinearLayout> - </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include android:id="@id/dialogButtons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_alignParentBottom="true" layout="@layout/proceed_clear_button_layout" />
+</RelativeLayout>

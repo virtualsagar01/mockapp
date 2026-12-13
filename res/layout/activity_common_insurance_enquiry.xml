@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <LinearLayout android:id="@id/switchButtons" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal.NoClip">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:gravity="center" android:id="@id/renewalButton" android:background="@color/uikit_ec_color_card_bg" android:padding="@dimen/_8sdp" android:layout_marginLeft="@dimen/_5sdp" android:layout_marginRight="@dimen/_5sdp" android:text="@string/renewal_payment_label" android:elevation="@dimen/_2sdp" android:layout_marginHorizontal="@dimen/_5sdp" style="@style/wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:gravity="center" android:id="@id/loanButton" android:background="@color/uikit_ec_color_card_bg" android:padding="@dimen/_8sdp" android:layout_marginLeft="@dimen/_5sdp" android:layout_marginRight="@dimen/_5sdp" android:text="@string/loan_payment_label" android:elevation="@dimen/_2sdp" android:layout_marginHorizontal="@dimen/_5sdp" style="@style/wrap_content" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/policyNumberET" android:inputType="text" app:cet_digits="@string/digits_alphanumeric_dot_dash_slash" app:cet_floatingLabelText="@string/policy_number_label_text" app:cet_maxLength="20" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/birthYearET" android:visibility="gone" app:cet_floatingLabelText="@string/birth_year_label" style="@style/Widget.Uikit.CustomEditText.Number" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/lastNameET" android:visibility="gone" style="@style/Widget.Uikit.CustomEditText.LastName" />
+        <LinearLayout android:id="@id/dobLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_8sdp" android:text="@string/dob_label_text_AD" style="@style/TextAppearance.Uikit.Body" />
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/yearDob" android:layout_width="0.0dip" android:layout_weight="1.4" style="@style/Widget.Uikit.CustomEditText.Year" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/monthDob" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_8sdp" style="@style/Widget.Uikit.CustomEditText.Month" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/dayDob" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_8sdp" style="@style/Widget.Uikit.CustomEditText.Day" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

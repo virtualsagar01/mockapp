@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_sos" app:startDestination="@id/lockReasonFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="LockReasonFragment" android:name="com.f1soft.esewa.refactor.mf.sos.ui.SosLockReasonFragment" android:id="@id/lockReasonFragment">
+        <action android:id="@id/action_lockReasonFragment_to_sendSmsMessageFragment" app:destination="@id/sendSmsMessageFragment" />
+    </fragment>
+    <fragment android:label="SendSmsMessageFragment" android:name="com.f1soft.esewa.refactor.mf.sos.ui.SosSendSmsMessageFragment" android:id="@id/sendSmsMessageFragment">
+        <action android:id="@id/action_sendSmsMessageFragment_to_accountLockedInfoFragment" app:destination="@id/accountLockedInfoFragment" />
+    </fragment>
+    <fragment android:label="AccountLockedInfoFragment" android:name="com.f1soft.esewa.refactor.mf.sos.ui.SosAccountLockedInfoFragment" android:id="@id/accountLockedInfoFragment" />
+</navigation>

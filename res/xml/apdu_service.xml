@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<host-apdu-service android:description="@string/fonepay_card_service_name" android:requireDeviceUnlock="false" android:apduServiceBanner="@drawable/fonetag_logo"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <aid-group android:description="@string/fonepay_card_service_name" android:category="payment">
+        <aid-filter android:name="@string/FONEPAY_NFC_KEY" />
+    </aid-group>
+</host-apdu-service>

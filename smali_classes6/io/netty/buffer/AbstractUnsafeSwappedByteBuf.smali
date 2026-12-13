@@ -1,0 +1,746 @@
+.class abstract Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;
+.super Lio/netty/buffer/SwappedByteBuf;
+.source "r8-map-id-af440316e7b988c2b9fd3d29947eb8fa88a0db4c59afb4eb31a48241ee927a4d"
+
+
+# instance fields
+.field private final nativeByteOrder:Z
+
+.field private final wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+
+# direct methods
+.method public constructor <init>(Lio/netty/buffer/AbstractByteBuf;)V
+    .locals 4
+
+    .line 1
+    invoke-direct {p0, p1}, Lio/netty/buffer/SwappedByteBuf;-><init>(Lio/netty/buffer/ByteBuf;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 5
+    .line 6
+    sget-boolean p1, Lio/netty/util/internal/PlatformDependent;->BIG_ENDIAN_NATIVE_ORDER:Z
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Lio/netty/buffer/SwappedByteBuf;->order()Ljava/nio/ByteOrder;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    sget-object v1, Ljava/nio/ByteOrder;->BIG_ENDIAN:Ljava/nio/ByteOrder;
+
+    .line 13
+    .line 14
+    const/4 v2, 0x0
+
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
+    if-ne v0, v1, :cond_0
+
+    .line 17
+    .line 18
+    move v0, v3
+
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_0
+    move v0, v2
+
+    .line 21
+    :goto_0
+    if-ne p1, v0, :cond_1
+
+    .line 22
+    .line 23
+    move v2, v3
+
+    .line 24
+    :cond_1
+    iput-boolean v2, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->nativeByteOrder:Z
+
+    .line 25
+    .line 26
+    return-void
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+.end method
+
+
+# virtual methods
+.method public abstract _getInt(Lio/netty/buffer/AbstractByteBuf;I)I
+.end method
+
+.method public abstract _getLong(Lio/netty/buffer/AbstractByteBuf;I)J
+.end method
+
+.method public abstract _getShort(Lio/netty/buffer/AbstractByteBuf;I)S
+.end method
+
+.method public abstract _setInt(Lio/netty/buffer/AbstractByteBuf;II)V
+.end method
+
+.method public abstract _setShort(Lio/netty/buffer/AbstractByteBuf;IS)V
+.end method
+
+.method public final getInt(I)I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x4
+
+    .line 4
+    invoke-virtual {v0, p1, v1}, Lio/netty/buffer/AbstractByteBuf;->checkIndex(II)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, v0, p1}, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->_getInt(Lio/netty/buffer/AbstractByteBuf;I)I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    iget-boolean p0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->nativeByteOrder:Z
+
+    .line 14
+    .line 15
+    if-eqz p0, :cond_0
+
+    .line 16
+    .line 17
+    return p1
+
+    .line 18
+    :cond_0
+    invoke-static {p1}, Ljava/lang/Integer;->reverseBytes(I)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p0
+
+    .line 22
+    return p0
+    .line 23
+    .line 24
+    .line 25
+.end method
+
+.method public final getLong(I)J
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 2
+    .line 3
+    const/16 v1, 0x8
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, v1}, Lio/netty/buffer/AbstractByteBuf;->checkIndex(II)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 9
+    .line 10
+    invoke-virtual {p0, v0, p1}, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->_getLong(Lio/netty/buffer/AbstractByteBuf;I)J
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-wide v0
+
+    .line 14
+    iget-boolean p0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->nativeByteOrder:Z
+
+    .line 15
+    .line 16
+    if-eqz p0, :cond_0
+
+    .line 17
+    .line 18
+    return-wide v0
+
+    .line 19
+    :cond_0
+    invoke-static {v0, v1}, Ljava/lang/Long;->reverseBytes(J)J
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-wide p0
+
+    .line 23
+    return-wide p0
+    .line 24
+    .line 25
+.end method
+
+.method public final getShort(I)S
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    invoke-virtual {v0, p1, v1}, Lio/netty/buffer/AbstractByteBuf;->checkIndex(II)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, v0, p1}, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->_getShort(Lio/netty/buffer/AbstractByteBuf;I)S
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    iget-boolean p0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->nativeByteOrder:Z
+
+    .line 14
+    .line 15
+    if-eqz p0, :cond_0
+
+    .line 16
+    .line 17
+    return p1
+
+    .line 18
+    :cond_0
+    invoke-static {p1}, Ljava/lang/Short;->reverseBytes(S)S
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p0
+
+    .line 22
+    return p0
+    .line 23
+    .line 24
+    .line 25
+.end method
+
+.method public final getUnsignedInt(I)J
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0, p1}, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->getInt(I)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    int-to-long p0, p0
+
+    .line 6
+    const-wide v0, 0xffffffffL
+
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    and-long/2addr p0, v0
+
+    .line 12
+    return-wide p0
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+.end method
+
+.method public final setInt(II)Lio/netty/buffer/ByteBuf;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x4
+
+    .line 4
+    invoke-virtual {v0, p1, v1}, Lio/netty/buffer/AbstractByteBuf;->checkIndex(II)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 8
+    .line 9
+    iget-boolean v1, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->nativeByteOrder:Z
+
+    .line 10
+    .line 11
+    if-eqz v1, :cond_0
+
+    .line 12
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    invoke-static {p2}, Ljava/lang/Integer;->reverseBytes(I)I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result p2
+
+    .line 18
+    :goto_0
+    invoke-virtual {p0, v0, p1, p2}, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->_setInt(Lio/netty/buffer/AbstractByteBuf;II)V
+
+    .line 19
+    .line 20
+    .line 21
+    return-object p0
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+.end method
+
+.method public final setShort(II)Lio/netty/buffer/ByteBuf;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    invoke-virtual {v0, p1, v1}, Lio/netty/buffer/AbstractByteBuf;->checkIndex(II)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 8
+    .line 9
+    iget-boolean v1, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->nativeByteOrder:Z
+
+    .line 10
+    .line 11
+    int-to-short p2, p2
+
+    .line 12
+    if-eqz v1, :cond_0
+
+    .line 13
+    .line 14
+    goto :goto_0
+
+    .line 15
+    :cond_0
+    invoke-static {p2}, Ljava/lang/Short;->reverseBytes(S)S
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p2
+
+    .line 19
+    :goto_0
+    invoke-virtual {p0, v0, p1, p2}, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->_setShort(Lio/netty/buffer/AbstractByteBuf;IS)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-object p0
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+.end method
+
+.method public final writeInt(I)Lio/netty/buffer/ByteBuf;
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x4
+
+    .line 4
+    invoke-virtual {v0, v1}, Lio/netty/buffer/AbstractByteBuf;->ensureWritable0(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 8
+    .line 9
+    iget v2, v0, Lio/netty/buffer/AbstractByteBuf;->writerIndex:I
+
+    .line 10
+    .line 11
+    iget-boolean v3, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->nativeByteOrder:Z
+
+    .line 12
+    .line 13
+    if-eqz v3, :cond_0
+
+    .line 14
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    invoke-static {p1}, Ljava/lang/Integer;->reverseBytes(I)I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result p1
+
+    .line 20
+    :goto_0
+    invoke-virtual {p0, v0, v2, p1}, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->_setInt(Lio/netty/buffer/AbstractByteBuf;II)V
+
+    .line 21
+    .line 22
+    .line 23
+    iget-object p1, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 24
+    .line 25
+    iget v0, p1, Lio/netty/buffer/AbstractByteBuf;->writerIndex:I
+
+    .line 26
+    .line 27
+    add-int/2addr v0, v1
+
+    .line 28
+    iput v0, p1, Lio/netty/buffer/AbstractByteBuf;->writerIndex:I
+
+    .line 29
+    .line 30
+    return-object p0
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+.end method
+
+.method public final writeShort(I)Lio/netty/buffer/ByteBuf;
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    invoke-virtual {v0, v1}, Lio/netty/buffer/AbstractByteBuf;->ensureWritable0(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object v0, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 8
+    .line 9
+    iget v2, v0, Lio/netty/buffer/AbstractByteBuf;->writerIndex:I
+
+    .line 10
+    .line 11
+    iget-boolean v3, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->nativeByteOrder:Z
+
+    .line 12
+    .line 13
+    int-to-short p1, p1
+
+    .line 14
+    if-eqz v3, :cond_0
+
+    .line 15
+    .line 16
+    goto :goto_0
+
+    .line 17
+    :cond_0
+    invoke-static {p1}, Ljava/lang/Short;->reverseBytes(S)S
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p1
+
+    .line 21
+    :goto_0
+    invoke-virtual {p0, v0, v2, p1}, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->_setShort(Lio/netty/buffer/AbstractByteBuf;IS)V
+
+    .line 22
+    .line 23
+    .line 24
+    iget-object p1, p0, Lio/netty/buffer/AbstractUnsafeSwappedByteBuf;->wrapped:Lio/netty/buffer/AbstractByteBuf;
+
+    .line 25
+    .line 26
+    iget v0, p1, Lio/netty/buffer/AbstractByteBuf;->writerIndex:I
+
+    .line 27
+    .line 28
+    add-int/2addr v0, v1
+
+    .line 29
+    iput v0, p1, Lio/netty/buffer/AbstractByteBuf;->writerIndex:I
+
+    .line 30
+    .line 31
+    return-object p0
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+.end method

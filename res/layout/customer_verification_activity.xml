@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <ScrollView android:id="@id/layout_personal_detail_form_scrollview" android:visibility="visible" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:id="@id/parentLL" android:clipChildren="false" android:clipToPadding="false" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+                <LinearLayout android:id="@id/personalDetailFormLinearlayout" style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:text="@string/personal_detail_text" style="@style/TextAppearance.Uikit.Headline4" />
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/edittextFullName" style="@style/Widget.Uikit.CustomEditText.FullName" />
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_8sdp" android:text="@string/gender_label_text" style="@style/TextAppearance.Uikit.Body" />
+                    <RadioGroup style="@style/Widget.Uikit.RadioGroup">
+                        <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/genderMale" android:layout_width="0.0dip" android:text="@string/male_text" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                        <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/genderFemale" android:layout_width="0.0dip" android:text="@string/female_text" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                        <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/genderOther" android:layout_width="0.0dip" android:text="@string/other_text" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                    </RadioGroup>
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/customFontTextView2" android:layout_marginTop="@dimen/_8sdp" android:text="@string/dob_label_text_ad_bs" style="@style/TextAppearance.Uikit.Body" />
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/adBsFormateSpinner" android:layout_width="0.0dip" android:layout_weight="1.3" android:layout_marginEnd="@dimen/_4sdp" app:cs_floatingLabelText="@string/ad_bs_text" style="@style/Widget.Uikit.CustomSpinner" />
+                        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/spinnerYearDob" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:layout_weight="1.4" style="@style/Widget.Uikit.CustomEditText.Year" />
+                        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/spinnerMonthDob" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:layout_weight="0.8" style="@style/Widget.Uikit.CustomEditText.Month" />
+                        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/spinnerDayDob" android:layout_width="0.0dip" android:layout_weight="0.8" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Day" />
+                    </LinearLayout>
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/edittextFatherName" app:cet_floatingLabelText="@string/father_mother_name_placeholder" style="@style/Widget.Uikit.CustomEditText.FullName" />
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/edittextMotherName" app:cet_floatingLabelText="@string/spouse_name_placeholder" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.FullName" />
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/grandfatherNameET" app:cet_floatingLabelText="@string/grandfather_inlaw_name_placeholder" style="@style/Widget.Uikit.CustomEditText.FullName" />
+                    <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/additionalContactET" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.LandlineNumber" />
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_8sdp" android:text="@string/address_info_label" style="@style/TextAppearance.Uikit.Body" />
+                    <RadioGroup android:id="@id/addressStructureRG" style="@style/Widget.Uikit.RadioGroup">
+                        <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/oldStructure" android:layout_width="0.0dip" android:checked="true" android:text="@string/old_structure_label" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                        <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/newStructure" android:layout_width="0.0dip" android:text="@string/new_structure_label" android:layout_weight="1.0" style="@style/Widget.Uikit.RadioButton" />
+                    </RadioGroup>
+                    <LinearLayout android:id="@id/linearlayoutCustomerPermanentAddress" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:text="@string/permanent_add_text" style="@style/TextAppearance.Uikit.Headline4" />
+                        <LinearLayout android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerCustomerPermanentAddressZone" android:layout_width="0.0dip" android:layout_weight="1.0" app:cs_floatingLabelText="@string/zone_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerCustomerPermanentAddressDistrict" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_7sdp" app:cs_floatingLabelText="@string/district_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                        </LinearLayout>
+                        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerCustomerPermanentAddressMunicipality" app:cs_floatingLabelText="@string/vdc_municipality_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                        <LinearLayout android:id="@id/fragmentPersonalDetailLlToleWardNumberPa" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/editextCustomerPermanentAddressWardNo" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Ward" />
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/editextCustomerPermanentAddressTole" android:layout_width="0.0dip" android:layout_weight="2.0" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Tole" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <com.google.android.material.divider.MaterialDivider android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+                    <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/sameAsPermanentAddCB" android:visibility="gone" android:layout_marginTop="@dimen/_4sdp" android:text="@string/same_as_permanent_add_text" style="@style/Widget.Uikit.CheckBox" />
+                    <LinearLayout android:id="@id/currentAddressLl" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:id="@id/regSimCardCurrentAddress" android:text="@string/current_add_text" style="@style/TextAppearance.Uikit.Headline4" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/linearlayoutCustomerCurrentAddress" android:visibility="visible" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerCustomerCurrentAddressZone" android:layout_width="0.0dip" android:layout_weight="1.0" app:cs_floatingLabelText="@string/zone_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerCustomerCurrentAddressDistrict" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_7sdp" app:cs_floatingLabelText="@string/district_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                        </LinearLayout>
+                        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/spinnerCustomerCurrentAddressMunicipality" app:cs_floatingLabelText="@string/vdc_municipality_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                        <LinearLayout android:id="@id/fragmentPersonalDetailLlToleWardNumberCa" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/editextCustomerCurrentAddressWardNo" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Ward" />
+                            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/editextCustomerCurrentAddressTole" android:layout_width="0.0dip" android:layout_weight="2.0" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Tole" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+                    <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/submitBankDetailsCB" android:visibility="gone" android:layout_marginTop="@dimen/_4sdp" android:text="@string/submit_bank_detail_msg" style="@style/Widget.Uikit.CheckBox" />
+                    <androidx.appcompat.widget.AppCompatTextView android:visibility="gone" android:text="@string/speed_verification_msg" android:layout_marginStart="@dimen/_25sdp" style="@style/wrap_content" />
+                    <LinearLayout android:id="@id/layoutBankDetails" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/bankNameAutocomplete" app:catv_floatingLabelText="@string/bank_name_text" app:catv_isRequired="false" style="@style/Widget.Uikit.CustomAutoCompleteTextView.DownArrow" />
+                        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/accountNoET" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.BankAccountNumber" />
+                    </LinearLayout>
+                    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/actionButtons" android:clipChildren="false" android:clipToPadding="false" android:layout_marginTop="@dimen/layout_default_padding" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <com.google.android.material.button.MaterialButton android:id="@id/negButton" android:visibility="gone" android:layout_width="0.0dip" android:text="@string/clear_button_text" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/posButton" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginEnd="0.0dip" style="@style/Widget.Uikit.Buttons.Secondary.Contained" />
+                        <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/proceed_button_text" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/negButton" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginStart="0.0dip" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <include android:id="@id/verificationDetailForm" layout="@layout/verification_detail_form_new" />
+            <include android:id="@id/dialogButtons" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

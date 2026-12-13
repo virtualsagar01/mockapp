@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/uikit_ec_color_black" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layoutIntro" android:visibility="gone" layout="@layout/layout_face_tracking_intro" />
+    <include android:id="@id/layoutIntroDuplicateId" android:visibility="gone" layout="@layout/layout_face_with_document_tracking_intro" />
+    <include android:id="@id/layoutCameraViewer" android:visibility="gone" layout="@layout/layout_face_tracking_viewfinder" />
+    <include android:id="@id/layoutPhotoViewer" android:visibility="gone" layout="@layout/layout_face_tracking_photo_viewer" />
+    <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/progressBar" android:visibility="gone" style="@style/Widget.Uikit.CircularProgressIndicator.Large" />
+</FrameLayout>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_manage_booking" />
+    <androidx.core.widget.NestedScrollView android:layout_below="@id/layoutCustomToolbarNew" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:background="@color/uikit_ec_color_body_bg" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.google.android.material.card.MaterialCardView android:layout_margin="@dimen/layout_default_padding" style="@style/Widget.Uikit.CardView.NoPadding">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                    <com.esewa.uikit.flightdestination.FlightDestinationView android:id="@id/fromToInputView" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_16sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_16sdp" android:layout_width="0.0dip" android:layout_marginEnd="@dimen/_8sdp" android:paddingHorizontal="@dimen/_16sdp" android:paddingVertical="@dimen/_16sdp" app:cftiv_error_msg="@string/flight_same_segment_search_error_message" app:cftiv_fromLabelText="KTM" app:cftiv_fromValueText="Kathmandu" app:cftiv_is_from_active="true" app:cftiv_show_divider="false" app:layout_constraintEnd_toStartOf="@id/searchButton" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent_wrap_content" />
+                    <com.google.android.material.button.MaterialButton android:id="@id/searchButton" android:paddingTop="@dimen/_8sdp" android:paddingBottom="@dimen/_8sdp" android:paddingStart="@dimen/_8sdp" android:paddingEnd="@dimen/_8sdp" android:layout_marginEnd="@dimen/_16sdp" app:icon="@drawable/uikit_24dp_ic_search" app:iconSize="@dimen/_20sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small.Icon" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/tabCardView" android:visibility="gone" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginBottom="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/Widget.Uikit.CardView.NoPadding">
+                <com.google.android.material.tabs.TabLayout android:id="@id/tabLayout" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Tab.Text.Surface.ShapeMedium.Scrollable.Indicator" />
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:id="@id/emptyPlacheholderCard" android:visibility="visible" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/Widget.Uikit.CardView.Medium">
+                <LinearLayout android:gravity="center_horizontal" android:paddingTop="@dimen/_30sdp" android:paddingBottom="@dimen/_30sdp" android:paddingVertical="@dimen/_30sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/_200sdp" android:layout_height="@dimen/_200sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/ic_es_airlines" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvPlaceholderTitle" android:layout_marginTop="@dimen/layout_default_half_padding" android:text="@string/empty_flight_status_title" style="@style/TextAppearance.Uikit.Headline6" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvPlaceholderBody" android:layout_marginTop="@dimen/layout_default_half_padding" android:layout_marginBottom="@dimen/layout_default_half_padding" android:text="@string/empty_flight_status_body" android:layout_marginVertical="@dimen/layout_default_half_padding" style="@style/TextAppearance.Uikit.Caption" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/shimmer" android:visibility="gone" app:shimmer_base_alpha="1.0" app:shimmer_duration="1000" app:shimmer_highlight_alpha="0.5" style="@style/match_parent_wrap_content">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <LinearLayout android:background="@drawable/uikit_vd_shimmer_rectangle_medium_rounded_corner_surface_color" android:layout_marginLeft="@dimen/layout_default_padding" android:layout_marginRight="@dimen/layout_default_padding" android:backgroundTint="@color/uikit_ec_color_card_bg" android:layout_marginHorizontal="@dimen/layout_default_padding" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <View android:background="@drawable/uikit_vd_shimmer_rectangle_medium_rounded_corner" android:layout_width="@dimen/_50sdp" android:layout_height="@dimen/_16sdp" android:layout_margin="@dimen/_8sdp" />
+                        <View android:background="@drawable/uikit_vd_shimmer_rectangle_medium_rounded_corner" android:layout_width="@dimen/_50sdp" android:layout_height="@dimen/_16sdp" android:layout_margin="@dimen/_8sdp" />
+                        <View android:background="@drawable/uikit_vd_shimmer_rectangle_medium_rounded_corner" android:layout_width="@dimen/_50sdp" android:layout_height="@dimen/_16sdp" android:layout_margin="@dimen/_8sdp" />
+                        <View android:background="@drawable/uikit_vd_shimmer_rectangle_medium_rounded_corner" android:layout_width="@dimen/_50sdp" android:layout_height="@dimen/_16sdp" android:layout_margin="@dimen/_8sdp" />
+                        <View android:background="@drawable/uikit_vd_shimmer_rectangle_medium_rounded_corner" android:layout_width="@dimen/_50sdp" android:layout_height="@dimen/_16sdp" android:layout_margin="@dimen/_8sdp" />
+                    </LinearLayout>
+                    <include layout="@layout/shimmer_row_flight_status" />
+                    <include layout="@layout/shimmer_row_flight_status" />
+                    <include layout="@layout/shimmer_row_flight_status" />
+                </LinearLayout>
+            </com.facebook.shimmer.ShimmerFrameLayout>
+            <LinearLayout android:id="@id/contentBody" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/flightStatusRv" android:paddingLeft="@dimen/layout_default_padding" android:paddingRight="@dimen/layout_default_padding" android:clipChildren="false" android:clipToPadding="false" android:nestedScrollingEnabled="false" android:paddingHorizontal="@dimen/layout_default_padding" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <FrameLayout android:id="@id/overlayProgressView" android:background="@color/uikit_color_screen" android:focusable="true" android:focusableInTouchMode="true" android:visibility="gone" android:clickable="true" android:elevation="@dimen/_20sdp" style="@style/match_parent">
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" style="@style/Widget.Uikit.CircularProgressIndicator.Large" />
+    </FrameLayout>
+</RelativeLayout>

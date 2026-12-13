@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+        <com.google.android.material.tabs.TabLayout android:id="@id/navigationTabBar" android:layout_height="wrap_content" style="@style/Widget.App.Tab.Vertical" />
+        <include android:id="@id/autoWithdrawLayout" android:visibility="gone" layout="@layout/row_add_auto_withdraw_account_layout" />
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/progressBar" android:visibility="gone" android:layout_margin="@dimen/_100sdp" style="@style/wrap_content" />
+        <androidx.viewpager.widget.ViewPager android:id="@id/viewPager" style="@style/Widget.Uikit.ScrollView" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

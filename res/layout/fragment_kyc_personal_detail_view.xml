@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout style="@style/match_parent_wrap_content">
+        <include android:id="@id/layoutKycRejectedMessage" layout="@layout/layout_kyc_rejected_message" />
+        <com.google.android.material.card.MaterialCardView android:clipChildren="false" android:clipToPadding="false" android:layout_margin="@dimen/layout_default_padding" android:layout_below="@id/layoutKycRejectedMessage" style="@style/match_parent_wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/pageLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/personal_details" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/statusBadge" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline4.Medium" />
+                <com.esewa.uikit.kycbadgeview.KycStatusBadgeView android:id="@id/statusBadge" app:ksbv_status="none" app:layout_constraintBottom_toBottomOf="@id/pageLabel" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/pageLabel" style="@style/wrap_content" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/detailsRv" android:layout_marginLeft="@dimen/_minus16sdp" android:layout_marginRight="@dimen/_minus16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/pageLabel" style="@style/match_parent_wrap_content" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </RelativeLayout>
+</androidx.core.widget.NestedScrollView>

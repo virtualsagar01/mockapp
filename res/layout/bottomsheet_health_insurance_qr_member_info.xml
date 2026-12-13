@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/uikit_vd_surface_background_top_large_corner" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/llQr" android:padding="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/app_hi_text_qr_title" android:includeFontPadding="false" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivClose" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:tint="@color/uikit_ec_color_icon_gray" app:srcCompat="@drawable/uikit_28dp_ic_cancel" style="@style/Widget.App.ImageView.Icon.Cancel" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:id="@id/llMemberInfo" android:layout_marginTop="@dimen/_16sdp" android:layout_marginBottom="@dimen/_32sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/mcvQR" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/memberName" style="@style/TextAppearance.Uikit.Headline5.SemiBold" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/memberPhone" android:layout_marginTop="@dimen/_2sdp" style="@style/TextAppearance.Uikit.Caption.Medium" />
+    </LinearLayout>
+    <com.google.android.material.card.MaterialCardView android:id="@id/mcvQR" android:layout_width="@dimen/_186sdp" android:layout_height="@dimen/_188sdp" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/llQr" style="@style/Widget.Uikit.CardView.NoPadding.Outlined">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/myQrCode" android:adjustViewBounds="true" android:contentDescription="@string/qr_default_msg" style="@style/match_parent" />
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

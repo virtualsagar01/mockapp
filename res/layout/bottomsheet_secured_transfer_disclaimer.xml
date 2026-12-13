@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <RelativeLayout android:id="@id/codeLayout" android:layout_marginBottom="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/icon" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/_8sdp" app:srcCompat="@drawable/uikit_28dp_multi_ic_info_fq" />
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/disclaimer" android:layout_centerVertical="true" android:layout_toStartOf="@id/iconCloseDisclaimer" android:layout_toEndOf="@id/icon" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconCloseDisclaimer" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/disclaimerMessage" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/TextAppearance.Uikit.Body2" />
+        <com.google.android.material.button.MaterialButton android:id="@id/termsTv" android:text="@string/terms_and_conditions_text" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+        <com.google.android.material.button.MaterialButton android:id="@id/agreeButton" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/button_i_agree" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

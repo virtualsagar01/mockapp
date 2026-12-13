@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:padding="@dimen/layout_default_padding" android:layout_height="fill_parent" style="@style/Widget.Uikit.NoClip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/notAvailableLL" android:visibility="gone" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/warningTV" style="@style/TextAppearance.Uikit.Body" />
+    </com.google.android.material.card.MaterialCardView>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:layout_height="0.0dip" android:layout_marginTop="@dimen/layout_default_padding" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/notAvailableLL" app:layout_goneMarginTop="0.0dip" style="@style/Widget.Uikit.RecyclerView" />
+    <com.google.android.material.card.MaterialCardView android:id="@id/emptyStateMCV" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" app:cardCornerRadius="@dimen/_10sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" style="@style/match_parent_wrap_content">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/errorMsgImage" app:srcCompat="@drawable/ic_customer_registration_empty" style="@style/Widget.App.EmptyState.Image" />
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/errorText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/subErrorText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Caption" />
+            <com.google.android.material.button.MaterialButton android:id="@id/addCustomerButton" android:layout_width="fill_parent" android:layout_marginTop="@dimen/_8sdp" android:text="@string/add_customer_label" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

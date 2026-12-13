@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/insuredNameTv" app:mat_floatingLabelText="@string/insured_full_name" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/addressEt" style="@style/Widget.Uikit.MaterialEditText.Address" />
+        <LinearLayout android:layout_marginTop="@dimen/_4sdp" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/zoneSpinner" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_4sdp" app:cs_floatingLabelText="@string/zone_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+            <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/districtSpinner" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" app:cs_floatingLabelText="@string/district_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/mobileET" android:hint="@string/mobile_number_hint" app:mat_floatingLabelText="@string/contact_number_label" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/customFontTextView2" android:layout_marginTop="@dimen/_8sdp" android:text="@string/dob_label_text_AD" style="@style/TextAppearance.Uikit.Body" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/dobYear" android:layout_width="0.0dip" android:layout_weight="1.5" android:layout_marginEnd="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Year" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/dobMonth" android:layout_width="0.0dip" android:layout_marginLeft="@dimen/_4sdp" android:layout_marginRight="@dimen/_4sdp" android:layout_weight="1.0" style="@style/Widget.Uikit.CustomEditText.Month" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/dobDay" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_marginStart="@dimen/_4sdp" style="@style/Widget.Uikit.CustomEditText.Day" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/occupationSpinner" app:cs_floatingLabelText="@string/occupation_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/citizenshipNoEt" style="@style/Widget.Uikit.CustomEditText.Citizenship" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/nomineeNameTv" app:mat_floatingLabelText="@string/nominee_full_name" style="@style/Widget.Uikit.MaterialEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/relationshipTv" app:cet_digits="@string/digits_alphabets_whitespace" app:cet_floatingLabelText="@string/nominee_relationship_text" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/coverageAmountSpinner" app:cs_floatingLabelText="@string/coverage_amount" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/noOfFamilySpinner" app:cs_floatingLabelText="@string/no_of_family_member" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/emailET" style="@style/Widget.Uikit.MaterialEditText.Email" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/stampTv" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/label_stamp" style="@style/match_parent_wrap_content" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" app:lv_value="@string/amount_default_text" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

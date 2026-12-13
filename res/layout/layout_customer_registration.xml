@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/tabView" android:clipChildren="false" android:clipToPadding="false" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/bg_toolbar" style="@style/Widget.Uikit.Toolbar.Overhang" />
+    <com.google.android.material.card.MaterialCardView android:layout_marginLeft="@dimen/_10sdp" android:layout_marginTop="@dimen/_2sdp" android:layout_marginRight="@dimen/_10sdp" android:layout_marginBottom="@dimen/_2sdp" app:contentPaddingBottom="18.0dip" app:contentPaddingTop="10.0dip" app:layout_anchor="@id/bg_toolbar" app:layout_anchorGravity="bottom" style="@style/match_parent_wrap_content">
+        <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <com.esewa.uikit.textfield.material.MaterialEditText android:id="@id/esewaIdCustomerRegistration" android:hint="@string/mobile_number_placeholder" style="@style/Widget.Uikit.MaterialEditText.MobileNumber" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/fullNameET" app:cet_floatingLabelText="@string/user_full_name_label" app:cet_hint="@string/name_label" style="@style/Widget.Uikit.CustomEditText.FullName" />
+            <androidx.appcompat.widget.AppCompatTextView android:text="@string/gender_label_text" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+            <HorizontalScrollView android:id="@id/genderScrollView" android:scrollbars="none" style="@style/match_parent_wrap_content">
+                <RadioGroup android:orientation="horizontal" android:id="@id/genderRG" style="@style/match_parent_wrap_content">
+                    <androidx.appcompat.widget.AppCompatRadioButton android:gravity="center" android:id="@id/maleRB" android:checked="true" android:text="@string/male_text" android:layout_marginEnd="@dimen/_8sdp" style="@style/Widget.App.RadioButton.Tab.Male" />
+                    <androidx.appcompat.widget.AppCompatRadioButton android:gravity="center" android:id="@id/femaleRB" android:text="@string/female_text" android:layout_marginEnd="@dimen/_8sdp" style="@style/Widget.App.RadioButton.Tab.Female" />
+                    <androidx.appcompat.widget.AppCompatRadioButton android:gravity="center" android:id="@id/otherRB" android:text="@string/others_text" android:layout_marginEnd="@dimen/_8sdp" style="@style/Widget.App.RadioButton.Tab.Other" />
+                </RadioGroup>
+            </HorizontalScrollView>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

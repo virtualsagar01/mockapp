@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:padding="@dimen/layout_default_padding" style="@style/Widget.Uikit.ScrollView"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout style="@style/match_parent_wrap_content">
+        <LinearLayout android:id="@id/loadMoneyLayout" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingSmall">
+            <LinearLayout android:gravity="center_vertical" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.image.ProductImageView android:id="@id/titleIcon" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" style="@style/Widget.ProductImageView.RoundedSquare" />
+                <androidx.appcompat.widget.AppCompatTextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/selectable_text_color_dark" android:ellipsize="end" android:id="@id/titleText" android:maxLines="2" android:layout_marginStart="@dimen/_4sdp" android:layout_marginEnd="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Headline4" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/parentLL" android:layout_marginTop="@dimen/_12sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEditText" style="@style/Widget.Uikit.CustomEditText.Amount.Decimal.CLear" />
+                <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/amountRV" android:clipToPadding="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" style="@style/match_parent_wrap_content" />
+                <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/purposeSpinner" android:layout_marginTop="@dimen/_16sdp" app:cs_floatingLabelText="@string/purpose_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksET" android:visibility="gone" app:cet_floatingLabelText="@string/purpose_remarks_text" style="@style/Widget.Uikit.CustomEditText" />
+            </LinearLayout>
+            <include android:id="@id/layoutCommissionCalculationView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/layout_default_padding" layout="@layout/layout_commission_view" />
+            <include android:id="@id/submitClearButton" layout="@layout/proceed_clear_button_layout" />
+        </LinearLayout>
+        <com.google.android.material.card.MaterialCardView android:id="@id/progressLayout" android:visibility="gone" style="@style/match_parent_wrap_content">
+            <RelativeLayout style="@style/match_parent_wrap_content">
+                <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@id/progressbar" android:padding="@dimen/_5sdp" android:layout_centerVertical="true" android:layout_alignParentStart="true" style="@style/wrap_content" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:text="@string/please_wait" android:layout_centerVertical="true" android:layout_marginStart="@dimen/_8sdp" android:layout_toEndOf="@id/progressbar" style="@style/TextAppearance.Uikit.Headline4" />
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </FrameLayout>
+</androidx.core.widget.NestedScrollView>

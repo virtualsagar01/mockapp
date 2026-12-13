@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/searchConstraint" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_input_bg_tint" android:paddingLeft="@dimen/_12sdp" android:paddingTop="@dimen/_10sdp" android:paddingRight="@dimen/_12sdp" android:paddingBottom="@dimen/_10sdp" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" android:paddingHorizontal="@dimen/_12sdp" android:paddingVertical="@dimen/_10sdp" style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/searchButton" android:layout_width="@dimen/_28sdp" android:layout_height="@dimen/_28sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_search" />
+                <androidx.appcompat.widget.SearchView android:id="@id/searchViewTopbar" android:layout_width="0.0dip" android:layout_height="@dimen/_28sdp" android:layout_marginStart="@dimen/_10sdp" app:closeIcon="@drawable/uikit_16dp_ic_cancel" app:iconifiedByDefault="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/searchButton" app:layout_constraintTop_toTopOf="parent" app:queryBackground="@android:color/transparent" app:queryHint="@string/cal_search_hint_enter_keyword" app:searchHintIcon="@null" app:searchIcon="@null" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <FrameLayout android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:minHeight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" style="@style/match_parent_wrap_content">
+                <LinearLayout android:id="@id/emptyStateChip" android:visibility="gone" android:layout_height="wrap_content" style="@style/Widget.Uikit.EmptyState.Container" />
+                <com.airbnb.lottie.LottieAnimationView android:id="@id/lottieLoaderChip" android:visibility="gone" style="@style/Widget.Uikit.Lottie.Loading" />
+                <HorizontalScrollView android:id="@id/chipScrollView" android:visibility="gone" style="@style/Widget.Uikit.ScrollView">
+                    <com.google.android.material.chip.ChipGroup android:id="@id/filterChipGroup" style="@style/Widget.Uikit.ChipGroup.SingleOptional" />
+                </HorizontalScrollView>
+            </FrameLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" style="@style/Widget.Uikit.ScrollView">
+        <FrameLayout style="@style/match_parent_wrap_content">
+            <com.google.android.material.card.MaterialCardView android:id="@id/loaderLayout" android:visibility="gone" android:layout_height="fill_parent" android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+                <com.airbnb.lottie.LottieAnimationView android:id="@id/lottieLoader" style="@style/Widget.Uikit.Lottie.Loading" />
+            </com.google.android.material.card.MaterialCardView>
+            <LinearLayout android:id="@id/emptyStateLayout" android:visibility="gone" android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.EmptyState.Container" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerviewEvents" android:visibility="gone" android:nestedScrollingEnabled="false" style="@style/Widget.Uikit.RecyclerView" />
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

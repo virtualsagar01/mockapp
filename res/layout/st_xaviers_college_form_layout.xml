@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/studentTypeSpinner" app:cs_floatingLabelText="@string/student_type_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/studentNameEditText" app:cet_floatingLabelText="@string/student_name_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/rollNumberEditText" android:visibility="gone" app:cet_floatingLabelText="@string/roll_no_placeholder" app:cet_hint="@string/roll_hint_text" app:cet_regex="[a-zA-Z0-9]{3,10}" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/yearSpinner" android:visibility="gone" app:cs_floatingLabelText="@string/year_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/facultySpinner" app:cs_floatingLabelText="@string/faculty_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/courseSpinner" android:visibility="gone" app:cs_floatingLabelText="@string/course_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEditText" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEditText" android:visibility="gone" style="@style/Widget.Uikit.CustomEditText.Amount" />
+        <LinearLayout android:id="@id/layoutPurpose" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:text="@string/purpose_label_text" style="@style/TextAppearance.Uikit.Headline4" />
+            <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/firstInstallmentCb" android:text="@string/first_installment_text" style="@style/Widget.Uikit.CheckBox" />
+            <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/secondInstallmentCb" android:text="@string/second_installment_text" style="@style/Widget.Uikit.CheckBox" />
+            <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/examFeesCb" android:text="@string/exam_fees_text" style="@style/Widget.Uikit.CheckBox" />
+            <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/fineCb" android:text="@string/fine_label" style="@style/Widget.Uikit.CheckBox" />
+            <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/recommendationLetterCb" android:text="@string/recommendation_letter_text" style="@style/Widget.Uikit.CheckBox" />
+            <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/otherCb" android:text="@string/other_text" style="@style/Widget.Uikit.CheckBox" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/otherEditText" android:visibility="gone" app:cet_floatingLabelText="@string/other_text" style="@style/Widget.Uikit.CustomEditText" />
+        </LinearLayout>
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/depositorEditText" app:cet_floatingLabelText="@string/depositor_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEditText" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountTV" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" android:layout_marginTop="@dimen/_15sdp" app:lv_label="@string/total_paying_amount_npr" app:lv_value="@string/five_hundred" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

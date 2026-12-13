@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:id="@id/parentLL" android:background="?colorSurface" android:paddingTop="@dimen/_14sdp" style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/dragIcon" android:padding="@dimen/_4sdp" android:layout_width="@dimen/_16sdp" android:layout_height="@dimen/_16sdp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/ic_drag" app:tint="@color/uikit_ec_color_text_tertiary" />
+        <com.esewa.uikit.image.ProductImageView android:id="@id/bankTransferPim" android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" android:layout_marginTop="@dimen/_5sdp" android:layout_marginEnd="@dimen/_10sdp" app:layout_constraintLeft_toRightOf="@id/dragIcon" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.ProductImageView" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:textAppearance="?android:textAppearanceSmall" android:textSize="@dimen/_10ssp" android:textColor="@color/selectable_text_color_dark" android:ellipsize="end" android:gravity="center" android:id="@id/titleText" android:layout_marginTop="@dimen/_5sdp" android:maxLines="1" style="@style/match_parent_wrap_content" />
+    <View android:id="@id/highlightView" android:background="@color/uikit_ec_color_text_tertiary" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="@dimen/_4sdp" android:layout_marginTop="@dimen/_4sdp" />
+</LinearLayout>

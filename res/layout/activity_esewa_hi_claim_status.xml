@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolBar" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" />
+    <LinearLayout android:id="@id/llPolicyInfo" android:background="@color/uikit_ec_color_surface_bg" android:padding="@dimen/_16sdp" android:layout_width="@dimen/_0sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolBar" style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <include android:id="@id/policyHolderInfo" layout="@layout/layout_esewa_hi_policy_holder_info" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/uikit_vd_rectangle_shape_large_with_secondary_bg_light_tint" android:padding="@dimen/_16sdp" android:layout_marginTop="@dimen/_10sdp" style="@style/match_parent_wrap_content">
+            <LinearLayout android:id="@id/llPolicyNumber" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvMemberCodeLabel" android:text="@string/app_hi_title_member_code" style="@style/TextAppearance.Uikit.SubCaption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/tvMemberCodeValue" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/llExpiryDate" android:layout_width="@dimen/_0sdp" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintEnd_toStartOf="@id/guide1" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/llPolicyNumber" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvLabelExpiryDate" android:text="@string/app_hi_hashmap_expiry_date" style="@style/TextAppearance.Uikit.SubCaption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/tvValueExpiryDate" style="@style/TextAppearance.Uikit.SubCaption.SemiBold" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/llTotalBalance" android:layout_width="@dimen/_0sdp" app:layout_constraintEnd_toEndOf="@id/guide2" app:layout_constraintStart_toEndOf="@id/guide1" app:layout_constraintTop_toTopOf="@id/llExpiryDate" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvLabelTotalBalance" android:text="@string/app_hi_label_text_total_balance" style="@style/TextAppearance.Uikit.SubCaption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary_text" android:id="@id/tvValueTotalBalance" style="@style/TextAppearance.Uikit.SubCaption.SemiBold" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/llRemainingBalance" android:layout_width="@dimen/_0sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/guide2" app:layout_constraintTop_toTopOf="@id/llExpiryDate" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvLabelRemainingBalance" android:text="@string/app_hi_label_text_remaining_balance" style="@style/TextAppearance.Uikit.SubCaption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary_text" android:id="@id/tvValueRemainingBalance" style="@style/TextAppearance.Uikit.SubCaption.SemiBold" />
+            </LinearLayout>
+            <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guide1" app:layout_constraintGuide_percent="0.33" style="@style/wrap_content" />
+            <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guide2" app:layout_constraintGuide_percent="0.66" style="@style/wrap_content" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <com.google.android.material.card.MaterialCardView android:id="@id/mcvEmptyClaimStatus" android:visibility="gone" android:layout_width="@dimen/_0sdp" android:layout_height="@dimen/_0sdp" android:layout_margin="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/llPolicyInfo" style="@style/Widget.Uikit.CardView.Outlined">
+        <LinearLayout android:layout_gravity="center" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/_200sdp" android:layout_height="@dimen/_200sdp" app:srcCompat="@drawable/uikit_ic_es_empty_image_list" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_gravity="center" android:id="@id/noSubscriptionTitle" android:layout_marginTop="@dimen/_8sdp" android:text="No Active Claim" style="@style/TextAppearance.Uikit.Headline4.Medium" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:gravity="center" android:id="@id/noSubscriptionInfo" android:layout_marginTop="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Body2" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/mcvClaimStatus" android:layout_margin="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/llPolicyInfo" style="@style/Widget.Uikit.CardView.Outlined">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/tvClaimStatusTitle" android:layout_width="@dimen/_0sdp" android:text="@string/app_hi_title_track_claim_status" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/clClaimInfo" android:background="@drawable/uikit_vd_rectangle_shape_medium_with_secondary_bg_light_tint" android:padding="@dimen/_12sdp" android:layout_marginTop="@dimen/_12sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvClaimStatusTitle" style="@style/match_parent_wrap_content">
+                <LinearLayout android:id="@id/llClaimantInfo" android:layout_width="@dimen/_0sdp" app:layout_constraintEnd_toStartOf="@id/guideVertical" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvClaimantLabel" android:text="@string/app_hi_label_text_claimant" style="@style/TextAppearance.Uikit.SubCaption" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/tvClaimantValue" style="@style/TextAppearance.Uikit.SubCaption.SemiBold" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/llClaimAmountInfo" android:layout_width="@dimen/_0sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/guideVertical" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvClaimAmountLabel" android:text="@string/app_hi_label_claim_amount" style="@style/TextAppearance.Uikit.SubCaption" />
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tvNprLabel" android:text="@string/npr_text" style="@style/TextAppearance.Uikit.SubCaption" />
+                        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary_text" android:id="@id/tvClaimAmountValue" android:layout_marginStart="@dimen/_4sdp" style="@style/TextAppearance.Uikit.SubCaption.SemiBold" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:id="@id/llClaimNumberInfo" android:layout_width="@dimen/_0sdp" android:layout_marginTop="@dimen/_8sdp" app:layout_constraintEnd_toStartOf="@id/guideVertical" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/llClaimantInfo" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvClaimNumberLabel" android:text="@string/app_hi_label_text_claim_number" style="@style/TextAppearance.Uikit.SubCaption" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/tvClaimNumberValue" style="@style/TextAppearance.Uikit.SubCaption.SemiBold" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/llRegistrationDateInfo" android:layout_width="@dimen/_0sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="@id/guideVertical" app:layout_constraintTop_toTopOf="@id/llClaimNumberInfo" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/tvRegistrationDateLabel" android:text="@string/app_hi_label_text_registration_date" style="@style/TextAppearance.Uikit.SubCaption" />
+                    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/tvRegistrationDateValue" style="@style/TextAppearance.Uikit.SubCaption.SemiBold" />
+                </LinearLayout>
+                <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guideVertical" app:layout_constraintGuide_percent="0.55" style="@style/match_parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rvClaimTrack" android:layout_width="@dimen/_0sdp" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/clClaimInfo" style="@style/Widget.Uikit.RecyclerView" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

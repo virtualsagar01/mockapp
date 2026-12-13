@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.esewa.uikit.swipereveallayout.SwipeRevealLayout android:id="@id/swipeLayout" android:layout_marginTop="@dimen/layout_default_padding" app:srl_dragFromEdge="right" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout style="@style/wrap_content_match_parent">
+        <LinearLayout android:layout_gravity="end|center" android:id="@id/menuItemLayout" android:layout_marginEnd="@dimen/layout_default_padding" style="@style/wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:id="@id/pullButton" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/icon_size_large" android:layout_height="@dimen/icon_size_large" app:srcCompat="@drawable/uikit_28dp_multi_ic_pull_sim" />
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_4sdp" android:text="@string/pull_sim_label" style="@style/TextAppearance.Uikit.Caption" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:paddingLeft="@dimen/layout_default_padding" android:paddingRight="@dimen/layout_default_padding" android:focusable="true" android:clickable="true" style="@style/match_parent_wrap_content">
+        <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:gravity="center" android:id="@id/shortNameTV" android:background="@drawable/background_shadow_round" android:layout_width="@dimen/_35sdp" android:layout_height="@dimen/_35sdp" android:layout_centerVertical="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6" />
+                <LinearLayout android:id="@id/layoutContent" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/shortNameTV" app:layout_constraintRight_toLeftOf="@id/more" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/pointNameTV" style="@style/TextAppearance.Uikit.Headline6" />
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/mobileTV" style="@style/TextAppearance.Uikit.Body" />
+                </LinearLayout>
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/more" android:layout_alignParentEnd="true" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.App.ImageView.MoreMenu" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </FrameLayout>
+</com.esewa.uikit.swipereveallayout.SwipeRevealLayout>

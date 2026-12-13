@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecyclerView" style="@style/match_parent_wrap_content" />
+            <LinearLayout android:id="@id/contentLayout" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/spinnerPackage" app:ms_floatingLabelText="@string/package_gham_power_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/bookingStartDate" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/label_booking_start_date" style="@style/match_parent_wrap_content" />
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/bookingEndDate" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/label_booking_end_date" style="@style/match_parent_wrap_content" />
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/totalPayingAmountLayout" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" app:lv_label="@string/total_paying_amount_npr" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/emptyStateLL" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <LinearLayout android:gravity="start" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/dishhome_package_unavailable_message" style="@style/TextAppearance.Uikit.Body" />
+            <com.google.android.material.button.MaterialButton android:layout_gravity="center" android:id="@id/renewButton" android:layout_marginTop="@dimen/_8sdp" android:text="@string/renew_current_package" style="@style/Widget.Uikit.Buttons.Primary.Contained.Small" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

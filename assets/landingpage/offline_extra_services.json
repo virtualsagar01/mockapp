@@ -1,0 +1,34 @@
+{
+  "display_type": "grid",
+  "span_count": 4,
+  "heading": "My Account",
+  "data": [
+    {
+      "product": {
+        "name": "Balance Enquiry",
+        "code": "CC_balance_enquiry",
+        "redirectExternal": false,
+        "isOfflineMode": true
+      },
+      "authority": 0
+    },
+    {
+      "product": {
+        "name": "Mini Statement",
+        "code": "CC_mini_statement",
+        "redirectExternal": false,
+        "isOfflineMode": true
+      },
+      "authority": 0
+    },
+    {
+      "product": {
+        "name": "Check Reward",
+        "code": "CC_check_reward",
+        "redirectExternal": false,
+        "isOfflineMode": true
+      },
+      "authority": 0
+    }
+  ]
+}

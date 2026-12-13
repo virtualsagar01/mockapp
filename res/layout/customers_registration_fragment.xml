@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layoutCustomToolbarNew" layout="@layout/custom_toolbar_new" />
+    <ScrollView style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <include android:id="@id/layoutCustomerRegistration" layout="@layout/layout_customer_registration" />
+            <LinearLayout android:paddingStart="@dimen/_8sdp" android:paddingEnd="@dimen/_8sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <include android:id="@id/buttons" layout="@layout/proceed_clear_button_layout" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

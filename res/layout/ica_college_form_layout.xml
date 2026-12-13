@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/studentTypeSpinner" app:cs_floatingLabelText="@string/student_type_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/studentNameEditText" app:cet_floatingLabelText="@string/student_name_text" style="@style/Widget.Uikit.CustomEditText.FullName" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/enrollmentNoEditText" android:visibility="gone" app:cet_floatingLabelText="@string/enrollment_no_text" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/programEditText" app:cet_floatingLabelText="@string/program_text" style="@style/Widget.Uikit.CustomEditText" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/emailEditText" app:cet_isRequired="false" style="@style/Widget.Uikit.CustomEditText.Email" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/mobileNumberEditText" style="@style/Widget.Uikit.CustomEditText.MobileNumber" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/feeTypeSpinner" app:cs_floatingLabelText="@string/fee_type_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/amountEditText" style="@style/Widget.Uikit.CustomEditText.Amount" />
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarksEditText" app:cet_floatingLabelText="@string/purpose_remarks_text" style="@style/Widget.Uikit.CustomEditText.Remarks" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

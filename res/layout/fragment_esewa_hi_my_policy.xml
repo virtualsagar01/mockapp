@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/Widget.Uikit.NoClip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolBar" layout="@layout/custom_toolbar_new" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:clipToPadding="false" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent">
+        <com.google.android.material.card.MaterialCardView android:id="@id/cvFilter" app:cardElevation="0.0dip" app:contentPaddingBottom="@dimen/_8sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CardView.Sharp.NoPadding">
+            <LinearLayout android:layout_marginLeft="@dimen/uikit_margin_medium" android:layout_marginRight="@dimen/uikit_margin_medium" android:layout_marginHorizontal="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                    <com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup android:id="@id/rGroupStatusChip" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_8sdp" app:dividerDrawable="@drawable/uikit_vd_divider_blank_space_medium" app:fbrg_checkedButton="@id/rBtnAll" app:flexWrap="wrap" app:layout_constraintEnd_toStartOf="@id/quickTrxnDivider" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:showDivider="middle" style="@style/match_parent_wrap_content">
+                        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/rBtnAll" android:text="@string/all" style="@style/Widget.Uikit.RadioButton.Button" />
+                        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/rBtnActive" android:text="@string/title_active" style="@style/Widget.Uikit.RadioButton.Button" />
+                        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/rBtnExpired" android:text="@string/expired_label" style="@style/Widget.Uikit.RadioButton.Button" />
+                    </com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup>
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivFilter" android:visibility="gone" android:layout_width="@dimen/_24sdp" android:layout_height="@dimen/_24sdp" android:layout_marginEnd="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_slider" />
+                    <com.google.android.material.divider.MaterialDivider android:id="@id/quickTrxnDivider" android:visibility="gone" android:layout_width="@dimen/_1sdp" android:layout_height="@dimen/_16sdp" android:layout_marginEnd="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/ivFilter" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Divider" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <LinearLayout android:id="@id/filterChipView" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                    <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filters_colon_label" android:layout_marginEnd="@dimen/_8sdp" style="@style/TextAppearance.Uikit.SubCaption.Medium" />
+                    <com.google.android.material.chip.Chip android:id="@id/dateFilterChip" android:checked="false" android:checkable="false" android:layout_marginEnd="@dimen/_8sdp" app:chipCornerRadius="@dimen/_4sdp" style="@style/Widget.Uikit.ChipInput" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:id="@id/mCVNoSubscription" android:visibility="gone" android:layout_width="@dimen/_0sdp" android:layout_height="@dimen/_0sdp" android:layout_margin="@dimen/_16sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/cvFilter" style="@style/Widget.Uikit.CardView">
+            <LinearLayout android:layout_gravity="center" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/_200sdp" android:layout_height="@dimen/_200sdp" app:srcCompat="@drawable/uikit_ic_es_no_policy" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:layout_gravity="center" android:id="@id/noSubscriptionTitle" android:layout_marginTop="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Headline4.Medium" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:gravity="center" android:id="@id/noSubscriptionInfo" android:layout_marginTop="@dimen/_4sdp" style="@style/TextAppearance.Uikit.Body2" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvPolicy" android:paddingTop="@dimen/_10sdp" android:paddingBottom="@dimen/_10sdp" android:layout_width="@dimen/_0sdp" android:layout_height="@dimen/_0sdp" android:paddingVertical="@dimen/_10sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/cvFilter" style="@style/Widget.Uikit.RecyclerView" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

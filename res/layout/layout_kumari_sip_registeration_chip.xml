@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/registrationLabel" android:text="@string/app_sip_registration_for_label" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+    <com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup android:id="@id/radioGroup" android:paddingTop="@dimen/_4sdp" android:layout_marginTop="@dimen/_6sdp" app:dividerDrawable="@drawable/uikit_vd_divider_blank_space_medium" app:flexWrap="wrap" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/registrationLabel" app:showDivider="middle" style="@style/Widget.Uikit.RadioGroup">
+        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/individualRB" android:checked="true" android:text="@string/app_sip_individual_label" style="@style/Widget.Uikit.RadioButton.Button" />
+        <com.esewa.uikit.radiobutton.CustomRadioButton android:id="@id/institutionRB" android:text="@string/app_sip_institution_label" style="@style/Widget.Uikit.RadioButton.Button" />
+    </com.esewa.uikit.flexboxradiogroup.FlexBoxRadioGroup>
+</androidx.constraintlayout.widget.ConstraintLayout>

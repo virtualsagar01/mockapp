@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <com.esewa.uikit.alertmessage.AlertMessage android:id="@id/messageAlert" android:visibility="gone" android:layout_marginBottom="@dimen/layout_default_padding" app:closeButton="false" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:setBodyText="lorem ipsum" app:showInfoIcon="false" app:showInfoIconBody="true" app:showNegativeButton_am="false" app:showPositiveButton_am="false" app:state_am="info" style="@style/match_parent_wrap_content" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:text="@string/customer_details_title" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/detailView" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/match_parent_wrap_content" />
+            <com.google.android.material.divider.MaterialDivider android:id="@id/renewWithDueDivider" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/renewWithDueTextView" android:visibility="gone" android:layout_marginTop="@dimen/_16sdp" android:text="@string/due_payment_title_text" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/renewWithDueList" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/match_parent_wrap_content" />
+            <com.google.android.material.divider.MaterialDivider android:id="@id/duePaymentDivider" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/duePaymentBillTextView" android:visibility="gone" android:layout_marginTop="@dimen/_16sdp" android:text="@string/bill_details_title" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+            <com.google.android.material.card.MaterialCardView android:id="@id/duePaymentTableCard" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" android:layout_marginBottom="@dimen/_8sdp" android:layout_marginVertical="@dimen/_8sdp" style="@style/Widget.Uikit.CardView.Medium.NoPadding.Outlined">
+                <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                    <LinearLayout style="@style/Widget.Uikit.Table.Row">
+                        <androidx.appcompat.widget.AppCompatTextView android:text="@string/s_no_label" android:layout_weight="0.6" style="@style/Widget.Uikit.Table.Header.Small" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/customFontTextView8" android:text="@string/particular_label" android:layout_weight="1.4" style="@style/Widget.Uikit.Table.Header.Small" />
+                        <androidx.appcompat.widget.AppCompatTextView android:id="@id/rebateTH" android:text="@string/amount_npr_text" android:layout_weight="1.0" style="@style/Widget.Uikit.Table.Header.Small" />
+                    </LinearLayout>
+                    <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/duePaymentTabularView" style="@style/Widget.Uikit.RecyclerView" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+        <com.google.android.material.divider.MaterialDivider android:id="@id/packageOptionsDivider" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" style="@style/Widget.Uikit.Divider" />
+        <com.esewa.uikit.textfield.custom.CustomSpinner android:id="@id/packageOptionsSpinner" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" app:cs_floatingLabelText="@string/package_gham_power_label_text" style="@style/Widget.Uikit.CustomSpinner" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amountTv" android:paddingTop="@dimen/_4sdp" android:paddingBottom="@dimen/_4sdp" android:visibility="gone" android:layout_marginTop="@dimen/_8sdp" android:paddingVertical="@dimen/_4sdp" app:lv_label="@string/total_amount" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

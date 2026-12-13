@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_12sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.appcompat.widget.AppCompatTextView android:text="@string/expense_trend" style="@style/TextAppearance.Uikit.Headline6.Medium" />
+        <include android:id="@id/dateFilter" layout="@layout/layout_fm_date_filter" />
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="H,311:161" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <include android:id="@id/loadingState" android:visibility="gone" layout="@layout/layout_fm_loading_state" />
+                <include android:id="@id/emptyState" android:visibility="gone" layout="@layout/layout_fm_empty_state" />
+                <com.github.mikephil.charting.charts.LineChart android:id="@id/lineChart" android:visibility="gone" style="@style/match_parent" />
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

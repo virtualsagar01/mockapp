@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_14ssp" android:text="@string/label_nationality_details" style="@style/TextAppearance.Uikit.Headline6" />
+    <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/nationalitySpinner" android:visibility="visible" android:layout_marginTop="@dimen/_16sdp" app:ms_floatingLabelText="@string/nationality_label_text" style="@style/Widget.Uikit.MaterialSpinner" />
+    <com.google.android.material.button.MaterialButton android:id="@id/applyButton" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_2sdp" android:layout_marginTop="@dimen/_8sdp" android:layout_marginRight="@dimen/_2sdp" android:text="@string/apply_label" />
+</LinearLayout>

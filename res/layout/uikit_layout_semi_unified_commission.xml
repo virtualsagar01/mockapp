@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/Widget.Uikit.CardView.NoPadding.Outlined"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineVR1" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.4" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineVR2" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.6" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineVR3" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.15" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guidelineVR4" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.6" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="0.0dip" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" app:layout_constraintEnd_toStartOf="@id/guidelineVR1" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" app:srcCompat="@drawable/uikit_ic_commission_bg_top_left_curve" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="0.0dip" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/guidelineVR2" app:layout_constraintVertical_bias="1.0" app:srcCompat="@drawable/uikit_ic_commission_bg_bottom_right_curve" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="0.0dip" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/guidelineVR4" app:layout_constraintStart_toEndOf="@id/guidelineVR3" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_ic_commission_bg_leaf" />
+        <LinearLayout android:id="@id/content" android:padding="@dimen/uikit_margin_medium" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <LinearLayout android:id="@id/payingAmtView" android:visibility="gone" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/payingAmtTitle" android:text="Paying Amount" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="end" android:id="@id/payingAmtValue" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Body2" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/tdsView" android:visibility="gone" android:layout_marginTop="@dimen/uikit_margin_small" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/tdsTitle" android:text="TDS" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="end" android:id="@id/tdsValue" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Body2" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/serviceChargeView" android:visibility="gone" android:layout_marginTop="@dimen/uikit_margin_small" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/serviceChargeTitle" android:text="@string/uikit_service_charge" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:gravity="end" android:id="@id/serviceChargeValue" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Body2" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/esewaCashbackView" android:visibility="gone" android:layout_marginTop="@dimen/uikit_margin_small" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:id="@id/esewaCashbackTitle" android:text="eSewa Cashback" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:gravity="end" android:id="@id/esewaCashbackValue" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Body2" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/promocodeDiscountView" android:visibility="gone" android:layout_marginTop="@dimen/uikit_margin_small" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:id="@id/promocodeDiscountTitle" android:text="Promocode Discount (EDIS)" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:gravity="end" android:id="@id/promocodeDiscountValue" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Body2" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/promocodeRewardPtsView" android:visibility="gone" android:layout_marginTop="@dimen/uikit_margin_small" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_info_text" android:id="@id/promocodeRewardPtsTitle" android:text="Promocode Reward Pts" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_info_text" android:gravity="end" android:id="@id/promocodeRewardPtsValue" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Body2" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/rewardPointView" android:visibility="gone" android:layout_marginTop="@dimen/uikit_margin_small" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_info_text" android:id="@id/rewardPointTitle" android:text="Reward Point" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Caption" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_info_text" android:gravity="end" android:id="@id/rewardPointValue" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Body2" />
+            </LinearLayout>
+            <View android:layout_marginTop="@dimen/uikit_margin_small" android:layout_marginBottom="@dimen/uikit_margin_small" android:layout_marginVertical="@dimen/uikit_margin_small" style="@style/Widget.Uikit.View.Divider.Dotted.Horizontal" />
+            <LinearLayout android:id="@id/totalAmountView" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/totalAmountTitle" android:text="Total Paying Amount" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Label" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:gravity="end" android:id="@id/totalAmountValue" android:layout_weight="1.0" style="@style/TextAppearance.Uikit.Headline5" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

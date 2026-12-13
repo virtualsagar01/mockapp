@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView style="@style/Widget.Uikit.ScrollView.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/linear_layout_quick_payments" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <com.esewa.uikit.image.ProductImageView android:layout_gravity="center_horizontal" android:id="@id/productLogo" android:layout_width="@dimen/_34sdp" android:layout_height="@dimen/_34sdp" style="@style/Widget.ProductImageView.RoundedSquare" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:layout_gravity="center_horizontal" android:layout_marginTop="@dimen/_5sdp" android:layout_marginBottom="@dimen/_5sdp" android:text="@string/redo_payment_text" style="@style/TextAppearance.Uikit.Headline4" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_primary" android:layout_marginBottom="@dimen/_8sdp" android:text="@string/redo_payment_confirmation_msg" style="@style/TextAppearance.Uikit.Body" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecylerview" style="@style/match_parent_wrap_content" />
+        <include android:id="@id/dialogBtns" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

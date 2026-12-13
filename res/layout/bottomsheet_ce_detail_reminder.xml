@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.divider.MaterialDivider android:layout_marginBottom="@dimen/uikit_margin_medium" style="@style/Widget.Uikit.Divider" />
+    <com.google.android.material.button.MaterialButton android:id="@id/btnReminderToggle" android:layout_width="fill_parent" android:layout_marginBottom="@dimen/_20sdp" app:icon="@drawable/uikit_28dp_ic_notify" app:iconGravity="textStart" style="@style/Widget.Uikit.Buttons.Secondary.Outlined.Small" />
+</LinearLayout>

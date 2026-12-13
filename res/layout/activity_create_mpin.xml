@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView style="@style/Widget.Uikit.ScrollView.Surface.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/parentLL" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingLarge">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/cancelButton" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView2" android:layout_width="@dimen/_130sdp" android:layout_height="wrap_content" android:adjustViewBounds="true" app:srcCompat="@drawable/uikit_brand_logo_ic_full_colored" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/headerTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_30sdp" android:text="@string/create_mpin_text" style="@style/TextAppearance.Uikit.Headline2" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/infoTV" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/setup_account" style="@style/TextAppearance.Uikit.Body2" />
+        <com.google.android.material.card.MaterialCardView android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.CardView.Outlined">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/mpin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_6sdp" android:text="@string/mpin" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/headerTV" style="@style/TextAppearance.Uikit.Label" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/criteria" android:padding="@dimen/_1sdp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_light" android:id="@id/criteria_four" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/mpin_usage_message" style="@style/TextAppearance.Uikit.Caption.Italic" />
+        <LinearLayout android:id="@id/oldMpinLL" android:layout_marginTop="@dimen/_16sdp" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:text="@string/current_pin_text" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/oldFirstET" android:layout_marginStart="0.0dip" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/oldSecondET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/oldThirdET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/oldForthET" android:layout_marginEnd="0.0dip" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/oldPassIV" android:background="?selectableItemBackground" android:padding="@dimen/_8sdp" android:layout_width="0.0dip" android:layout_height="@dimen/_40sdp" android:layout_weight="0.8" android:contentDescription="@string/app_content_description_show_hide_mpin" android:layout_marginStart="@dimen/_8sdp" app:srcCompat="@drawable/uikit_28dp_ic_eye_show" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/errorMsgOldTV" android:layout_marginTop="@dimen/_minus12sdp" android:text="@string/required_label" style="@style/Widget.Uikit.CustomComponent.ErrorMessage" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_16sdp" android:text="@string/create_new_mpin_text" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/createFirstET" android:layout_marginStart="0.0dip" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/createSecondET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/createThirdET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/createForthET" android:layout_marginEnd="0.0dip" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/newPassIV" android:background="?selectableItemBackground" android:padding="@dimen/_8sdp" android:layout_width="0.0dip" android:layout_height="@dimen/_40sdp" android:layout_weight="0.8" android:contentDescription="@string/app_content_description_show_hide_mpin" android:layout_marginStart="@dimen/_8sdp" app:srcCompat="@drawable/uikit_28dp_ic_eye_show" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/errorMsgCreateTV" android:layout_marginTop="@dimen/_minus12sdp" android:text="@string/required_label" style="@style/Widget.Uikit.CustomComponent.ErrorMessage" />
+        <androidx.appcompat.widget.AppCompatTextView android:layout_marginTop="@dimen/_16sdp" android:text="@string/confirm_new_pin_text" style="@style/Widget.Uikit.CustomComponent.FloatingLabel" />
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/confirmFirstET" android:layout_marginStart="0.0dip" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/confirmSecondET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/confirmThirdET" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+            <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/confirmForthET" android:layout_marginEnd="0.0dip" style="@style/Widget.Uikit.CustomEditText.Box.Mpin" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/confirmPassIV" android:background="?selectableItemBackground" android:padding="@dimen/_8sdp" android:layout_width="0.0dip" android:layout_height="@dimen/_40sdp" android:layout_weight="0.8" android:contentDescription="@string/app_content_description_show_hide_mpin" android:layout_marginStart="@dimen/_8sdp" app:srcCompat="@drawable/uikit_28dp_ic_eye_show" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/errorMsgConfirmTV" android:layout_marginTop="@dimen/_minus12sdp" android:text="@string/required_label" style="@style/Widget.Uikit.CustomComponent.ErrorMessage" />
+        <com.google.android.material.button.MaterialButton android:id="@id/doneButton" android:layout_marginTop="@dimen/_16sdp" android:text="@string/confirm_label" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</ScrollView>

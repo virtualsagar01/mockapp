@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/commissionView" android:visibility="gone" style="@style/Widget.Uikit.CardView.NoPadding"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="0.0dip" android:layout_height="0.0dip" android:scaleType="matrix" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_ic_commission_bg" />
+        <LinearLayout android:id="@id/content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:text="@string/promo_code_label" style="@style/TextAppearance.Uikit.Caption.SemiBold" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/promoCodeCashback" android:visibility="gone" android:layout_marginTop="@dimen/uikit_margin_small" app:lv_label="@string/cashback_label" app:lv_label_text_color="@color/uikit_ec_color_success_text" app:lv_value_text_color="@color/uikit_ec_color_success_text" style="@style/match_parent_wrap_content" />
+            <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/promoCodeRewardPoint" android:visibility="gone" android:layout_marginTop="@dimen/uikit_margin_small" app:lv_label="@string/reward_point_label" app:lv_label_text_color="@color/uikit_ec_color_info_text" app:lv_value_text_color="@color/uikit_ec_color_info_text" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

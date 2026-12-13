@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <TextView android:textColor="@color/uikit_ec_color_warning_text" android:id="@id/messageTv" android:background="@drawable/background_button_rounded_corner_warning_border" android:padding="@dimen/_12sdp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/layout_default_padding" android:text="@string/no_pending_due" />
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_4sdp" android:text="@string/client_details" style="@style/TextAppearance.Uikit.Headline6" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/infoRv" style="@style/match_parent_wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+        <com.google.android.material.card.MaterialCardView android:id="@id/billCard" android:layout_marginTop="@dimen/layout_default_padding" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/match_parent_wrap_content">
+            <LinearLayout android:id="@id/billContent" style="@style/Widget.Uikit.LinearLayout.Vertical">
+                <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+                    <androidx.appcompat.widget.AppCompatTextView android:id="@id/billTitle" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/title_bills" app:layout_constraintBaseline_toBaselineOf="@id/selectAllCb" app:layout_constraintEnd_toStartOf="@id/selectAllCb" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6" />
+                    <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/selectAllCb" android:text="@string/select_all" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.CheckBox" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/billRv" android:layout_marginTop="@dimen/_8sdp" android:nestedScrollingEnabled="false" style="@style/match_parent_wrap_content" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/expandIV" android:tag="less" android:layout_width="@dimen/_18sdp" android:layout_height="@dimen/_18sdp" android:elevation="@dimen/_8sdp" app:layout_constraintBottom_toBottomOf="@id/billCard" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/billCard" app:srcCompat="@drawable/ic_circle_arrow_up" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.google.android.material.card.MaterialCardView android:id="@id/remarksLayout" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <com.esewa.uikit.textfield.custom.CustomEditText android:id="@id/remarks" app:cet_isRequired="false" app:cet_maxLength="100" style="@style/Widget.Uikit.CustomEditText.Remarks.Alphanumeric" />
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

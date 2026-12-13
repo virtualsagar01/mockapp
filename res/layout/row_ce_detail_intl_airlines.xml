@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Horizontal">
+        <com.esewa.uikit.tag.TagView android:id="@id/tag" app:tag_text="@string/cal_tag_international_airlines" style="@style/Widget.Uikit.TagView" />
+        <com.esewa.uikit.tag.TagView android:id="@id/tagFlightType" android:visibility="gone" android:layout_marginStart="@dimen/_12sdp" style="@style/Widget.Uikit.TagView.Info" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_10ssp" android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/departureFlightNoTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/_12ssp" android:textStyle="bold" android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/fromToTv" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/segmentsRv" style="@style/Widget.Uikit.RecyclerView" />
+</LinearLayout>

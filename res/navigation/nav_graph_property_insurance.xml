@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/nav_graph_property_insurance" app:startDestination="@id/insuranceDetailsFormFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="InsuranceDetailsFormFragment" android:name="com.f1soft.esewa.refactor.mi.insurance.tayarnepal.insurancedetails.ui.view.InsuranceDetailsFormFragment" android:id="@id/insuranceDetailsFormFragment">
+        <action android:id="@id/action_insuranceDetailsFormFragment_to_propertyDetailsFormFragment" app:destination="@id/propertyDetailsFormFragment" />
+    </fragment>
+    <fragment android:label="PropertyDetailsFormFragment" android:name="com.f1soft.esewa.refactor.mi.insurance.tayarnepal.propertydetails.view.PropertyDetailsFormFragment" android:id="@id/propertyDetailsFormFragment">
+        <action android:id="@id/action_propertyDetailsFormFragment_to_ownerDetailsFormFragment" app:destination="@id/ownerDetailsFormFragment" />
+        <action android:id="@id/action_propertyDetailsFormFragment_to_insuranceDetailsFormFragment" app:destination="@id/insuranceDetailsFormFragment" />
+    </fragment>
+    <fragment android:label="OwnerDetailsFormFragment" android:name="com.f1soft.esewa.refactor.mi.insurance.tayarnepal.ownerdetails.view.OwnerDetailsFormFragment" android:id="@id/ownerDetailsFormFragment">
+        <action android:id="@id/action_ownerDetailsFormFragment_to_propertyDetailsFormFragment" app:destination="@id/propertyDetailsFormFragment" />
+    </fragment>
+</navigation>

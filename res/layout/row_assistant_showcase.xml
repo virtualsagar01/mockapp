@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView app:cardCornerRadius="@dimen/_40sdp" app:contentPadding="@dimen/_8sdp" style="@style/Widget.Uikit.CardView.Outlined"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent">
+        <com.google.android.material.imageview.ShapeableImageView android:id="@id/userIV" android:layout_width="@dimen/_40sdp" android:layout_height="@dimen/_40sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_40dp_ic_user_placeholder" style="@style/Widget.Uikit.ShapeableImageView" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_dark" android:id="@id/liveAgentUserName" android:layout_width="0.0dip" android:layout_marginStart="@dimen/_12sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/disabledIV" app:layout_constraintStart_toEndOf="@id/userIV" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/disabledIV" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/uikit_28dp_ic_block_danger" style="@style/Widget.App.ImageView.MoreMenu" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

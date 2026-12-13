@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:padding="@dimen/layout_default_padding" style="@style/Widget.Uikit.ScrollView.Surface.WrapContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_height="fill_parent" android:layout_above="@id/dialogButtons" style="@style/Widget.Uikit.ScrollView">
+        <LinearLayout android:gravity="center_horizontal" style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/image" android:layout_width="wrap_content" android:layout_height="@dimen/_100sdp" android:adjustViewBounds="true" app:srcCompat="@drawable/img_no_balance" />
+            <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="center_horizontal" android:id="@id/usernameTV" android:layout_marginTop="@dimen/_8sdp" style="@style/TextAppearance.Uikit.Headline4" />
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_secondary_text" android:layout_gravity="center_horizontal" android:padding="@dimen/_4sdp" android:layout_marginLeft="@dimen/_8sdp" android:layout_marginRight="@dimen/_8sdp" android:text="@string/load_money_in_your_esewa_wallet_from" style="@style/TextAppearance.Uikit.Headline6" />
+            <View android:layout_gravity="center_horizontal" android:id="@id/line" android:background="@color/uikit_ec_color_primary" android:layout_width="@dimen/_8sdp" android:layout_height="@dimen/_2sdp" android:layout_margin="@dimen/_4sdp" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/contentRV" android:paddingTop="@dimen/_3sdp" android:visibility="gone" style="@style/match_parent_wrap_content" />
+            <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView android:id="@id/youtube_view" android:layout_margin="@dimen/_8sdp" app:enableAutomaticInitialization="false" style="@style/match_parent_wrap_content" />
+            <LinearLayout android:id="@id/cashpointLoadTitleTv" android:layout_width="wrap_content" style="@style/Widget.Uikit.LinearLayout.Horizontal">
+                <androidx.appcompat.widget.AppCompatTextView android:text="@string/load_your_esewa_wallet_at_our_cash_points_for" android:maxLines="1" android:layout_marginEnd="@dimen/_2sdp" style="@style/TextAppearance.Uikit.Body2" />
+                <androidx.appcompat.widget.AppCompatTextView android:textColor="?colorPrimary" android:text="@string/free" style="@style/TextAppearance.Uikit.Headline6" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include android:id="@id/dialogButtons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/proceed_clear_button_layout" />
+</RelativeLayout>

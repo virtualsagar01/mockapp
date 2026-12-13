@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:id="@id/parentLL" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.PaddingMedium">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/filterTitleTV" android:layout_width="fill_parent" android:text="@string/filter_text" android:layout_centerInParent="true" android:layout_toStartOf="@id/closeFilterIV" style="@style/TextAppearance.Uikit.Headline4" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/closeFilterIV" android:layout_centerInParent="true" android:layout_alignParentEnd="true" style="@style/Widget.App.ImageView.Icon.Cancel" />
+        </RelativeLayout>
+        <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/dateFromTV" app:catv_floatingLabelText="@string/from_label_text" app:catv_hint="@string/select_date" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Calendar" />
+        <com.esewa.uikit.textfield.custom.CustomAutoCompleteTextView android:id="@id/dateToTV" app:catv_floatingLabelText="@string/to_label_text" app:catv_hint="@string/select_date" style="@style/Widget.Uikit.CustomAutoCompleteTextView.Calendar" />
+        <com.esewa.uikit.textfield.material.MaterialSpinner android:id="@id/statusSpinner" android:layout_width="fill_parent" app:ms_floatingLabelText="@string/status_text" style="@style/Widget.Uikit.MaterialSpinner" />
+        <include android:id="@id/dialogBtns" layout="@layout/proceed_clear_button_layout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

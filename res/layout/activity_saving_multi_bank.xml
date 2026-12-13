@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layoutCustomToolbarNew" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/custom_toolbar_new" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/bodyLayout" android:padding="@dimen/_16sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layoutCustomToolbarNew" style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/titleTV" android:text="@string/app_saving_title_pick_bank" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+        <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/subTitleTV" android:layout_marginTop="@dimen/_4sdp" android:text="@string/app_saving_sub_title_pick_bank" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/titleTV" style="@style/TextAppearance.Uikit.Headline6" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/bankRecyclerView" android:layout_marginTop="@dimen/_16sdp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/subTitleTV" style="@style/Widget.Uikit.RecyclerView" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.google.android.material.button.MaterialButton android:enabled="false" android:id="@id/confirmButton" android:layout_width="fill_parent" android:layout_margin="@dimen/_16sdp" android:text="@string/app_saving_btn_text_start_saving" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Contained" />
+</androidx.constraintlayout.widget.ConstraintLayout>

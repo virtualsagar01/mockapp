@@ -1,0 +1,248 @@
+.class public final Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;
+.super Ljava/lang/Object;
+.source "r8-map-id-af440316e7b988c2b9fd3d29947eb8fa88a0db4c59afb4eb31a48241ee927a4d"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Builder"
+.end annotation
+
+
+# instance fields
+.field public bearing:F
+
+.field public tilt:F
+
+.field public zoom:F
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 22
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const-string v0, "StreetViewPanoramaCamera must not be null."
+
+    .line 5
+    .line 6
+    invoke-static {p1, v0}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    iget v0, p1, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera;->zoom:F
+
+    .line 10
+    .line 11
+    iput v0, p0, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;->zoom:F
+
+    .line 12
+    .line 13
+    iget v0, p1, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera;->bearing:F
+
+    .line 14
+    .line 15
+    iput v0, p0, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;->bearing:F
+
+    .line 16
+    .line 17
+    iget p1, p1, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera;->tilt:F
+
+    .line 18
+    .line 19
+    iput p1, p0, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;->tilt:F
+
+    .line 20
+    .line 21
+    return-void
+    .line 22
+    .line 23
+.end method
+
+
+# virtual methods
+.method public bearing(F)Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;->bearing:F
+
+    .line 2
+    .line 3
+    return-object p0
+    .line 4
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+.end method
+
+.method public build()Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera;
+    .locals 3
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera;
+
+    .line 2
+    .line 3
+    iget v1, p0, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;->zoom:F
+
+    .line 4
+    .line 5
+    iget v2, p0, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;->tilt:F
+
+    .line 6
+    .line 7
+    iget p0, p0, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;->bearing:F
+
+    .line 8
+    .line 9
+    invoke-direct {v0, v1, v2, p0}, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera;-><init>(FFF)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-object v0
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+.end method
+
+.method public orientation(Lcom/google/android/gms/maps/model/StreetViewPanoramaOrientation;)Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;
+    .locals 1
+
+    .line 1
+    const-string v0, "orientation must not be null."
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    iget v0, p1, Lcom/google/android/gms/maps/model/StreetViewPanoramaOrientation;->tilt:F
+
+    .line 7
+    .line 8
+    iput v0, p0, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;->tilt:F
+
+    .line 9
+    .line 10
+    iget p1, p1, Lcom/google/android/gms/maps/model/StreetViewPanoramaOrientation;->bearing:F
+
+    .line 11
+    .line 12
+    iput p1, p0, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;->bearing:F
+
+    .line 13
+    .line 14
+    return-object p0
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+.end method
+
+.method public tilt(F)Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;->tilt:F
+
+    .line 2
+    .line 3
+    return-object p0
+    .line 4
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+.end method
+
+.method public zoom(F)Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lcom/google/android/gms/maps/model/StreetViewPanoramaCamera$Builder;->zoom:F
+
+    .line 2
+    .line 3
+    return-object p0
+    .line 4
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+.end method

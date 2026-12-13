@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.NoClip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content">
+        <androidx.appcompat.widget.LinearLayoutCompat style="@style/Widget.Uikit.LinearLayout.Vertical">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/vehicle_registration_details" style="@style/TextAppearance.Uikit.Headline5" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/confirmationRecyclerView" style="@style/match_parent_wrap_content" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/vehicleTaxCard" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/vehicleTaxLabel" android:layout_width="0.0dip" android:maxLines="1" app:layout_constraintBottom_toBottomOf="@id/vehicleMoreButton" app:layout_constraintEnd_toStartOf="@id/vehicleMoreButton" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/vehicleMoreButton" style="@style/TextAppearance.Uikit.Headline5" />
+            <com.google.android.material.button.MaterialButton android:id="@id/vehicleMoreButton" android:text="@string/more" app:icon="@drawable/uikit_16dp_ic_right_grey" app:iconGravity="end" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+            <FrameLayout android:background="@drawable/background_with_border" android:layout_marginTop="@dimen/_4sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/vehicleMoreButton" style="@style/match_parent_wrap_content">
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/vehicleTaxTotal" android:layout_margin="@dimen/_8sdp" app:lv_label="@string/total_npr" app:lv_label_text_color="@color/uikit_ec_color_text_dark" app:lv_label_text_size="@dimen/_11ssp" app:lv_value_text_size="@dimen/_11ssp" style="@style/match_parent_wrap_content" />
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/incomeTaxCard" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/incomeTaxLabel" android:layout_width="0.0dip" android:maxLines="1" app:layout_constraintBottom_toBottomOf="@id/incomeTaxMoreButton" app:layout_constraintEnd_toStartOf="@id/incomeTaxMoreButton" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/incomeTaxMoreButton" style="@style/TextAppearance.Uikit.Headline5" />
+            <com.google.android.material.button.MaterialButton android:id="@id/incomeTaxMoreButton" android:text="@string/more" app:icon="@drawable/uikit_16dp_ic_right_grey" app:iconGravity="end" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+            <FrameLayout android:background="@drawable/background_with_border" android:layout_marginTop="@dimen/_4sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/incomeTaxMoreButton" style="@style/match_parent_wrap_content">
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/incomeTaxTotal" android:layout_margin="@dimen/_8sdp" app:lv_label="@string/total_npr" app:lv_label_text_color="@color/uikit_ec_color_text_dark" app:lv_label_text_size="@dimen/_11ssp" app:lv_value_text_size="@dimen/_11ssp" style="@style/match_parent_wrap_content" />
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:id="@id/navikaranTaxCard" android:visibility="gone" android:layout_marginTop="@dimen/layout_default_padding" style="@style/match_parent_wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout style="@style/match_parent_wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:id="@id/navikaranTaxLabel" android:layout_width="0.0dip" android:maxLines="1" app:layout_constraintBottom_toBottomOf="@id/navikaranMoreButton" app:layout_constraintEnd_toStartOf="@id/navikaranMoreButton" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/navikaranMoreButton" style="@style/TextAppearance.Uikit.Headline5" />
+            <com.google.android.material.button.MaterialButton android:id="@id/navikaranMoreButton" android:text="@string/more" app:icon="@drawable/uikit_16dp_ic_right_grey" app:iconGravity="end" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Widget.Uikit.Buttons.Primary.Text.Small" />
+            <FrameLayout android:background="@drawable/background_with_border" android:layout_marginTop="@dimen/_4sdp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/navikaranMoreButton" style="@style/match_parent_wrap_content">
+                <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/navikaranTaxTotal" android:layout_margin="@dimen/_8sdp" app:lv_label="@string/total_npr" app:lv_label_text_color="@color/uikit_ec_color_text_dark" app:lv_label_text_size="@dimen/_11ssp" app:lv_value_text_size="@dimen/_11ssp" style="@style/match_parent_wrap_content" />
+            </FrameLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

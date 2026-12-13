@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/listRv" style="@style/Widget.Uikit.RecyclerView" />
+        <com.esewa.uikit.labelledtextview.LabelledTextView android:id="@id/amontTv" android:layout_marginTop="@dimen/_16sdp" app:lv_label="@string/total_paying_amount_npr" style="@style/match_parent_wrap_content" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

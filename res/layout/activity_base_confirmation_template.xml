@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/Widget.Uikit.LinearLayout.Vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/pullToRefresh" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/match_parent_wrap_content">
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollViewBodyLayout" app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/Widget.Uikit.ScrollView">
+            <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical.MatchParent">
+                <com.google.android.material.divider.MaterialDivider style="@style/Widget.Uikit.Divider" />
+                <com.esewa.uikit.banner.Banner android:id="@id/banner" android:visibility="gone" app:showNegativeButton="false" app:showPositiveButton="false" app:state="normal" style="@style/match_parent_wrap_content" />
+                <com.google.android.material.card.MaterialCardView android:clipChildren="false" android:clipToPadding="false" android:layout_marginLeft="@dimen/uikit_margin_medium" android:layout_marginTop="@dimen/uikit_margin_medium" android:layout_marginRight="@dimen/uikit_margin_medium" android:layout_marginHorizontal="@dimen/uikit_margin_medium" style="@style/match_parent_wrap_content">
+                    <LinearLayout style="@style/Widget.Uikit.LinearLayout.Vertical">
+                        <com.esewa.uikit.alertmessage.AlertMessage android:id="@id/alertMessage" android:visibility="gone" android:layout_marginBottom="@dimen/uikit_margin_medium" style="@style/match_parent_wrap_content" />
+                        <FrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_marginBottom="@dimen/uikit_margin_medium" style="@style/match_parent_wrap_content">
+                            <ViewStub android:id="@id/viewStub" android:inflatedId="@id/form" style="@style/match_parent_wrap_content" />
+                        </FrameLayout>
+                        <include android:id="@id/commissionCard" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/uikit_margin_medium" layout="@layout/uikit_layout_semi_unified_commission" />
+                        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@id/otherPaymentSwitch" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/uikit_margin_medium" android:checked="false" android:text="@string/other_payment_options" />
+                        <com.esewa.uikit.checkbox.CustomCheckbox android:id="@id/termsCB" android:visibility="gone" style="@style/Widget.Uikit.CheckBox" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/actionButtons" android:clipChildren="false" android:clipToPadding="false" android:layout_marginLeft="@dimen/uikit_margin_medium" android:layout_marginTop="@dimen/uikit_margin_medium" android:layout_marginRight="@dimen/uikit_margin_medium" android:layout_marginHorizontal="@dimen/uikit_margin_medium" style="@style/match_parent_wrap_content">
+                    <com.google.android.material.button.MaterialButton android:id="@id/negButton" android:visibility="gone" android:layout_width="0.0dip" android:text="@string/clear_button_text" android:layout_marginEnd="@dimen/uikit_margin_small" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/posButton" app:layout_constraintHorizontal_chainStyle="spread_inside" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginEnd="0.0dip" style="@style/Widget.Uikit.Buttons.Secondary.Outlined" />
+                    <com.google.android.material.button.MaterialButton android:id="@id/posButton" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/proceed_button_text" android:layout_marginStart="@dimen/uikit_margin_small" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/negButton" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginStart="0.0dip" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <com.esewa.uikit.appbar.topappbar.TopAppBar android:id="@id/topAppBar" style="@style/match_parent_wrap_content" />
+    <include android:id="@id/savePaymentLayout" layout="@layout/persistent_bottomsheet_my_save_payment" />
+    <com.esewa.uikit.corner.CornerView android:id="@id/cornerView" app:cv_srcCompat="@drawable/uikit_28dp_ic_help" app:cv_text="@string/help_amp_faq" style="@style/Widget.Uikit.CornerView" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

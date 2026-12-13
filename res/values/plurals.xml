@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d new notifications</item>
+        <item quantity="one">%d new notification</item>
+    </plurals>
+    <plurals name="uikit_comment_nos">
+        <item quantity="other">%d Comments</item>
+        <item quantity="one">%d Comment</item>
+    </plurals>
+    <plurals name="uikit_reactions_nos">
+        <item quantity="other">%d Reactions</item>
+        <item quantity="one">%d Reaction</item>
+    </plurals>
+</resources>

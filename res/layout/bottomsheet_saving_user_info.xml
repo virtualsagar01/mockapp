@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/background_rounded_corner_no_fill_grey" android:padding="@dimen/_12sdp" style="@style/match_parent_wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/savingIV" android:padding="@dimen/_6sdp" android:layout_width="@dimen/_40sdp" android:layout_height="@dimen/_40sdp" android:src="@drawable/uikit_28dp_ic_wallet" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/uikit_ec_color_text_tertiary" android:id="@id/usernameTV" android:layout_marginStart="@dimen/_4sdp" app:layout_constraintStart_toEndOf="@id/savingIV" app:layout_constraintTop_toTopOf="parent" style="@style/TextAppearance.Uikit.Headline6" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/userNumberTV" android:layout_width="0.0dip" android:layout_marginTop="@dimen/_2sdp" android:layout_marginStart="@dimen/_4sdp" android:layout_marginEnd="@dimen/_8sdp" app:layout_constraintStart_toEndOf="@id/savingIV" app:layout_constraintTop_toBottomOf="@id/usernameTV" style="@style/TextAppearance.Uikit.Headline5.Medium" />
+    <com.esewa.uikit.tag.TagView android:id="@id/tagView" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:tag_backgroundColor="@color/uikit_ec_color_success_bg_light" app:tag_foregroundColor="@color/uikit_ec_color_success_text" app:tag_text="eSewa ID" style="@style/Widget.Uikit.TagView" />
+</androidx.constraintlayout.widget.ConstraintLayout>
